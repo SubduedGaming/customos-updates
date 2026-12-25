@@ -2,21 +2,22 @@
 Hash: SHA512
 
 Acquire-By-Hash: yes
-Date: Fri, 25 Dec 2026 12:28:01 +0000
-Label: customOS
-Origin: customOS
+Date: Fri, 25 Dec 2026 14:31:11 +0000
+Label: Aura OS
+Origin: Aura OS
+Suite: raw/main/
 MD5Sum:
- 0ee341f638bf7f8b777808cd2b0bd8c9             6216 Packages
+ 1053038b0694c9fb6581a5c3eb16c884             6603 Packages
 SHA1:
- db820501e151b891f556fb82bee9322894069184             6216 Packages
+ a0086ea7c304aaa630607ee4211324d56fce3ccd             6603 Packages
 SHA256:
- fb3f0d0f060346e9f85b31e4c4599fd40464d310f4a1e8dd0a7bcf59f5737749             6216 Packages
+ 0183ff8ac05b949a5513c2233eee8d4b5ad77f47ea30a4749d46210bfc8b7bdc             6603 Packages
 SHA512:
- 69bbc208dad9fb4db2f6fb27727c4d9fc3919877e976930d86f5511035b1c03ac8dbd6b45fb033eb6227dc50804676c10a73dca27c2556a575ad00cc1fc2df24             6216 Packages
+ f25cee8aff3b613609eee7ecdd4639296347c94a65b4ced45e2b0f0fb5beb90d5c5fcd25c422ab1434d21c0d862518084c60e4cdefccc2de0235e1d3ecedd657             6603 Packages
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCay5hUQAKCRCcjS8fqmlO
-2dxkAQCNw+GsCtg8ftjNk7EKQ/IheRVG9hEf3yerVl3Fajo4SQD/SoWXq8HdDMlH
-HkB/peY+H1hk2kWkbh+7aW2CVGZpHAw=
-=wI7j
+iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCay5+LwAKCRCcjS8fqmlO
+2cR2AQCsp3mNp65m1uQtASVcSnhtzQZFk8PRClxB+jyBsMQpswD/Y888SQ+bzlaW
+f5ztnZReqRzl5iMUiPsSKbsfqhLwdwY=
+=Ow2w
 -----END PGP SIGNATURE-----

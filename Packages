@@ -1,22 +1,25 @@
 Package: customos
 Architecture: amd64
-Version: 2026.12.25.5
+Version: 2026.12.25.7
 Priority: required
 Protected: yes
 Section: base
-Maintainer: customOS <updates@customos.invalid>
-Installed-Size: 29008
+Maintainer: Aura OS <updates@customos.invalid>
+Installed-Size: 29192
 Depends: libwebp7, qml6-module-qtquick-pdf, qml6-module-qtmultimedia, python3, apt, sqv, btrfs-progs, flatpak
-Filename: ./customos_2026.12.25.5_amd64.deb
-Size: 4685456
-MD5sum: 4972920e1ccb57668107e9d799f971f4
-SHA1: 5bb47a77c9521307d6e2831ddf2b1a4bced5caa0
-SHA256: 37a37d07bfcdeb17ba950e6ff89b976f9ee3af94e7baf868c12689a227e26f14
-SHA512: e9453fc46a79d7820bc9092244c36a1c129b7608b91b17555bf76ec21b85f2ecccb59ecbf2e87098c25bbdc77af2e0c6e15f34201f9466d784413c079e32b098
-Description: customOS desktop, apps and settings
+Filename: releases/download/2026.12.25.7/customos_2026.12.25.7_amd64.deb
+Size: 4747540
+MD5sum: db95192f4639806a27b9819ab52850fd
+SHA1: fde4fe2d758e91a6bb667153d09f462004144ba6
+SHA256: b47ec55c4c74673f09e713042bb9e6fcb5bc37916f0d4423a1f427c658da45b0
+SHA512: b3fbcea0a045c8af2588db0aa6e96c3f73ff5d857818f0fcae4050d5465a3e12c3187be36cd0f5ed5ee0337ee4228ec136b6dd4ed8096f0a4ad56999a11dd2ab
+Description: Aura OS desktop, apps and settings
+ The system has a name: Aura OS.
+ Every update now comes from us as one bundle that was tested together. Debian's own updates can no longer change anything here.
  Updates now arrive over the internet, in System Settings. They are signed, and a restore point comes first.
  Backups are encrypted with a password of yours.
  Choose the keyboard for the drive's password, the login screen and the lock screen.
+ The drive's password screen shows which keyboard is in use, also after Alt+Shift.
  Ten apps of our own: Search (Meta+Space), Viewer, Player, Text Editor, Terminal, App Store, Backup, Activity, Screenshot (Print) and Calculator.
  Starts faster: the graphics driver no longer waits for slow USB sound devices.
  Sound goes ahead of other work, so it does not crackle when the computer is busy.
@@ -32,7 +35,7 @@ Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 4449
 Provides: qt6-pdf-private-abi (= 6.140.0)
 Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libopenjp2-7 (>= 2.5.0), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.8), libqt6network6 (>= 6.8), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), zlib1g (>= 1:1.1.4)
-Filename: ./libqt6pdf6_6.140.0+dfsg-1+b1_amd64.deb
+Filename: releases/download/2026.12.25.7/libqt6pdf6_6.140.0_dfsg-1_b1_amd64.deb
 Size: 1898556
 MD5sum: 7ddc8a4771acbf2fe83dac40c1f1a195
 SHA1: c3c0713b8e300f6091011a96ea59adb5c286b499
@@ -57,7 +60,7 @@ Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 859
 Depends: libc6 (>= 2.38), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8), libqt6pdf6 (>= 6.6.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.8), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-pdf-private-abi (= 6.140.0)
-Filename: ./libqt6pdfquick6_6.140.0+dfsg-1+b1_amd64.deb
+Filename: releases/download/2026.12.25.7/libqt6pdfquick6_6.140.0_dfsg-1_b1_amd64.deb
 Size: 191648
 MD5sum: ab64fdadf865abb36515387d9e0fd383
 SHA1: 66954fcc359dcde6722888705a8d5c584885ebec
@@ -82,7 +85,7 @@ Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 294
 Depends: qt6-image-formats-plugin-pdf, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-shapes, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2), libqt6pdfquick6 (>= 6.6.0), libqt6qml6 (>= 6.8), libstdc++6 (>= 5)
-Filename: ./qml6-module-qtquick-pdf_6.140.0+dfsg-1+b1_amd64.deb
+Filename: releases/download/2026.12.25.7/qml6-module-qtquick-pdf_6.140.0_dfsg-1_b1_amd64.deb
 Size: 54904
 MD5sum: 118499dc0671379c14aa2f06b1b05be2
 SHA1: ef42ba8752e69d94a227f692be4b6ccf4b12e180
@@ -107,7 +110,7 @@ Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 201
 Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8), libqt6pdf6 (>= 6.140.0), libstdc++6 (>= 5), qt6-pdf-private-abi (= 6.140.0)
-Filename: ./qt6-image-formats-plugin-pdf_6.140.0+dfsg-1+b1_amd64.deb
+Filename: releases/download/2026.12.25.7/qt6-image-formats-plugin-pdf_6.140.0_dfsg-1_b1_amd64.deb
 Size: 47332
 MD5sum: bd4aa3451afa3d107bd61d9d002796c9
 SHA1: 8edc4c2f66896123229f083e0e817b8b336d42e9
@@ -122,4 +125,3 @@ Description: Qt 6 PDF image format plugin
  .
  This package provides an image plugin that allows image-viewing applications
  to view PDF files (the first page of PDF will be shown).
-
