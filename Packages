@@ -1,0 +1,125 @@
+Package: customos
+Architecture: amd64
+Version: 2026.12.25.5
+Priority: required
+Protected: yes
+Section: base
+Maintainer: customOS <updates@customos.invalid>
+Installed-Size: 29008
+Depends: libwebp7, qml6-module-qtquick-pdf, qml6-module-qtmultimedia, python3, apt, sqv, btrfs-progs, flatpak
+Filename: ./customos_2026.12.25.5_amd64.deb
+Size: 4685456
+MD5sum: 4972920e1ccb57668107e9d799f971f4
+SHA1: 5bb47a77c9521307d6e2831ddf2b1a4bced5caa0
+SHA256: 37a37d07bfcdeb17ba950e6ff89b976f9ee3af94e7baf868c12689a227e26f14
+SHA512: e9453fc46a79d7820bc9092244c36a1c129b7608b91b17555bf76ec21b85f2ecccb59ecbf2e87098c25bbdc77af2e0c6e15f34201f9466d784413c079e32b098
+Description: customOS desktop, apps and settings
+ Updates now arrive over the internet, in System Settings. They are signed, and a restore point comes first.
+ Backups are encrypted with a password of yours.
+ Choose the keyboard for the drive's password, the login screen and the lock screen.
+ Ten apps of our own: Search (Meta+Space), Viewer, Player, Text Editor, Terminal, App Store, Backup, Activity, Screenshot (Print) and Calculator.
+ Starts faster: the graphics driver no longer waits for slow USB sound devices.
+ Sound goes ahead of other work, so it does not crackle when the computer is busy.
+
+Package: libqt6pdf6
+Architecture: amd64
+Version: 6.140.0+dfsg-1+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-webengine (6.140.0+dfsg-1)
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 4449
+Provides: qt6-pdf-private-abi (= 6.140.0)
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libopenjp2-7 (>= 2.5.0), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.8), libqt6network6 (>= 6.8), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), zlib1g (>= 1:1.1.4)
+Filename: ./libqt6pdf6_6.140.0+dfsg-1+b1_amd64.deb
+Size: 1898556
+MD5sum: 7ddc8a4771acbf2fe83dac40c1f1a195
+SHA1: c3c0713b8e300f6091011a96ea59adb5c286b499
+SHA256: 432becd878de989c0d319bb94a67bc2d6813e21b13b3fe7cfdb7a26a7575ec2a
+SHA512: b7192f61e27fda747a6128eb041fe40a32a10bcc1d876e77977079deed6434419e39150d865cdb5a3da8d929addaface099161cfe880e08bf6caf3829640d70f
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 PDF library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt PDF module contains classes and functions for rendering PDF documents.
+ .
+ This package contains the Qt 6 PDF library.
+
+Package: libqt6pdfquick6
+Architecture: amd64
+Version: 6.140.0+dfsg-1+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-webengine (6.140.0+dfsg-1)
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 859
+Depends: libc6 (>= 2.38), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8), libqt6pdf6 (>= 6.6.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.8), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-pdf-private-abi (= 6.140.0)
+Filename: ./libqt6pdfquick6_6.140.0+dfsg-1+b1_amd64.deb
+Size: 191648
+MD5sum: ab64fdadf865abb36515387d9e0fd383
+SHA1: 66954fcc359dcde6722888705a8d5c584885ebec
+SHA256: d7523a8e980c1f9fc55e400e2e3d84fceb0fe288f8f8968dbcd0fa3e55963f9b
+SHA512: 1f3572f2f60b6950f9cd59ce2164ae8a85f6a8ccf412e79e1491912102cf9c28aa646b849d21c024886aa97fffa5432a577e5dcd7b0934cc7face437032b8973
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 PDF Quick library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt PDF module contains classes and functions for rendering PDF documents.
+ .
+ This package contains the Qt 6 PDF Quick library.
+
+Package: qml6-module-qtquick-pdf
+Architecture: amd64
+Version: 6.140.0+dfsg-1+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-webengine (6.140.0+dfsg-1)
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 294
+Depends: qt6-image-formats-plugin-pdf, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-shapes, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2), libqt6pdfquick6 (>= 6.6.0), libqt6qml6 (>= 6.8), libstdc++6 (>= 5)
+Filename: ./qml6-module-qtquick-pdf_6.140.0+dfsg-1+b1_amd64.deb
+Size: 54904
+MD5sum: 118499dc0671379c14aa2f06b1b05be2
+SHA1: ef42ba8752e69d94a227f692be4b6ccf4b12e180
+SHA256: 0860a6a176a87ad3e407737f443d251c9d3f963eb5fe2fae6d9fd4fae9182752
+SHA512: 909198f5dcd9e2086900ff2343bfe01568e9478dae1fdcda01eda94e55a889cad9a868e065bd9b15f9c6abba85a0114cff5cd529699928fe7626f82bd235b2c3
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick PDF QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt PDF module contains classes and functions for rendering PDF documents.
+ .
+ This package contains the Qt 6 Quick PDF QML module.
+
+Package: qt6-image-formats-plugin-pdf
+Architecture: amd64
+Version: 6.140.0+dfsg-1+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-webengine (6.140.0+dfsg-1)
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 201
+Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8), libqt6pdf6 (>= 6.140.0), libstdc++6 (>= 5), qt6-pdf-private-abi (= 6.140.0)
+Filename: ./qt6-image-formats-plugin-pdf_6.140.0+dfsg-1+b1_amd64.deb
+Size: 47332
+MD5sum: bd4aa3451afa3d107bd61d9d002796c9
+SHA1: 8edc4c2f66896123229f083e0e817b8b336d42e9
+SHA256: 9f6140f2315a212755c9f5f06e263f5da105e106797f0f14f2198bfb74daf97b
+SHA512: bb47da8cf37b43c13a3d1c6d90116f7bd9df8e78dc17e3626b70feefdbc16e2262273eb4a6b0cd85ef6d709891d669644bc93cc6ed5e610a1c17e82297018bc6
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 PDF image format plugin
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt PDF module contains classes and functions for rendering PDF documents.
+ .
+ This package provides an image plugin that allows image-viewing applications
+ to view PDF files (the first page of PDF will be shown).
+

@@ -1,0 +1,22 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Date: Fri, 25 Dec 2026 12:28:01 +0000
+Label: customOS
+Origin: customOS
+MD5Sum:
+ 0ee341f638bf7f8b777808cd2b0bd8c9             6216 Packages
+SHA1:
+ db820501e151b891f556fb82bee9322894069184             6216 Packages
+SHA256:
+ fb3f0d0f060346e9f85b31e4c4599fd40464d310f4a1e8dd0a7bcf59f5737749             6216 Packages
+SHA512:
+ 69bbc208dad9fb4db2f6fb27727c4d9fc3919877e976930d86f5511035b1c03ac8dbd6b45fb033eb6227dc50804676c10a73dca27c2556a575ad00cc1fc2df24             6216 Packages
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCay5hUQAKCRCcjS8fqmlO
+2dxkAQCNw+GsCtg8ftjNk7EKQ/IheRVG9hEf3yerVl3Fajo4SQD/SoWXq8HdDMlH
+HkB/peY+H1hk2kWkbh+7aW2CVGZpHAw=
+=wI7j
+-----END PGP SIGNATURE-----
