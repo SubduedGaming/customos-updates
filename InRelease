@@ -2,22 +2,22 @@
 Hash: SHA512
 
 Acquire-By-Hash: yes
-Date: Fri, 25 Dec 2026 14:31:11 +0000
+Date: Fri, 25 Dec 2026 16:38:36 +0000
 Label: Aura OS
 Origin: Aura OS
 Suite: raw/main/
 MD5Sum:
- 1053038b0694c9fb6581a5c3eb16c884             6603 Packages
+ 6191a8a95c120f00c76b4a7239f269f3           115515 Packages
 SHA1:
- a0086ea7c304aaa630607ee4211324d56fce3ccd             6603 Packages
+ f8bf5417d66506bade6707f06cc3e63cea4abe78           115515 Packages
 SHA256:
- 0183ff8ac05b949a5513c2233eee8d4b5ad77f47ea30a4749d46210bfc8b7bdc             6603 Packages
+ 43223898d594311a6b5283c47fcf1a3aecaf37aa3a9b871cc9dc0fa5e8a59e8d           115515 Packages
 SHA512:
- f25cee8aff3b613609eee7ecdd4639296347c94a65b4ced45e2b0f0fb5beb90d5c5fcd25c422ab1434d21c0d862518084c60e4cdefccc2de0235e1d3ecedd657             6603 Packages
+ e4122c840370aacac7616ee33ee43d6fe585b8ed136b31dbe0b98488b522e3a63b34d82dc3d0587a9981b313d0fa6aa7645cffb7279274d13ba077144fe06ffa           115515 Packages
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCay5+LwAKCRCcjS8fqmlO
-2cR2AQCsp3mNp65m1uQtASVcSnhtzQZFk8PRClxB+jyBsMQpswD/Y888SQ+bzlaW
-f5ztnZReqRzl5iMUiPsSKbsfqhLwdwY=
-=Ow2w
+iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCay6cDAAKCRCcjS8fqmlO
+2X2GAP4qjYKwY9AiL0xGK0ik0CYCewzQJ+hZnmxEHb5iHFcJswD/RTvd+rQxC/H+
+/w+jJFfRlTxzPPcngxirW/8jZTswsg4=
+=Uvb2
 -----END PGP SIGNATURE-----

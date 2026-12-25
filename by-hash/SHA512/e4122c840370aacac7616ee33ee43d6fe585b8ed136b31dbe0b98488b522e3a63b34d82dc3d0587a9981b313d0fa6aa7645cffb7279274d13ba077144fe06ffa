@@ -1,0 +1,2347 @@
+Package: bash
+Architecture: amd64
+Version: 5.3-4+b2
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: shells
+Source: bash (5.3-4)
+Maintainer: Matthias Klose <doko@debian.org>
+Installed-Size: 7313
+Pre-Depends: libc6 (>= 2.38), libtinfo6 (>= 6)
+Depends: base-files (>= 2.1.12), debianutils (>= 5.6-0.1)
+Recommends: bash-completion
+Suggests: bash-doc
+Filename: releases/download/2026.12.25.8/bash_5.3-4_b2_amd64.deb
+Size: 1582620
+MD5sum: 85cdc90bd56fd81fea7e8aec26c480cc
+SHA1: b9e0d6ef65bd0ee371c0c6813bbd11cbbe972ffd
+SHA256: 5dffff106decedc99a0b8c228f401279c749c8ada475c7c6066cdef49c56e69b
+SHA512: 33184513059f55e9da290444e6fe49a5ba0c6d3029fa8dd45381a3d2f72dff9eb1730b2bc1e985281d9e2b0c91b5594f7a55e6d0d0637b859eb743b6aff3952b
+Homepage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+Description: GNU Bourne Again SHell
+ Bash is an sh-compatible command language interpreter that executes
+ commands read from the standard input or from a file.  Bash also
+ incorporates useful features from the Korn and C shells (ksh and csh).
+ .
+ Bash is ultimately intended to be a conformant implementation of the
+ IEEE POSIX Shell and Tools specification (IEEE Working Group 1003.2).
+ .
+ The Programmable Completion Code, by Ian Macdonald, is now found in
+ the bash-completion package.
+
+Package: cpp-x86-64-linux-gnu
+Architecture: amd64
+Version: 4:16.2.0-2
+Multi-Arch: foreign
+Priority: optional
+Section: interpreters
+Source: gcc-defaults (1.235)
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 16
+Depends: cpp-16-x86-64-linux-gnu (>= 16.2.0-2~)
+Suggests: cpp-doc
+Breaks: cpp (<< 4:13.2.0-3)
+Replaces: cpp (<< 4:13.2.0-3)
+Filename: releases/download/2026.12.25.8/cpp-x86-64-linux-gnu_4_3a16.2.0-2_amd64.deb
+Size: 4572
+MD5sum: 5f9e76762282a5a03d2d982a7363c933
+SHA1: b46484111ebe8d9e4f39a00b74f902d8b7c139ab
+SHA256: efba75fe2461fd1f5f601dd5f449fee65da7cd6affd3783c2b7548d8c8df4913
+SHA512: 808066f1eb137d234a1b4544927da5d369de287230183e22c248b1d21a9b3f6cd581cdec5cfa1c6f7705b2631a8a947308a80637ed8cca56bb790145f1a16ec4
+Description: GNU C preprocessor (cpp) for the amd64 architecture
+ The GNU C preprocessor is a macro processor that is used automatically
+ by the GNU C compiler to transform programs before actual compilation.
+ .
+ This package has been separated from gcc for the benefit of those who
+ require the preprocessor but not the cross-compiler for amd64 architecture.
+ .
+ This is a dependency package providing the default GNU C preprocessor
+ for the amd64 architecture.
+
+Package: cpp
+Architecture: amd64
+Version: 4:16.2.0-2
+Multi-Arch: allowed
+Priority: optional
+Section: interpreters
+Source: gcc-defaults (1.235)
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 18
+Depends: cpp-16 (>= 16.2.0-2~), cpp-x86-64-linux-gnu (= 4:16.2.0-2)
+Suggests: cpp-doc
+Conflicts: cpp-doc (<< 1:2.95.3), gcc (<< 4:13.2.0-3)
+Filename: releases/download/2026.12.25.8/cpp_4_3a16.2.0-2_amd64.deb
+Size: 1564
+MD5sum: 18737d69b029e1721b6b177be0a4fad8
+SHA1: 9b9f352d90ce304fcd84ad4acaa6aa7dece2385c
+SHA256: 8185340fefbbbaa61b9ef39c59acf4a422856b73462bb34148d6d752c08a5ac5
+SHA512: e4a8a7693e43592a9c8a4152ca39dcba689a8134e80900612ba18ae63370972242a7c89ee75ea6f0e5adf69b2a5bf1163a7d65c2c4b3a3453e984f97efd24627
+Description: GNU C preprocessor (cpp)
+ The GNU C preprocessor is a macro processor that is used automatically
+ by the GNU C compiler to transform programs before actual compilation.
+ .
+ This package has been separated from gcc for the benefit of those who
+ require the preprocessor but not the compiler.
+ .
+ This is a dependency package providing the default GNU C preprocessor.
+
+Package: curl
+Architecture: amd64
+Version: 8.24.0-1
+Multi-Arch: foreign
+Priority: optional
+Section: web
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Installed-Size: 526
+Depends: libcurl4t64 (= 8.24.0-1), libc6 (>= 2.34), zlib1g (>= 1:1.1.4)
+Recommends: bash-completion
+Filename: releases/download/2026.12.25.8/curl_8.24.0-1_amd64.deb
+Size: 294716
+MD5sum: 03d23cf16a24c973318cd21cc9658d33
+SHA1: dce76ea7a31f8e63399f6ad7e6c7d50c8bd476fd
+SHA256: 2fb6f092f7b76e251143dda3dc35839a15138d46a1224d137dbfbfbebac56483
+SHA512: 26c179d7cadf27971169ec203a3045966c513da84af4b52f64456e95f275e9c56347d78f9a95797510b2158a5387a73d465131f8ab9b9194c8cc6378448cbf94
+Homepage: https://curl.se/
+Description: command line tool for transferring data with URL syntax
+ curl is a command line tool for transferring data with URL syntax, supporting
+ DICT, FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3,
+ POP3S, RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET and TFTP.
+ .
+ curl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP form
+ based upload, proxies, cookies, user+password authentication (Basic, Digest,
+ NTLM, Negotiate, kerberos...), file transfer resume, proxy tunneling and a
+ busload of other useful tricks.
+
+Package: customos
+Architecture: amd64
+Version: 2026.12.25.8
+Priority: required
+Protected: yes
+Section: base
+Maintainer: Aura OS <updates@customos.invalid>
+Installed-Size: 29192
+Depends: libwebp7, qml6-module-qtquick-pdf, qml6-module-qtmultimedia, python3, apt, sqv, btrfs-progs, flatpak, bash (>= 5.3-4+b2), curl (>= 8.24.0-1), debianutils (>= 5.25), dirmngr (>= 2.4.9-9+b1), dracut-install (>= 113-7), e2fsprogs (>= 1.47.4-1+b4), firmware-amd-graphics (>= 20261124-1), firmware-iwlwifi (>= 20261124-1), firmware-linux (>= 20261124-1), firmware-linux-nonfree (>= 20261124-1), firmware-mediatek (>= 20261124-1), firmware-misc-nonfree (>= 20261124-1), firmware-realtek (>= 20261124-1), gpg (>= 2.4.9-9+b1), gpg-agent (>= 2.4.9-9+b1), gpgconf (>= 2.4.9-9+b1), gpgsm (>= 2.4.9-9+b1), libavcodec63 (>= 7:9.1-3+b1), libavfilter12 (>= 7:9.1-3+b1), libavformat63 (>= 7:9.1-3+b1), libavutil61 (>= 7:9.1-3+b1), libcap2 (>= 1:2.78-1+b3), libcap2-bin (>= 1:2.78-1+b3), libcom-err2 (>= 1.47.4-1+b4), libcurl4-gnutls (>= 8.24.0-1), libcurl4t64 (>= 8.24.0-1), libext2fs2t64 (>= 1.47.4-1+b4), libgme0 (>= 0.6.6-1), libheif-plugin-dav1d (>= 1.23.7-2+b2), libheif-plugin-libde265 (>= 1.23.7-2+b2), libheif1 (>= 1.23.7-2+b2), libopenh264-8 (>= 2.7.0+dfsg-1), libparted2t64 (>= 3.8-3), libqt6concurrent6 (>= 6.11.2+dfsg-10), libqt6core6t64 (>= 6.11.2+dfsg-10), libqt6dbus6 (>= 6.11.2+dfsg-10), libqt6gui6 (>= 6.11.2+dfsg-10), libqt6network6 (>= 6.11.2+dfsg-10), libqt6opengl6 (>= 6.11.2+dfsg-10), libqt6openglwidgets6 (>= 6.11.2+dfsg-10), libqt6pdf6 (>= 6.140.0+dfsg-1+b1), libqt6pdfquick6 (>= 6.140.0+dfsg-1+b1), libqt6printsupport6 (>= 6.11.2+dfsg-10), libqt6sql6 (>= 6.11.2+dfsg-10), libqt6waylandclient6 (>= 6.11.2+dfsg-10), libqt6widgets6 (>= 6.11.2+dfsg-10), libqt6wlshellintegration6 (>= 6.11.2+dfsg-10), libqt6xml6 (>= 6.11.2+dfsg-10), librsvg2-2 (>= 2.63.5-1), libshine4 (>= 4.0.1-1), libsqlite3-0 (>= 3.55.0-1), libss2 (>= 1.47.4-1+b4), libswresample7 (>= 7:9.1-3+b1), libswscale10 (>= 7:9.1-3+b1), libx265-224 (>= 4.4-4), libxt6t64 (>= 1:1.3.1-1), libzstd1 (>= 1.6.0+dfsg-1), logsave (>= 1.47.4-1+b4), lxqt-system-theme (>= 2.5.0-1), lxqt-themes (>= 2.5.0-1), parted (>= 3.8-3), qml6-module-qtquick-pdf (>= 6.140.0+dfsg-1+b1), qt-style-kvantum (>= 1.1.9-1), qt-style-kvantum-themes (>= 1.1.9-1), qt6-image-formats-plugin-pdf (>= 6.140.0+dfsg-1+b1), sudo (>= 1.9.17p2-13), zsh (>= 5.9.2-2+b1), zstd (>= 1.6.0+dfsg-1)
+Breaks: libavdevice63 (<< 7:9.1-3+b1), libqt6test6 (<< 6.11.2+dfsg-10), libqtermwidget6-2 (<< 2.5.0-1), libvlc5 (<< 3.0.24-6+b1), libvlccore9 (<< 3.0.24-6+b1), python3-platformdirs (<< 4.16.0-1), qterminal (<< 2.5.0-1), qtermwidget-data (<< 2.5.0-1), vlc-plugin-base (<< 3.0.24-6+b1), vlc-plugin-video-output (<< 3.0.24-6+b1), cpp (<< 4:16.2.0-2), cpp-x86-64-linux-gnu (<< 4:16.2.0-2), firmware-nvidia-graphics (<< 20261124-1), g++ (<< 4:16.2.0-2), g++-x86-64-linux-gnu (<< 4:16.2.0-2), gcc (<< 4:16.2.0-2), gcc-x86-64-linux-gnu (<< 4:16.2.0-2)
+Filename: releases/download/2026.12.25.8/customos_2026.12.25.8_amd64.deb
+Size: 4748014
+MD5sum: 686546b2d0f579002feffdd1d995c348
+SHA1: 625a6cc6fe2a1d427941a49ed22109ccaff74e36
+SHA256: 7b94069720feaadf3eb700a7e7737556d11bfe6a68d408991a2ceba5614e375a
+SHA512: d64a4948bcfc691831e74eedf4492386db3c73662a686b6388b1dc47f175a4bb1ca134986a24a84f190f21fa74cb4674dc227418aefb41f5c59c3521b195ce1e
+Description: Aura OS desktop, apps and settings
+ Newer versions of 70 system packages, tested together
+ Closes 37 known security holes, among them in sudo, SQLite and Qt
+ Updates now bring every part of a version, also on computers that started with an older one
+
+Package: debianutils
+Architecture: amd64
+Version: 5.25
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Maintainer: Ileana Dumitrescu <ileanadumitrescu95@gmail.com>
+Installed-Size: 229
+Pre-Depends: libc6 (>= 2.38)
+Breaks: ifupdown (<< 0.8.36+nmu1), printer-driver-pnm2ppa (<< 1.13-12), x11-common (<< 1:7.7+23~)
+Filename: releases/download/2026.12.25.8/debianutils_5.25_amd64.deb
+Size: 93268
+MD5sum: bee7d21ec96ae8e8717cc44ae52de040
+SHA1: 55a222fb8cc30fed4f0291c4e407af3288162218
+SHA256: d8a575c2ae1bb0043a509179b9143bdb48258c67c06cf8b98215abb4af0ce795
+SHA512: 887f8a1c91e41ddc68d2acf66d99d6ce8024d10d0234e1bafb0f4fce96e099ad8f1eab5798e8a0436bcd21ec62de01c48d0efff202f5fbd0bf688f2e8ab72c3f
+Description: Miscellaneous utilities specific to Debian
+ This package provides a number of small utilities which are used
+ primarily by the installation scripts of Debian packages, although
+ you may use them directly.
+ .
+ The specific utilities included are:
+ add-shell installkernel ischroot remove-shell run-parts savelog
+ update-shells which
+Commands: add-shell, installkernel, ischroot, remove-shell, run-parts, savelog, tempfile, update-shells, which.debianutils
+
+Package: dirmngr
+Architecture: amd64
+Version: 2.4.9-9+b1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: gnupg2 (2.4.9-9)
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 1004
+Depends: gpgconf (= 2.4.9-9+b1), libassuan9 (>= 2.5.0), libc6 (>= 2.38), libgcrypt20 (>= 1.12.0), libgnutls30t64 (>= 3.8.1), libgpg-error0 (>= 1.49), libksba8 (>= 1.6.3), libldap2 (>= 2.6.2), libnpth0t64 (>= 1.8)
+Recommends: gnupg (= 2.4.9-9)
+Suggests: dbus-user-session, libpam-systemd, pinentry-gnome3, tor
+Enhances: gpg, gpgsm, squid
+Filename: releases/download/2026.12.25.8/dirmngr_2.4.9-9_b1_amd64.deb
+Size: 396496
+MD5sum: 498eeba2bd393985466c95fa23135d9c
+SHA1: 00023954116eae93c25a73f4911e5e48efbc206f
+SHA256: 36e344e7988f50589428f38415c621b7694738276ef3ad59e33644fd63f0d3df
+SHA512: 75363c1ff81e72d092b0e23d89c8af2098fab251a2fa7a03b99bc19d23d25cdee4d7ff20508ff2b1ce24e0034043f8feee2fec47d7e35e1ba1df158f6d737f78
+Homepage: https://www.gnupg.org/
+Description: GNU privacy guard - network certificate management service
+ dirmngr is a server for managing and downloading OpenPGP and X.509
+ certificates, as well as updates and status signals related to those
+ certificates.  For OpenPGP, this means pulling from the public
+ HKP/HKPS keyservers, or from LDAP servers.  For X.509 this includes
+ Certificate Revocation Lists (CRLs) and Online Certificate Status
+ Protocol updates (OCSP).  It is capable of using Tor for network
+ access.
+ .
+ dirmngr is used for network access by gpg, gpgsm, and dirmngr-client,
+ among other tools.  Unless this package is installed, the parts of
+ the GnuPG suite that try to interact with the network will fail.
+
+Package: dracut-install
+Architecture: amd64
+Version: 113-7
+Priority: optional
+Section: utils
+Source: dracut
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 130
+Depends: libc6 (>= 2.38), libkmod2 (>= 33~), libsystemd0 (>= 257~rc1)
+Breaks: dracut-core (<< 060+5-7~)
+Replaces: dracut-core (<< 060+5-7~)
+Filename: releases/download/2026.12.25.8/dracut-install_113-7_amd64.deb
+Size: 55540
+MD5sum: 999ccd977e441cc9fe448108b03eda8e
+SHA1: 93c5e56bde29a2e1d6957fbc6924455cfc6f0125
+SHA256: 8324d4f2bb9ed5ca0198061a67259d734ca3a772764c8b1253266e969f1447b2
+SHA512: f2fa251d5c68b89c6dcf337848dabdb578f01e5a763c0216807c5d280ec9235cea9946c470ce71fb4acffcad2b6acd3a33b06728334f951705128f94ed115984
+Homepage: https://dracut-ng.github.io/
+Description: dracut is an event driven initramfs infrastructure (dracut-install)
+ This package just contains the dracut-install command to be used by
+ initramfs generating tools.
+Commands: dracut-install
+
+Package: e2fsprogs
+Architecture: amd64
+Version: 1.47.4-1+b4
+Multi-Arch: foreign
+Priority: important
+Important: yes
+Section: admin
+Source: e2fsprogs (1.47.4-1)
+Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Installed-Size: 1588
+Pre-Depends: libblkid1 (>= 2.36), libc6 (>= 2.38), libcom-err2 (>= 1.43.9), libext2fs2t64 (= 1.47.4-1+b4), libss2 (>= 1.38), libuuid1 (>= 2.16)
+Depends: logsave
+Recommends: e2fsprogs-l10n
+Suggests: gpart, parted, fuse2fs, e2fsck-static, libarchive13t64
+Filename: releases/download/2026.12.25.8/e2fsprogs_1.47.4-1_b4_amd64.deb
+Size: 603040
+MD5sum: 8bf00772b28ad8446433c560529f952c
+SHA1: 95aa8e3ea0890ebdf1411d7ef041b058d6de00f0
+SHA256: 44cde70a6a86638935c6e701c5b76e9119f524703b71a156f999bf9a10627eaa
+SHA512: fa50530bbc0a8042a857073c96d528784b74cfea2099aa8f046959da1971b812a4c36d4cc0268676c72d10a1a1b00a8f1530a715e07422fad4711fa97eb8a126
+Homepage: http://e2fsprogs.sourceforge.net
+Description: ext2/ext3/ext4 file system utilities
+ The ext2, ext3 and ext4 file systems are successors of the original ext
+ ("extended") file system. They are the main file system types used for
+ hard disks on Debian and other Linux systems.
+ .
+ This package contains programs for creating, checking, and maintaining
+ ext2/3/4-based file systems.  It also includes the "badblocks" program,
+ which can be used to scan for bad blocks on a disk or other storage device.
+
+Package: firmware-amd-graphics
+Architecture: all
+Version: 20261124-1
+Multi-Arch: foreign
+Priority: optional
+Section: non-free-firmware/kernel
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 100687
+Filename: releases/download/2026.12.25.8/firmware-amd-graphics_20261124-1_all.deb
+Size: 17254040
+MD5sum: 6d1754acbae9a2b0c0ec2a33ed79980f
+SHA1: b9c4fb8cb084cc40f102fb2d6f27db4a098a78ab
+SHA256: 086d181f1566563aafc7c985f8bd0022a9fa6bc4de8334aa70e80aea847b0fa4
+SHA512: 4f34534bada1ed8c2755d9089780394c78510053e2fd958631f68142be83d96b11b2a7e9d56a2c40cf72a4acc88019ac38a99af6624ae3de4ccd9b22bbd39547
+Homepage: https://gitlab.com/kernel-firmware/linux-firmware
+Description: Binary firmware for AMD/ATI graphics and NPU chips
+ This package contains the binary firmware for AMD/ATI graphics and NPU
+ chips supported by the radeon, amdgpu, amdxdna and r128 drivers.
+
+Package: firmware-iwlwifi
+Architecture: all
+Version: 20261124-1
+Multi-Arch: foreign
+Priority: optional
+Section: non-free-firmware/kernel
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 218753
+Filename: releases/download/2026.12.25.8/firmware-iwlwifi_20261124-1_all.deb
+Size: 27563596
+MD5sum: 5b2dd3d6f7cfdd8787ba69020d12ca7a
+SHA1: 202174893d6db474df5006042b41cede907ef824
+SHA256: a28f86a038d13f3b61c2c12074f7d9cda0d825e0aa03b159577468c6cf3237ca
+SHA512: 24f482427e48cb102605e9b2af12863b2cde8e1915f742db0fae1be827d2af6c0a5c0074c8069fc77a0dbbeeebb3409e46af07a76ee013a4b0687337a38d4e88
+Homepage: https://gitlab.com/kernel-firmware/linux-firmware
+Description: Binary firmware for Intel Wireless cards
+ This package contains the binary firmware for Intel Wireless cards
+ supported by the iwl3945, iwl4965, and iwlwifi drivers.
+
+Package: firmware-linux-nonfree
+Architecture: all
+Version: 20261124-1
+Priority: optional
+Section: non-free-firmware/metapackages
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 482
+Depends: firmware-misc-nonfree (= 20261124-1), firmware-amd-graphics (= 20261124-1)
+Recommends: intel-microcode, amd64-microcode
+Filename: releases/download/2026.12.25.8/firmware-linux-nonfree_20261124-1_all.deb
+Size: 79472
+MD5sum: da972897a49af02d482d4898af564ef2
+SHA1: 794a5e7b95a8c2eb2728976fde115b9e13545b5d
+SHA256: 7058964754727da12080a563411c8f0269be166dec47d8bf60a22a47eae4e0a6
+SHA512: 179842e83bc47a201b4b03f26e7f286ed9303f54b1fdc14ea67ada3015ba4539432bfbe8fdee97d8bf8c81cb8287fd2777b7a68855352ffcf190477f2322dabf
+Description: Binary firmware for various drivers in the Linux kernel (metapackage)
+ This package depends on non-free firmware which may be used with drivers
+ in the Linux kernel.
+
+Package: firmware-linux
+Architecture: all
+Version: 20261124-1
+Priority: optional
+Section: non-free-firmware/metapackages
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 482
+Depends: firmware-linux-free, firmware-linux-nonfree (= 20261124-1)
+Recommends: intel-microcode, amd64-microcode
+Filename: releases/download/2026.12.25.8/firmware-linux_20261124-1_all.deb
+Size: 79448
+MD5sum: 5543b395db098e998e7104624f29aec2
+SHA1: da6ea7034b3b4154d5141b75cdbb11c0220d3261
+SHA256: 7a2da7ab69814ace8225d3f4b6ec1afbe80b5afa6c03f23d1ffee32837a45938
+SHA512: f00a45ee9245f6d78e4e0e2748cabfea214c8f8b3132fabd4066fb045b248938b73d00ea1b985ea94789fbc598c4da5674e3ee0720c65d8eea93ecfb459e8c1a
+Description: Binary firmware for various drivers in the Linux kernel (metapackage)
+ This package depends on both free and non-free firmware which may be used
+ with drivers in the Linux kernel.
+
+Package: firmware-mediatek
+Architecture: all
+Version: 20261124-1
+Multi-Arch: foreign
+Priority: optional
+Section: non-free-firmware/kernel
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 72687
+Conflicts: firmware-misc-nonfree (<< 20230625-3~)
+Filename: releases/download/2026.12.25.8/firmware-mediatek_20261124-1_all.deb
+Size: 34788196
+MD5sum: c10ef7daa70efef9e6af3a9519fec98a
+SHA1: eaace0209ae1b8add9240110f13f86fbe77d1127
+SHA256: 0c6fa7fbc7192c559291e4c0fdfb2e3ace97bd13b7f33959ac1dde1b868846d0
+SHA512: d2bd46efeecd7867f4b8e82685eedec0df7849c22726d21754264ac3e4909294f70de5c512e77ec59bc312b7c36cbf133b9e2c03b9d33c8b49f8333631102850
+Homepage: https://gitlab.com/kernel-firmware/linux-firmware
+Description: Binary firmware for MediaTek and Ralink chips for networking, SoCs and media
+ This package contains the binary firmware for MediaTek devices such as
+ ethernet/Wi-Fi/Bluetooth chips, SoCs and other chips and devices made by
+ MediaTek and Ralink.
+
+Package: firmware-misc-nonfree
+Architecture: all
+Version: 20261124-1
+Multi-Arch: foreign
+Priority: optional
+Section: non-free-firmware/kernel
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 24396
+Suggests: firmware-nvidia-graphics, firmware-intel-graphics, firmware-intel-misc, firmware-mediatek
+Conflicts: firmware-ti-connectivity (<< 20230625-3~)
+Filename: releases/download/2026.12.25.8/firmware-misc-nonfree_20261124-1_all.deb
+Size: 7410956
+MD5sum: 84e9968049079324fb59f52bdbeb843a
+SHA1: 732b584e3c82abc3d18427f79ec37a4f468f81a6
+SHA256: 7b053327cdd7141791cf1e21facbe4dc26f51b5c7986be0d1689e5ec42333b3b
+SHA512: 3d6888c72d9d0eb4b980e1fbe9c8ddb7855069bce33f5928a69a6f8109ef922906f51272aac15cff3d3bffa2cfc4ddf2902db50eea8336b20acf09ee9b25873a
+Homepage: https://gitlab.com/kernel-firmware/linux-firmware
+Description: Binary firmware for various drivers in the Linux kernel
+ This package contains the binary firmware for various drivers in the Linux
+ kernel.  This is a collection of firmware blobs which are not individually
+ large enough to warrant a standalone package.
+
+Package: firmware-nvidia-graphics
+Architecture: all
+Version: 20261124-1
+Multi-Arch: foreign
+Priority: optional
+Section: non-free-firmware/kernel
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 156343
+Conflicts: firmware-misc-nonfree (<< 20230625-3~)
+Breaks: update-initramfs (<< 0.142+deb12u1)
+Filename: releases/download/2026.12.25.8/firmware-nvidia-graphics_20261124-1_all.deb
+Size: 104168936
+MD5sum: 5e3da8b6f90a04a4ac4ba45b63255b45
+SHA1: 1e5112de4f68908271429e6b1c483cec97af005f
+SHA256: fbec9a3be0fbef203e3f17bcd385bbc0c883c13d78b24be3c301c7985e51651a
+SHA512: eec4be220060361997ab17e4646a48f39735faa842f77696382918eebdd5e84c1270b851fa5035294bb999e300f696fdc98ad5dd61dcb41ca438d49ca0f1ae42
+Homepage: https://gitlab.com/kernel-firmware/linux-firmware
+Description: Binary firmware for Nvidia GPU chips
+ This package contains the binary firmware for Nvidia graphics chips using
+ the nouveau driver.
+
+Package: firmware-realtek
+Architecture: all
+Version: 20261124-1
+Multi-Arch: foreign
+Priority: optional
+Section: non-free-firmware/kernel
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 48207
+Conflicts: firmware-realtek-rtl8723cs-bt
+Replaces: firmware-realtek-rtl8723cs-bt
+Filename: releases/download/2026.12.25.8/firmware-realtek_20261124-1_all.deb
+Size: 4313168
+MD5sum: 199dbccb61ea2bbe7935b3481f4ddebb
+SHA1: 395daf215b3f41ff63e28213e3950ea2e07cd5e2
+SHA256: f62b371b21d7d4dabc0cedc966e340f6b3a26e7009d9997bf75f438793732aca
+SHA512: 2898fb46b5cd7bdea94e48d6c952987ba60000612ff694ca7877943b6484ed10a701424e0b108ab91ecab7ac65dac2b846810f889fa0ce03e743c66b4ab8ec63
+Homepage: https://gitlab.com/kernel-firmware/linux-firmware
+Description: Binary firmware for Realtek network and audio chips
+ This package contains the binary firmware for Realtek Ethernet, Wi-Fi,
+ Bluetooth and audio chips supported by various drivers.
+
+Package: g++-x86-64-linux-gnu
+Architecture: amd64
+Version: 4:16.2.0-2
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: gcc-defaults (1.235)
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 11
+Depends: cpp-x86-64-linux-gnu (= 4:16.2.0-2), gcc-x86-64-linux-gnu (= 4:16.2.0-2), g++-16-x86-64-linux-gnu (>= 16.2.0-2~)
+Breaks: g++ (<< 4:13.2.0-3)
+Replaces: g++ (<< 4:13.2.0-3)
+Filename: releases/download/2026.12.25.8/g__-x86-64-linux-gnu_4_3a16.2.0-2_amd64.deb
+Size: 1196
+MD5sum: f94c487f178e034493ad5fe10e0e2457
+SHA1: c787f4bd546a61e27d7eb67feb55fe8e6c783680
+SHA256: 85f3fde0cee351b623e7b58152495090d3339572f2f1f233d84ef7020b47049f
+SHA512: 7bb50287fb0a43dd47bc6cbbd87a9907af9b2c346e6ffc61a207f2b95b4b57f4e985872602c9be01a5daa0c878756909c7fdf453972a51a74e55a70a513f8004
+Description: GNU C++ compiler for the amd64 architecture
+ This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
+ .
+ This is a dependency package providing the default GNU C++ cross-compiler
+ for the amd64 architecture.
+
+Package: g++
+Architecture: amd64
+Version: 4:16.2.0-2
+Priority: optional
+Section: devel
+Source: gcc-defaults (1.235)
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 13
+Provides: c++-compiler
+Depends: cpp (= 4:16.2.0-2), cpp-x86-64-linux-gnu (= 4:16.2.0-2), gcc (= 4:16.2.0-2), g++-16 (>= 16.2.0-2~), g++-x86-64-linux-gnu (= 4:16.2.0-2), gcc-16 (>= 16.2.0-2~)
+Suggests: g++-multilib
+Filename: releases/download/2026.12.25.8/g___4_3a16.2.0-2_amd64.deb
+Size: 1340
+MD5sum: 791cc128c15cb09b91cf4dc41d777109
+SHA1: c076901ebe47a7726c285f6aa8a2afa1958c213a
+SHA256: 96d0ab511ac8e348ec8366b032803248015aa81a86673b84918b85f3a5491566
+SHA512: 190834392ebd6e187331c2de6342b985b69cf1447cf07a20f1b853fef84b223272a3adb6ec5957fd6b2d4007d39370023fd55aa288bd5eeb20c38a641ef37ce8
+Description: GNU C++ compiler
+ This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
+ .
+ This is a dependency package providing the default GNU C++ compiler.
+
+Package: gcc-x86-64-linux-gnu
+Architecture: amd64
+Version: 4:16.2.0-2
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: gcc-defaults (1.235)
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 23
+Depends: cpp-x86-64-linux-gnu (= 4:16.2.0-2), gcc-16-x86-64-linux-gnu (>= 16.2.0-2~)
+Recommends: libc6-dev, libc-dev
+Suggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-x86-64-linux-gnu, gcc-doc
+Breaks: gcc (<< 4:13.2.0-3)
+Replaces: gcc (<< 4:13.2.0-3)
+Filename: releases/download/2026.12.25.8/gcc-x86-64-linux-gnu_4_3a16.2.0-2_amd64.deb
+Size: 1432
+MD5sum: 89ecd0a9e785893c3ec368db89c3ad42
+SHA1: 4239d5f6bf54306ed395e2ddd8aaae298f1bcc86
+SHA256: 284d7e37472dd503846442635430d418d3a98ff59f8c9615e6d850685611e61b
+SHA512: 470ff9a648cbe346dffb4ad5795a9ac801dade9c56a607238c77011f6ce59b4f1edc47a7c956d058a959ad18e92130595c989948c062df674fee7719767305ea
+Description: GNU C compiler for the amd64 architecture
+ This is the GNU C compiler, a fairly portable optimizing compiler for C.
+ .
+ This is a dependency package providing the default GNU C cross-compiler
+ for the amd64 architecture.
+
+Package: gcc
+Architecture: amd64
+Version: 4:16.2.0-2
+Priority: optional
+Section: devel
+Source: gcc-defaults (1.235)
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 36
+Provides: c-compiler
+Depends: cpp (= 4:16.2.0-2), cpp-x86-64-linux-gnu (= 4:16.2.0-2), gcc-16 (>= 16.2.0-2~), gcc-x86-64-linux-gnu (= 4:16.2.0-2)
+Recommends: libc6-dev | libc-dev
+Suggests: gcc-multilib, make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb, gcc-doc
+Conflicts: gcc-doc (<< 1:2.95.3)
+Filename: releases/download/2026.12.25.8/gcc_4_3a16.2.0-2_amd64.deb
+Size: 5152
+MD5sum: 906397094aba519334b5ce225da5408e
+SHA1: ba8d2d1b7e98451bcacb45204eb7fc9c5be9d56e
+SHA256: 2158aa4f0c3fcee977594d22a025f7098dcb220eceb76799c9455aa5a163243f
+SHA512: bf7a8ba8482829408ec2146664fdec9eef35813de2e6241e8ecceb6741cfa8ae6b0c2d8199e17638d1ca9a85b0c077a19d378ee1931f24caa0ea14b03e6836f9
+Description: GNU C compiler
+ This is the GNU C compiler, a fairly portable optimizing compiler for C.
+ .
+ This is a dependency package providing the default GNU C compiler.
+
+Package: gpg-agent
+Architecture: amd64
+Version: 2.4.9-9+b1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: gnupg2 (2.4.9-9)
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 948
+Provides: gnupg-agent
+Depends: gpgconf (= 2.4.9-9+b1), pinentry-curses | pinentry, libassuan9 (>= 2.5.1), libc6 (>= 2.38), libgcrypt20 (>= 1.12.0), libgpg-error0 (>= 1.49), libnpth0t64 (>= 1.2)
+Recommends: gnupg (= 2.4.9-9)
+Suggests: dbus-user-session, libpam-systemd, pinentry-gnome3, scdaemon, tpm2daemon
+Breaks: gnupg-agent (<< 2.1.21-4)
+Replaces: gnupg-agent (<< 2.1.21-4)
+Filename: releases/download/2026.12.25.8/gpg-agent_2.4.9-9_b1_amd64.deb
+Size: 282284
+MD5sum: 9115a5bbbc2657da891736f7f9ff365f
+SHA1: a800c6b8902756b542681e3750ae8cab1e121861
+SHA256: f749adad9fc93846314a8fe8ed199584ac29db9a1697f0b2e242606023b7a092
+SHA512: 742c90817b819593f90fe8eed0d32aa8e7f430d9b05a6d368e415ce4058d626e4e0bb2164e70aa4502a8c49e24f223f1662ae5202a1d74d3f4db46cb00e5e443
+Homepage: https://www.gnupg.org/
+Description: GNU privacy guard - cryptographic agent
+ GnuPG is GNU's tool for secure communication and data storage.
+ It can be used to encrypt data and to create digital signatures.
+ It includes an advanced key management facility and is compliant
+ with the proposed OpenPGP Internet standard as described in RFC4880.
+ .
+ This package contains the agent program gpg-agent which handles all
+ secret key material for OpenPGP and S/MIME use.  The agent also
+ provides a passphrase cache, which is used by pre-2.1 versions of
+ GnuPG for OpenPGP operations.  Without this package, trying to do
+ secret-key operations with any part of the modern GnuPG suite will
+ fail.
+
+Package: gpg
+Architecture: amd64
+Version: 2.4.9-9+b1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: gnupg2 (2.4.9-9)
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 1659
+Provides: keyboxd (= 2.4.9-9+b1)
+Depends: gpgconf (= 2.4.9-9+b1), libassuan9 (>= 2.5.1), libbz2-1.0, libc6 (>= 2.38), libgcrypt20 (>= 1.12.0), libgpg-error0 (>= 1.49), libksba8 (>= 1.6.3), libnpth0t64 (>= 1.2), libreadline8t64 (>= 6.0), libsqlite3-0 (>= 3.14.0), zlib1g (>= 1:1.1.4)
+Recommends: gnupg (= 2.4.9-9)
+Breaks: gnupg (<< 2.1.21-4), keyboxd (<< 2.4.7-4)
+Replaces: gnupg (<< 2.1.21-4), keyboxd (<< 2.4.7-4)
+Filename: releases/download/2026.12.25.8/gpg_2.4.9-9_b1_amd64.deb
+Size: 664056
+MD5sum: 7427a86d7cd5b9345cfc9e5e9220d66c
+SHA1: e7a73a8871e0ec335a36e0e3221fc5edc089bd3d
+SHA256: aaf1d53416d81ab9a7956e0613f5d0698bc3df64d4290ee80f9492e1b3852fc3
+SHA512: c5c437876ba56273d056f71d8d77f27d8923774891ea1f3fffe2e066966c9e1e33323a58bdcc7cd66403fcc3a782f9e89a3c4808e88d9aa7a175ba2d9c11ead9
+Homepage: https://www.gnupg.org/
+Description: GNU Privacy Guard -- minimalist public key operations
+ GnuPG is GNU's tool for secure communication and data storage.
+ It can be used to encrypt data and to create digital signatures.
+ It includes an advanced key management facility and is compliant
+ with the proposed OpenPGP Internet standard as described in RFC4880.
+ .
+ This package contains /usr/bin/gpg itself, and is useful on its own
+ only for public key operations (encryption, signature verification,
+ listing OpenPGP certificates, etc).  If you want full capabilities
+ (including secret key operations, network access, etc), please
+ install the "gnupg" package, which pulls in the full suite of tools.
+
+Package: gpgconf
+Architecture: amd64
+Version: 2.4.9-9+b1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: gnupg2 (2.4.9-9)
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 384
+Depends: libassuan9 (>= 2.5.0), libc6 (>= 2.38), libgcrypt20 (>= 1.12.0), libgpg-error0 (>= 1.48), libreadline8t64 (>= 6.0)
+Breaks: gnupg (<< 2.1.21-4), gnupg-agent (<< 2.1.21-4)
+Replaces: gnupg (<< 2.1.21-4), gnupg-agent (<< 2.1.21-4)
+Filename: releases/download/2026.12.25.8/gpgconf_2.4.9-9_b1_amd64.deb
+Size: 130020
+MD5sum: 70886a71b39305b050cc228f22e73080
+SHA1: 5ae4f9414f589b39d415c2c5486e333cbfe5d9ee
+SHA256: 99451d572e7fc4f6772da3ad6a3f458959c3d1f9b3777a96f6754ab0e9e71b5e
+SHA512: 4c0db74ac36e2a14b0d32f92b489d2f46a34ce46acab7b44c8f5ff1060e879973d2f8ce12bc7c6d3eb4a1517113e7f7b38ecfa9589a1f0426c466cc418c2b9dc
+Homepage: https://www.gnupg.org/
+Description: GNU privacy guard - core configuration utilities
+ GnuPG is GNU's tool for secure communication and data storage.
+ .
+ This package contains core utilities used by different tools in the
+ suite offered by GnuPG.  It can be used to programmatically edit
+ config files for tools in the GnuPG suite, to launch or terminate
+ per-user daemons (if installed), etc.
+
+Package: gpgsm
+Architecture: amd64
+Version: 2.4.9-9+b1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: gnupg2 (2.4.9-9)
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 689
+Depends: gpgconf (= 2.4.9-9+b1), libassuan9 (>= 2.5.0), libc6 (>= 2.38), libgcrypt20 (>= 1.12.0), libgpg-error0 (>= 1.49), libksba8 (>= 1.9.1), libnpth0t64 (>= 1.2), libreadline8t64 (>= 6.0)
+Recommends: gnupg (= 2.4.9-9)
+Filename: releases/download/2026.12.25.8/gpgsm_2.4.9-9_b1_amd64.deb
+Size: 285916
+MD5sum: 8ea97355a4361ebe04d8c5bdfd3eaef3
+SHA1: db2b938ff06bc0ad055076ec5e5ca8426d5bc94e
+SHA256: 6ff3a55e417cc83f6f8ac5bcf5641fb1674e6a0158fdf7a0a475f29ddea24842
+SHA512: b8e14807cb792f8054965a3dcabe51a797d9aaa74dcf41d7ebebe60e04b0ba969db875b83ee13008cd8907e94357fcb812a1bdb5b516411643328ed705a09a70
+Homepage: https://www.gnupg.org/
+Description: GNU privacy guard - S/MIME version
+ GnuPG is GNU's tool for secure communication and data storage.
+ It can be used to encrypt data and to create digital signatures.
+ It includes an advanced key management facility and is compliant
+ with the proposed OpenPGP Internet standard as described in RFC4880.
+ .
+ This package contains the gpgsm program. gpgsm is a tool to provide
+ digital encryption and signing services on X.509 certificates and the
+ CMS protocol. gpgsm includes complete certificate management.
+
+Package: libavcodec63
+Architecture: amd64
+Version: 7:9.1-3+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg (7:9.1-3)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 21162
+Depends: libaom3 (>= 3.2.0), libavutil61 (= 7:9.1-3+b1), libc6 (>= 2.43), libcairo2 (>= 1.2.4), libcodec2-1.2 (>= 1.2), libdav1d7 (>= 1.1.0), libglib2.0-0t64 (>= 2.12.0), libgsm1 (>= 1.0.18), libjxl0.13 (>= 0.8.0), liblzma5 (>= 5.1.1alpha+20120614), libmp3lame0 (>= 3.100), libopenjp2-7 (>= 2.1), libopus0 (>= 1.1), librav1e0.8 (>= 0.5.1), librsvg2-2 (>= 2.52.5), libshine4 (>= 3.1.0), libsnappy1v5 (>= 1.3.1), libspeex1 (>= 1.2~), libsvtav1enc4 (>= 4.0.1), libswresample7 (>= 7:9.1), libtheoradec2 (>= 1.2), libtheoraenc2 (>= 1.2), libtwolame0 (>= 0.3.10), libva2 (>= 2.9.0), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libvpl2 (>= 1:2.17.0), libvpx12 (>= 1.16.0), libwebp7 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libx264-165 (>= 2:0.165.3223+git20250910.0480cb0), libx265-224 (>= 4.4), libxvidcore4 (>= 1.2.2), libzvbi0t64 (>= 0.2.35), zlib1g (>= 1:1.2.0)
+Suggests: libcuda1, libnvcuvid1, libnvidia-encode1
+Filename: releases/download/2026.12.25.8/libavcodec63_7_3a9.1-3_b1_amd64.deb
+Size: 8138892
+MD5sum: 43c6041a1cd2882a94f81b7ee769b9b4
+SHA1: 7a851060e1b9789bffaa6efbe1da0dec459446dc
+SHA256: 76830c79f4bbe963408b2e0021e6a9da731416377ca9b3731fe7f6bf14ce16af
+SHA512: ef9909f156c2f397e954d4e15cd8b4c9cbe3757f72d5f374fc821072704b91f443e321dd128fee31037034cb0b34a3b54aba0c9cd54cf57a46ce2ab8e8c58b28
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library with de/encoders for audio/video codecs - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic encoding/decoding framework and
+ contains multiple decoders and encoders for audio, video and subtitle streams,
+ and several bitstream filters.
+ .
+ The shared architecture provides various services ranging from bit stream I/O
+ to DSP optimizations, and makes it suitable for implementing robust and fast
+ codecs as well as for experimentation.
+ .
+ This package contains the runtime files.
+
+Package: libavdevice63
+Architecture: amd64
+Version: 7:9.1-3+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg (7:9.1-3)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 262
+Depends: libasound2t64 (>= 1.0.27), libavc1394-0 (>= 0.5.3), libavcodec63 (>= 7:9.1), libavfilter12 (>= 7:9.1), libavformat63 (= 7:9.1-3+b1), libavutil61 (= 7:9.1-3+b1), libc6 (>= 2.34), libcdio-cdda2t64 (>= 10.2+2.0.0), libcdio-paranoia2t64 (>= 10.2+2.0.0), libdc1394-25 (>= 2.2.6), libdrm2 (>= 2.4.101), libiec61883-0 (>= 1.2.0), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libopenal1 (>= 1.14), libpulse0 (>= 0.99.1), libraw1394-11 (>= 2.1.2), libx11-6, libxcb-shape0, libxcb-shm0, libxcb-xfixes0, libxcb1, libxext6, libxv1 (>= 2:1.0.13)
+Filename: releases/download/2026.12.25.8/libavdevice63_7_3a9.1-3_b1_amd64.deb
+Size: 105224
+MD5sum: 0fdf5be27eae0cd10edfc6d2d0b08cd0
+SHA1: b0c3dabddb949a8fff44040df121b9db5a587860
+SHA256: 9ceba9515cb68edfb1ce08df327ec3c0668d3e82a1bcff1b8845c505bd335a9a
+SHA512: 9123827dd4ce9e8451e6ae816f1db265ad1105a48d78e428356d72bce0022ee8074ebca9b28873557e60a645de300f04ca95287619dd12e630902cc9394e3dd2
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library for handling input and output devices - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic framework for grabbing from and rendering to
+ many common multimedia input/output devices, and supports several input and
+ output devices, including Video4Linux2, VfW, DShow, and ALSA.
+ .
+ This package contains the runtime files.
+
+Package: libavfilter12
+Architecture: amd64
+Version: 7:9.1-3+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg (7:9.1-3)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 7481
+Depends: libass9 (>= 1:0.15.0), libavcodec63 (= 7:9.1-3+b1), libavformat63 (>= 7:9.1), libavutil61 (= 7:9.1-3+b1), libbs2b0 (>= 3.1.0+dfsg), libc6 (>= 2.43), libflite1 (>= 1.4-release-9~), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libfribidi0 (>= 0.19.2), libharfbuzz0b (>= 1.6.0), liblilv-0-0 (>= 0.14.2~dfsg0), libmysofa1 (>= 0.7~), libplacebo387 (>= 7.387.0), librubberband3 (>= 4.0.0+dfsg), libswresample7 (>= 7:9.1), libswscale10 (>= 7:9.1), libva2 (>= 1.7.3), libvidstab1.2 (>= 1.1.1), libvpl2 (>= 1:2.17.0), libzimg2 (>= 0.3.1), libzmq5 (>= 3.2.3+dfsg), ocl-icd-libopencl1 | libopencl1, ocl-icd-libopencl1 (>= 1.0) | libopencl-1.2-1, zlib1g (>= 1:1.1.4)
+Suggests: frei0r-plugins
+Filename: releases/download/2026.12.25.8/libavfilter12_7_3a9.1-3_b1_amd64.deb
+Size: 2579928
+MD5sum: 76446400130ad1d8b0aedb455085cb19
+SHA1: cd88af037f585599278637491d14ca38d70979ea
+SHA256: 85c9b2c4295f326365995052e830ef27cba3340df829945af94e54e22a13c078
+SHA512: 2179cae6f27ccd90c310450fc262cff65deb6100f3a3736b904a1820ffa888661bbcaf0bbecd6ffb0614082252bb05e740bc08aa441b83c324c921188dc0f958
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library containing media filters - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic audio/video filtering framework containing
+ several filters, sources and sinks.
+ .
+ This package contains the runtime files.
+
+Package: libavformat63
+Architecture: amd64
+Version: 7:9.1-3+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg (7:9.1-3)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 3552
+Depends: libavcodec63 (= 7:9.1-3+b1), libavutil61 (= 7:9.1-3+b1), libbluray4 (>= 1:0.2.2), libbz2-1.0, libc6 (>= 2.35), libchromaprint1 (>= 1.3.2), libcurl4-gnutls (>= 8.20.0-3~), libdvdnav4 (>= 6.1.0), libdvdread8t64 (>= 6.1.0), libgme0 (>= 0.5.5), libgnutls30t64 (>= 3.8.1), libopenmpt0t64 (>= 0.3.0), librabbitmq4 (>= 0.6.0), librist4 (>= 0.2.18+dfsg), libsrt1.5-gnutls (>= 1.5.7), libssh-4 (>= 0.8.0), libxml2-16 (>= 2.14.1), libzmq5 (>= 4.0.1+dfsg), zlib1g (>= 1:1.2.0.2)
+Filename: releases/download/2026.12.25.8/libavformat63_7_3a9.1-3_b1_amd64.deb
+Size: 1409564
+MD5sum: 21ef7bfa193b5c09158fee749f1fba7d
+SHA1: 17b613c45b86125bc3298f2f4de67415b67589e6
+SHA256: 694f2c3c293a200a6607a646f1c637fc23fd44244a191ae191f8d75c160072f5
+SHA512: a20e5c5083623f625f8b07c3c21f01c4728fd39eb98156c1e554a4a8b31b55ecfb02355383e78b21ff905f0c261650dc74b94ed96276f16a280c43ec9d7117b4
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library with (de)muxers for multimedia containers - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic framework for multiplexing and demultiplexing
+ (muxing and demuxing) audio, video and subtitle streams. It encompasses
+ multiple muxers and demuxers for multimedia container formats. It also
+ supports several input and output protocols to access a media resource.
+ .
+ This package contains the runtime files.
+
+Package: libavutil61
+Architecture: amd64
+Version: 7:9.1-3+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg (7:9.1-3)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 1343
+Depends: libc6 (>= 2.35), libdrm2 (>= 2.4.66), libva-drm2 (>= 1.3), libva-x11-2 (>= 1.3), libva2 (>= 2.21.0), libvdpau1 (>= 0.2), libvpl2 (>= 1:2.17.0), libx11-6, ocl-icd-libopencl1 | libopencl1, ocl-icd-libopencl1 (>= 1.0) | libopencl-1.2-1, zlib1g (>= 1:1.1.4)
+Filename: releases/download/2026.12.25.8/libavutil61_7_3a9.1-3_b1_amd64.deb
+Size: 467884
+MD5sum: e57691f2fa77699012501ba720f4029f
+SHA1: cb234e0e0dfecce17d8944f9799a1aaeab10be5a
+SHA256: ef82dabbfa13814b117b9851603784c076b3b951d8f044098db7932c7b035ffa
+SHA512: 7c9de5e2049a5d809e59cfb7ee43a8dc1f0045295c13709f827330a0f01dff10f7a1e7896f1b071a20f905860900428bbbbb6206d19c6f0c7b8ab6c3c70d5bff
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library with functions for simplifying programming - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library is a utility library to aid portable multimedia programming.
+ It contains safe portable string functions, random number generators, data
+ structures, additional mathematics functions, cryptography and multimedia
+ related functionality (like enumerations for pixel and sample formats).
+ It is not a library for code needed by both libavcodec and libavformat.
+ The goal for this library is to be modular, small, efficient and useful.
+ .
+ This package contains the runtime files.
+
+Package: libcap2-bin
+Architecture: amd64
+Version: 1:2.78-1+b3
+Multi-Arch: foreign
+Priority: important
+Section: utils
+Source: libcap2 (1:2.78-1)
+Maintainer: Christian Kastner <ckk@debian.org>
+Installed-Size: 138
+Depends: libc6 (>= 2.38), libcap2 (>= 1:2.63)
+Recommends: libpam-cap
+Breaks: libcap-bin
+Replaces: libcap-bin
+Filename: releases/download/2026.12.25.8/libcap2-bin_1_3a2.78-1_b3_amd64.deb
+Size: 36940
+MD5sum: eda91a47acff88ecda7a6ba6006fca38
+SHA1: e3355bbb156102f25510cb5a6318f4ba28a04b97
+SHA256: 9bf1530b74e7f19a078ce10e13ba673db9aa60bc4019d61d5bf3cefdffca1f1f
+SHA512: 9b6198bfbe5d3cf3893d3e0ad8015b2b5c79ac28e95642203bbb088863a747a1673d4f9a6d25dd2c6b1886201f94dcdfb9f06897c9bec4d35a338a2351982970
+Homepage: https://sites.google.com/site/fullycapable/
+Description: POSIX 1003.1e capabilities (utilities)
+ Libcap implements the user-space interfaces to the POSIX 1003.1e capabilities
+ available in Linux kernels. These capabilities are a partitioning of the all
+ powerful root privilege into a set of distinct privileges.
+ .
+ This package contains additional utilities.
+
+Package: libcap2
+Architecture: amd64
+Version: 1:2.78-1+b3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libcap2 (1:2.78-1)
+Maintainer: Christian Kastner <ckk@debian.org>
+Installed-Size: 95
+Depends: libc6 (>= 2.38)
+Filename: releases/download/2026.12.25.8/libcap2_1_3a2.78-1_b3_amd64.deb
+Size: 29004
+MD5sum: 840cbed1f9c49b5a7fb773543183775f
+SHA1: 1fc04d5f434cd33364790f91ecf0b25d50c75326
+SHA256: 6b16f2bb5c9b6613b82435aa31826b90dc9ce89acf0b065830a28a3f59420234
+SHA512: 3e14afbf023e2f89bea320eb864180e1ff4631d738add8911c18b9e400d30b44823d0d294364dfdd2be1626ec38c61ac3909a7cc3e75e22edd03648118b62a9f
+Homepage: https://sites.google.com/site/fullycapable/
+Description: POSIX 1003.1e capabilities (library)
+ Libcap implements the user-space interfaces to the POSIX 1003.1e capabilities
+ available in Linux kernels. These capabilities are a partitioning of the all
+ powerful root privilege into a set of distinct privileges.
+ .
+ This package contains the shared library.
+
+Package: libcom-err2
+Architecture: amd64
+Version: 1.47.4-1+b4
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: e2fsprogs (1.47.4-1)
+Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Installed-Size: 64
+Provides: libcom-err2t64 (= 1.47.4-1+b4), libcomerr2 (= 1.47.4-1+b4)
+Depends: libc6 (>= 2.38)
+Breaks: libcom-err2t64 (<< 1.47.0-2.4~exp1~), libcomerr2 (<< 1.43.9-1~)
+Replaces: libcom-err2t64, libcomerr2 (<< 1.43.9-1~)
+Filename: releases/download/2026.12.25.8/libcom-err2_1.47.4-1_b4_amd64.deb
+Size: 19604
+MD5sum: be400e392a81f3c033c0db7df86005c1
+SHA1: 921c3834573308fc6d8f81f041c9123f0e04e641
+SHA256: 8c15deb92442950e56298715168263556a7188c723c68f36004f26dce5e810c3
+SHA512: 2a18c1f8747c4f83c6007310008612d1293fa75a1e588a0312044c6e848b864f747eee4b589242a0cd61ba812e9507ebb063be627941bb43b621a2bf6169d9a6
+Homepage: http://e2fsprogs.sourceforge.net
+Description: common error description library
+ libcomerr is an attempt to present a common error-handling mechanism to
+ manipulate the most common form of error code in a fashion that does not
+ have the problems identified with mechanisms commonly in use.
+
+Package: libcurl4-gnutls
+Architecture: amd64
+Version: 8.24.0-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: curl
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Installed-Size: 1200
+Depends: libnghttp3-9 (>= 1.11.0~), libngtcp2-16 (>= 1.24.0), libbrotli1 (>= 0.6.0), libc6 (>= 2.34), libgnutls30t64 (>= 3.8.6), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 2.0.0), libldap2 (>= 2.6.2), libnettle8t64, libnghttp2-14 (>= 1.50.0), libngtcp2-crypto-gnutls8 (>= 1.22.0), libpsl5t64 (>= 0.16.0), libssh2-1t64 (>= 1.11.1), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Recommends: ca-certificates
+Breaks: libcurl3t64-gnutls (<< 8.20.0-3~)
+Replaces: libcurl3t64-gnutls (<< 8.20.0-3~)
+Filename: releases/download/2026.12.25.8/libcurl4-gnutls_8.24.0-1_amd64.deb
+Size: 477620
+MD5sum: dccb3df82104f8a6b33f7debfbe4c8eb
+SHA1: 0e8db8930566d4125d81fd4f97dfe31647eb78b1
+SHA256: e1aceca2aa533048abe35cc3e1efcf16288600c08bfc1c113a45ef4b8498712f
+SHA512: d4300ac2d3ef1550de991e3724d403f526da51b5c6049688d45fb95112964836ee7a4349dbf97a90bfc7097d37cbbcdde42e8b159521a1cd5d0e007cb41a6403
+Homepage: https://curl.se/
+Description: easy-to-use client-side URL transfer library (GnuTLS flavour)
+ libcurl is an easy-to-use client-side URL transfer library, supporting DICT,
+ FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3, POP3S,
+ RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET and TFTP.
+ .
+ libcurl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP
+ form based upload, proxies, cookies, user+password authentication (Basic,
+ Digest, NTLM, Negotiate, Kerberos), file transfer resume, http proxy tunneling
+ and more!
+ .
+ libcurl is free, thread-safe, IPv6 compatible, feature rich, well supported,
+ fast, thoroughly documented and is already used by many known, big and
+ successful companies and numerous applications.
+ .
+ SSL support is provided by GnuTLS.
+
+Package: libcurl4t64
+Architecture: amd64
+Version: 8.24.0-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: curl
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Installed-Size: 1209
+Provides: libcurl4 (= 8.24.0-1)
+Depends: libnghttp3-9 (>= 1.11.0~), libngtcp2-16 (>= 1.24.0), libbrotli1 (>= 0.6.0), libc6 (>= 2.34), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 2.0.0), libldap2 (>= 2.6.2), libnghttp2-14 (>= 1.50.0), libngtcp2-crypto-ossl0 (>= 1.24.0), libpsl5t64 (>= 0.16.0), libssh2-1t64 (>= 1.11.1), libssl3t64 (>= 3.5.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Recommends: ca-certificates
+Conflicts: libcurl3
+Breaks: libcurl4 (<< 8.24.0-1)
+Replaces: libcurl3, libcurl4
+Filename: releases/download/2026.12.25.8/libcurl4t64_8.24.0-1_amd64.deb
+Size: 483396
+MD5sum: 5285ff740bbf38e450ec0ff4144aee60
+SHA1: aba27189cf70ed219b2ec4b539eec8bf651f3136
+SHA256: 3d464629a781ed515a393a122cd4027128f3c9c2483037ab1a658112154cc902
+SHA512: 8de24f6024eeb9a5b3364cab6e694633f7e13be80aa0fc28da0525f830af6b9fc6a3a58b783e7643ba6cf02c5636876aecdd3f9a9263c3de11c6c33b7f5ab817
+Homepage: https://curl.se/
+Description: easy-to-use client-side URL transfer library (OpenSSL flavour)
+ libcurl is an easy-to-use client-side URL transfer library, supporting DICT,
+ FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3, POP3S,
+ RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET and TFTP.
+ .
+ libcurl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP
+ form based upload, proxies, cookies, user+password authentication (Basic,
+ Digest, NTLM, Negotiate, Kerberos), file transfer resume, http proxy tunneling
+ and more!
+ .
+ libcurl is free, thread-safe, IPv6 compatible, feature rich, well supported,
+ fast, thoroughly documented and is already used by many known, big and
+ successful companies and numerous applications.
+ .
+ SSL support is provided by OpenSSL.
+
+Package: libext2fs2t64
+Architecture: amd64
+Version: 1.47.4-1+b4
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: e2fsprogs (1.47.4-1)
+Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Installed-Size: 593
+Provides: e2fslibs (= 1.47.4-1+b4), libext2fs2 (= 1.47.4-1+b4)
+Depends: libc6 (>= 2.38), libcom-err2 (>= 1.43.9)
+Breaks: e2fslibs (<< 1.43.9-1~), libext2fs2 (<< 1.47.4-1)
+Replaces: e2fslibs (<< 1.43.9-1~), libext2fs2
+Filename: releases/download/2026.12.25.8/libext2fs2t64_1.47.4-1_b4_amd64.deb
+Size: 224056
+MD5sum: d000bb969486b0b857a232ffd13fb414
+SHA1: 073d2818e258c50267cef6e0634ea9a7b3cfd60a
+SHA256: 4bfef9a2622dff8979d73c45186619e044bf34a08493e74a7ab08edd7364e880
+SHA512: 362b60ecf034f98559f17d84b8e6fde26cecfcb4b003f9d936f4de73d9ed19b2f68665a44e0a539faca439055625f44d8e59b6110abd5590e0f5750cb3fdfaa3
+Homepage: http://e2fsprogs.sourceforge.net
+Description: ext2/ext3/ext4 file system libraries
+ The ext2, ext3 and ext4 file systems are successors of the original ext
+ ("extended") file system. They are the main file system types used for
+ hard disks on Debian and other Linux systems.
+ .
+ This package provides the ext2fs and e2p libraries, for userspace software
+ that directly accesses extended file systems. Programs that use libext2fs
+ include e2fsck, mke2fs, and tune2fs. Programs that use libe2p include
+ dumpe2fs, chattr, and lsattr.
+
+Package: libgme0
+Architecture: amd64
+Version: 0.6.6-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: game-music-emu
+Maintainer: Ileana Dumitrescu <ileanadumitrescu95@gmail.com>
+Installed-Size: 392
+Depends: libc6 (>= 2.38), libstdc++6 (>= 4.1.1), zlib1g (>= 1:1.1.4)
+Filename: releases/download/2026.12.25.8/libgme0_0.6.6-1_amd64.deb
+Size: 156600
+MD5sum: 079296634ccfcd46ea82cec5001f7ad5
+SHA1: ef0583b6cb29ad003379ce095a268d15fe975020
+SHA256: 3659958ce3324aacf802becaab420bf9dac08453d82402d99b560f206f540002
+SHA512: 58fce1826169382a491205c8e14c7426ae5291c15837014bda1b5d1699d26f447e440643e14252b5b28727590256b5b5baaa701aeb1d7fb23aa4e7050497a394
+Homepage: https://github.com/libgme/game-music-emu
+Description: Playback library for video game music files - shared library
+ game-music-emu is a collection of video game music file emulators that
+ support the following formats and systems:
+  * AY        ZX Spectrum/Amstrad CPC
+  * GBS       Nintendo Game Boy
+  * GYM       Sega Genesis/Mega Drive
+  * HES       NEC TurboGrafx-16/PC Engine
+  * KSS       MSX Home Computer/other Z80 systems (doesn't support FM sound)
+  * NSF/NSFE  Nintendo NES/Famicom (with VRC 6, Namco 106, and FME-7 sound)
+  * SAP       Atari systems using POKEY sound chip
+  * SPC       Super Nintendo/Super Famicom
+  * VGM/VGZ   Sega Master System/Mark III, Sega Genesis/Mega Drive, BBC Micro
+ .
+ This package contains the shared libraries necessary to run programs
+ using libgme.
+
+Package: libheif-plugin-dav1d
+Architecture: amd64
+Version: 1.23.7-2+b2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libheif (1.23.7-2)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 63
+Depends: libheif1 (= 1.23.7-2+b2), libc6 (>= 2.14), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Filename: releases/download/2026.12.25.8/libheif-plugin-dav1d_1.23.7-2_b2_amd64.deb
+Size: 23168
+MD5sum: d0ac10e1ea8fcfe0918ecde943d3ca91
+SHA1: 9581cdb894ad0e377bc7e1539cf79a56429ba1ac
+SHA256: ee8e36d643929ddcc842b85bc9308eb8195d621cddad403a8af7888dec6792e8
+SHA512: 8ff69974c45d33fbed579237f39a4721ed101fc69e7179be7a98612dfb2cf7b66c9499cf0b646d4661d88fe96c6c82a04d637c71f42e92d0c4cbf802d00acbf1
+Homepage: http://www.libheif.org
+Description: HEIF and AVIF file format decoder and encoder - dav1d plugin
+ libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
+ format decoder and encoder. There is partial support for ISO/IEC 23008-12:2022
+ (2nd Edition) capabilities.
+ .
+ HEIF and AVIF are new image file formats employing HEVC (H.265) or AV1 image
+ coding, respectively, for the best compression ratios currently possible.
+ .
+ libheif supports various codecs provided by plugins for image decoding and
+ encoding.
+ .
+ This package contains the dav1d plugin that uses dav1d to decode AV1 images.
+ .
+ dav1d: https://www.videolan.org/projects/dav1d.html
+
+Package: libheif-plugin-libde265
+Architecture: amd64
+Version: 1.23.7-2+b2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libheif (1.23.7-2)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 59
+Depends: libheif1 (= 1.23.7-2+b2), libc6 (>= 2.14), libde265-0 (>= 1.1.1), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Filename: releases/download/2026.12.25.8/libheif-plugin-libde265_1.23.7-2_b2_amd64.deb
+Size: 20812
+MD5sum: 215fa79f89aba64ab114b8efac37ced4
+SHA1: c85c231f856a9f3e69f1bc09efd6b2818b313d87
+SHA256: ade1ff9235a2090e50cc89cad427ea0146e6753ff2e1828e87fac32a0fade77d
+SHA512: 9504970ea9ec43c2fcecda7c6e528290d850b28c30023dd97cd2e0ae58beb46d3c56e75698d5035eecbc133f7d53c800f7d2c2bfb3c95089054d4aea45c88e94
+Homepage: http://www.libheif.org
+Description: HEIF and AVIF file format decoder and encoder - libde265 plugin
+ libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
+ format decoder and encoder. There is partial support for ISO/IEC 23008-12:2022
+ (2nd Edition) capabilities.
+ .
+ HEIF and AVIF are new image file formats employing HEVC (H.265) or AV1 image
+ coding, respectively, for the best compression ratios currently possible.
+ .
+ libheif supports various codecs provided by plugins for image decoding and
+ encoding.
+ .
+ This package contains the libde265 plugin that uses libde265 to decode HEVC
+ images.
+ .
+ libde265: https://www.libde265.org/
+
+Package: libheif1
+Architecture: amd64
+Version: 1.23.7-2+b2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libheif (1.23.7-2)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 2902
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsharpyuv0 (>= 1.6.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4), libheif-plugin-libde265 (= 1.23.7-2+b2), libheif-plugin-dav1d (= 1.23.7-2+b2) | libheif-plugin-aomdec (= 1.23.7-2+b2)
+Recommends: libheif-plugin-x265 (= 1.23.7-2+b2), libheif-plugin-aomenc (= 1.23.7-2+b2)
+Suggests: libheif-plugin-ffmpegdec (= 1.23.7-2+b2), libheif-plugin-jpegdec (= 1.23.7-2+b2), libheif-plugin-jpegenc (= 1.23.7-2+b2), libheif-plugin-j2kdec (= 1.23.7-2+b2), libheif-plugin-j2kenc (= 1.23.7-2+b2), libheif-plugin-kvazaar (= 1.23.7-2+b2), libheif-plugin-rav1e (= 1.23.7-2+b2), libheif-plugin-svtenc (= 1.23.7-2+b2)
+Filename: releases/download/2026.12.25.8/libheif1_1.23.7-2_b2_amd64.deb
+Size: 903024
+MD5sum: f1af5e0b1b884ffe452517840cc3c114
+SHA1: fd0572c4d4fdb9908ae3cdbe61bb6db688545eb9
+SHA256: e091e35cdacbb97a8218f04fb88d69b5b0e723c395e6ad971527a14e666133c4
+SHA512: ec9892428d9142f9bda5d65bb44b0277a5cc319359a21dc6ec09dddcaaa7299a6550065199c0e6b8cc82f451462482df939332f2d6158cbaa8e841c5d5f13870
+Homepage: http://www.libheif.org
+Description: HEIF and AVIF file format decoder and encoder - shared library
+ libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
+ format decoder and encoder. There is partial support for ISO/IEC 23008-12:2022
+ (2nd Edition) capabilities.
+ .
+ HEIF and AVIF are new image file formats employing HEVC (H.265) or AV1 image
+ coding, respectively, for the best compression ratios currently possible.
+ .
+ libheif supports various codecs provided by plugins for image decoding and
+ encoding.
+ .
+ This package contains the shared library.
+
+Package: libopenh264-8
+Architecture: amd64
+Version: 2.7.0+dfsg-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: openh264
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 1196
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Filename: releases/download/2026.12.25.8/libopenh264-8_2.7.0_dfsg-1_amd64.deb
+Size: 418388
+MD5sum: 1e8a5c2dda6cecdc09ed4ea345d88f5d
+SHA1: a5726bedc31775d21b0dc0fb57654b89217dacd4
+SHA256: 82dd50bc346cdc3ae3c4c88b68301311285431cff9eae890abc61ec411b4d546
+SHA512: 3d447eaeb8bf3d333bb2dbf7100c4180034ebdfa027b339ab310e247568cfa17803d6211e5b28f5f22e5ff7041d62c232d5511002dac88c49be163dd6df6464b
+Homepage: https://www.openh264.org
+Description: OpenH264 Video Codec
+ OpenH264 is a codec library which supports H.264 encoding and decoding.
+ It is suitable for use in real time applications such as WebRTC.
+
+Package: libparted2t64
+Architecture: amd64
+Version: 3.8-3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: parted
+Maintainer: Parted Maintainer Team <parted-maintainers@alioth-lists.debian.net>
+Installed-Size: 715
+Provides: libparted, libparted2 (= 3.8-3)
+Depends: dmidecode, libblkid1 (>= 2.17.2), libc6 (>= 2.38), libdevmapper1.02.1 (>= 2:1.02.197), libuuid1 (>= 2.16)
+Suggests: libparted-dev, libparted-i18n (= 3.8-3), parted
+Conflicts: libparted2 (<< 3.8-3)
+Replaces: libparted2
+Filename: releases/download/2026.12.25.8/libparted2t64_3.8-3_amd64.deb
+Size: 351664
+MD5sum: 063a07a086b77b122e4b69f3ca88653d
+SHA1: 616ab004418919d528c4bb73c6cc5afcae941c60
+SHA256: 7b2d7da2cf37fb5f357530feab3ab97e8dda97b079684ce9eab5ce54c723f337
+SHA512: b8c0b4b006cac6c6f219cd2faf2ca6d29038f4feceaf92cc73301ab84b40a61fba8d987f2f86176a0353ac630c1b359f1f55467aab7336f70de4a3ed50ccb1b5
+Homepage: https://www.gnu.org/software/parted
+Description: disk partition manipulator - shared library
+ GNU Parted is a program that allows you to create, destroy, resize,
+ move, and copy disk partitions. This is useful for creating space
+ for new operating systems, reorganizing disk usage, and copying data
+ to new hard disks.
+ .
+ This package contains the shared library.
+
+Package: libqt6concurrent6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 171
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 11)
+Breaks: libqt6concurrent6t64 (<< 6.11.2+dfsg-10)
+Replaces: libqt6concurrent6t64
+Filename: releases/download/2026.12.25.8/libqt6concurrent6_6.11.2_dfsg-10_amd64.deb
+Size: 38684
+MD5sum: 705ff02daddfd3651d4ebca4e67743c5
+SHA1: 0a6a6105ceae45263bc012fe5e9525142e2df978
+SHA256: c21dd5c2b4aa628bfac28721ea8de6dfbbb56b41c114a3079fcc9a05ce9a1605
+SHA512: f2e6d95386f8743453033650602a3c2411a33678a8b6390c482e684f1f181edaab50e462563612372e9126f21bf1037afd3bff6bf713484307ad7e25fa93b9ae
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 concurrent module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtConcurrent module contains functionality to support concurrent execution
+ of program code.
+
+Package: libqt6core6t64
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 7206
+Provides: libqt6core6 (= 6.11.2+dfsg-10), qt6-base-private-abi (= 6.11.2)
+Depends: shared-mime-info, libb2-1 (>= 0.98.1), libc6 (>= 2.35), libdouble-conversion3 (>= 2.0.0), libgcc-s1 (>= 12), libglib2.0-0t64 (>= 2.26.0), libicu78 (>= 78.1-1~), libpcre2-16-0 (>= 10.47), libstdc++6 (>= 14), liburing2 (>= 2.3), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.0)
+Recommends: qt6-translations-l10n
+Breaks: libqt6core5compat6 (<< 6.6.0~), libqt6core6 (<< 6.11.2+dfsg-10)
+Replaces: libqt6core6
+Filename: releases/download/2026.12.25.8/libqt6core6t64_6.11.2_dfsg-10_amd64.deb
+Size: 2077396
+MD5sum: 67f1cc5300ffc4a0deb165c1f0e1f002
+SHA1: 3adc1c41b31dcf43d5b268a43ec9ed1633efeca0
+SHA256: f6eaaf88c9ca168ae7958b29ad13601c3f2c6c04e52d541af84626ba00eddb85
+SHA512: 36035b88ae1a810ab77f96966c5c53c625f70cb5461f4c2a3a8071ee01f19c8de6e911eb2a711106b5fcbfdf7d262d7d8efaa54e277bf083e1beb9e6b73e8965
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 core module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtCore module contains core non-GUI functionality.
+
+Package: libqt6dbus6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1049
+Depends: libc6 (>= 2.14), libdbus-1-3 (>= 1.10), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
+Breaks: libqt6dbus6t64 (<< 6.11.2+dfsg-10)
+Replaces: libqt6dbus6t64
+Filename: releases/download/2026.12.25.8/libqt6dbus6_6.11.2_dfsg-10_amd64.deb
+Size: 293668
+MD5sum: 2ba7ce8f89df25e717cbe3e50fa0460c
+SHA1: c79926e9cfa512e998e629362df45b6540463a77
+SHA256: a30664207343b6fe5c2716fd77ed549f5579eb1de1fb37a0a9396f4f58514216
+SHA512: ded9c187f2926f1cc33d2c16026e4e3a0657dcaed09bb33a525fea842172f234440e87b208b5da037419a39b1f03192e046f04771d7946ede72bb21ff32fd369
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 D-Bus module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtDBus module is a Unix-only library that you can use to make Inter-Process
+ Communication using the D-Bus protocol.
+ .
+ Applications using the QtDBus module can provide services to other, remote
+ applications by exporting objects, as well as use services exported by those
+ applications by placing calls and accessing properties.
+
+Package: libqt6gui6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 12259
+Depends: fontconfig, libc6 (>= 2.43), libdrm2 (>= 2.4.62), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgcc-s1 (>= 12), libglib2.0-0t64 (>= 2.26.0), libglx0, libharfbuzz0b (>= 2.1.1), libice6 (>= 1:1.0.0), libinput10 (>= 1.19.1), libjpeg62-turbo (>= 1.3.1), libmd4c0 (>= 0.2.7), libmtdev1t64 (>= 1.0.8), libopengl0, libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libsm6 (>= 2:1.2.6), libstdc++6 (>= 12), libts0t64 (>= 1.15), libudev1 (>= 183), libx11-6, libx11-xcb1, libxcb-cursor0 (>= 0.0.99), libxcb-glx0, libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.12), libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xinput0 (>= 1.17.0), libxcb-xkb1, libxcb1 (>= 1.8), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.11.2), zlib1g (>= 1:1.1.4)
+Recommends: qt6-gtk-platformtheme, qt6-qpa-plugins, qt6-svg-plugins, qt6-wayland
+Breaks: crystal-dock (<< 2.16-2), libkf6idletime6 (<< 6.30.0-2), libmpvqt3 (<< 1.2.0-3+b1), libqt6gui6t64 (<< 6.11.2+dfsg-10), obs-studio (<< 32.2.2+ds-1+b2), virtualbox-qt (<< 7.2.22-dfsg-2), waycheck (<< 1.7.0-2)
+Replaces: libqt6gui6t64
+Filename: releases/download/2026.12.25.8/libqt6gui6_6.11.2_dfsg-10_amd64.deb
+Size: 3512576
+MD5sum: 23ad897ded17d228ac3fec7506ccbf84
+SHA1: de3dd1d685501f4862ddfbdaf706666d842b41a5
+SHA256: ff5733d65d716af1a39602f48b80d67fd7864997cffbfbe2b25c26fef763e22c
+SHA512: 09606341db03bc0f0a5f8e3f27a1be97da56db6d64d9b294ad93409426bac2e179e181a02f3404fc43757917aaff6e4813ce0b7ea22dae464a68198531926257
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 GUI module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtGui module extends QtCore with GUI functionality.
+
+Package: libqt6network6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 3023
+Depends: libssl3t64, libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.46.0), libgssapi-krb5-2 (>= 1.17), libproxy1v5 (>= 0.5.3), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libstdc++6 (>= 12), libzstd1 (>= 1.5.5), qt6-base-private-abi (= 6.11.2), zlib1g (>= 1:1.1.4)
+Breaks: libqt6network6t64 (<< 6.11.2+dfsg-10)
+Replaces: libqt6network6t64
+Filename: releases/download/2026.12.25.8/libqt6network6_6.11.2_dfsg-10_amd64.deb
+Size: 880344
+MD5sum: 8bb8a4c3b2e9c47a08990a7050174c70
+SHA1: 0ad2252e069499bc2b4baaf93a915741f608bd73
+SHA256: ab6f21071c60e81542a78e133063df9fb9d814edb26ae35e84931c830bbd60f2
+SHA512: 228859d30cff99d3bb8955c44633f7e8fdcb7f2e4754816f644b3fff9c83aa7a1d04d9963d7d3373fb14c7dbcb52d507a2db1ddae53715e4d34d3d25be1cc9f7
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 network module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtNetwork module offers classes that allow you to write TCP/IP clients and
+ servers. It provides classes to make network programming easier and portable.
+
+Package: libqt6opengl6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1829
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.62), libegl1, libgbm1 (>= 17.1.0~rc2), libinput10 (>= 1.19.1), libmtdev1t64 (>= 1.0.8), libopengl0, libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.9.1), libstdc++6 (>= 12), libts0t64 (>= 1.15), libudev1 (>= 183), libx11-6, libx11-xcb1, libxcb1, libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.11.2)
+Breaks: libqt6opengl6t64 (<< 6.11.2+dfsg-10)
+Replaces: libqt6opengl6t64
+Filename: releases/download/2026.12.25.8/libqt6opengl6_6.11.2_dfsg-10_amd64.deb
+Size: 461412
+MD5sum: f2a53252e079419ffcea7ad77d258815
+SHA1: 8c637db3e513107eebe5dca488be9c16cb60c2d4
+SHA256: 04d493b42c3dd404f09ecee971f2ef22bc08f98fa787d25d0987962961cad380
+SHA512: 0a6ce8ee813b04f27c0179853a3b91c4987b43e003105fbf93f2f91a099572e7d609aa7b46c43cea898eddea8f7c07530b579037d7eafeb608d14335db49e0ba
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 OpenGL module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtOpenGL module offers classes that make it easy to use OpenGL in Qt
+ applications.
+ .
+ OpenGL is a standard API for rendering 3D graphics. OpenGL only deals with 3D
+ rendering and provides little or no support for GUI programming issues.
+
+Package: libqt6openglwidgets6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 208
+Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8.2), libqt6opengl6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
+Breaks: libqt6openglwidgets6t64 (<< 6.11.2+dfsg-10)
+Replaces: libqt6openglwidgets6t64
+Filename: releases/download/2026.12.25.8/libqt6openglwidgets6_6.11.2_dfsg-10_amd64.deb
+Size: 48228
+MD5sum: 8ace606f63b2b7ce202cac4eff1a8e7e
+SHA1: ae2764abd30b65f23898f601da2e620c0cb4c562
+SHA256: 6db967a893ae9b1172e5eea47a45655f34ed0f6c782d753b46a8f9f80d7c2859
+SHA512: 1b624ab7edee18b50cb41e391e7d5a97a9d1ed3bc5f7de28d2a7d1223cfb03538a434ee19823e9815cf87ebf998039cb7dabdb9d8a2a37a5a9c381044f3e5de8
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 OpenGL widgets module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtOpenGL module offers classes that make it easy to use OpenGL in Qt
+ applications.
+ .
+ OpenGL is a standard API for rendering 3D graphics. OpenGL only deals with 3D
+ rendering and provides little or no support for GUI programming issues.
+ .
+ The OpenGL widgets module provides the widget for rendering OpenGL graphics.
+
+Package: libqt6pdf6
+Architecture: amd64
+Version: 6.140.0+dfsg-1+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-webengine (6.140.0+dfsg-1)
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 4449
+Provides: qt6-pdf-private-abi (= 6.140.0)
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libopenjp2-7 (>= 2.5.0), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.8), libqt6network6 (>= 6.8), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), zlib1g (>= 1:1.1.4)
+Filename: releases/download/2026.12.25.7/libqt6pdf6_6.140.0_dfsg-1_b1_amd64.deb
+Size: 1898556
+MD5sum: 7ddc8a4771acbf2fe83dac40c1f1a195
+SHA1: c3c0713b8e300f6091011a96ea59adb5c286b499
+SHA256: 432becd878de989c0d319bb94a67bc2d6813e21b13b3fe7cfdb7a26a7575ec2a
+SHA512: b7192f61e27fda747a6128eb041fe40a32a10bcc1d876e77977079deed6434419e39150d865cdb5a3da8d929addaface099161cfe880e08bf6caf3829640d70f
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 PDF library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt PDF module contains classes and functions for rendering PDF documents.
+ .
+ This package contains the Qt 6 PDF library.
+
+Package: libqt6pdfquick6
+Architecture: amd64
+Version: 6.140.0+dfsg-1+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-webengine (6.140.0+dfsg-1)
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 859
+Depends: libc6 (>= 2.38), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8), libqt6pdf6 (>= 6.6.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.8), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-pdf-private-abi (= 6.140.0)
+Filename: releases/download/2026.12.25.7/libqt6pdfquick6_6.140.0_dfsg-1_b1_amd64.deb
+Size: 191648
+MD5sum: ab64fdadf865abb36515387d9e0fd383
+SHA1: 66954fcc359dcde6722888705a8d5c584885ebec
+SHA256: d7523a8e980c1f9fc55e400e2e3d84fceb0fe288f8f8968dbcd0fa3e55963f9b
+SHA512: 1f3572f2f60b6950f9cd59ce2164ae8a85f6a8ccf412e79e1491912102cf9c28aa646b849d21c024886aa97fffa5432a577e5dcd7b0934cc7face437032b8973
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 PDF Quick library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt PDF module contains classes and functions for rendering PDF documents.
+ .
+ This package contains the Qt 6 PDF Quick library.
+
+Package: libqt6printsupport6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 823
+Depends: libc6 (>= 2.14), libcups2t64 (>= 1.4.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
+Recommends: libcups2
+Breaks: libqt6printsupport6t64 (<< 6.11.2+dfsg-10)
+Replaces: libqt6printsupport6t64
+Filename: releases/download/2026.12.25.8/libqt6printsupport6_6.11.2_dfsg-10_amd64.deb
+Size: 227740
+MD5sum: a9f7c6819cd14b85f6e84f7bb3416a3f
+SHA1: c785102c0fa9101f7750a8d572f2778798f6fffd
+SHA256: cf3131a03b2622d6b2d5895fb1e151a221adff1ebec47b1b13b6a234292bb8ff
+SHA512: e12f19d4813dcca8df96aa997b552007383de555705b7e76c15e2595494067ac3b08e7fa52c83e99fb78e54381a4c819ab0d1fa4f9a610a06a914efd874e0838
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 print support module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtPrintSupport module provides classes to make printing easier and
+ portable.
+
+Package: libqt6sql6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 536
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
+Recommends: libqt6sql6-sqlite | libqt6sql6-mysql | libqt6sql6-odbc | libqt6sql6-psql | libqt6sql6-ibase
+Breaks: libqt6sql6t64 (<< 6.11.2+dfsg-10)
+Replaces: libqt6sql6t64
+Filename: releases/download/2026.12.25.8/libqt6sql6_6.11.2_dfsg-10_amd64.deb
+Size: 157404
+MD5sum: ac1d3527c23e75b7b75e1f04e05690d7
+SHA1: 028d25839ec1160f1fb6934f3ace27a4fdd0d928
+SHA256: 36f8cc63dc83f52ab48de90bf2e8e0cc678429427b03c471a8c2e4ca08d17dd6
+SHA512: af5f31ac67188d46b91bf9994a9b10e1f3621bf47d1067913d6efa9121bf0e191cacf12509cbf3a9c7f4ad8b92b80daac579a1ef68a9d6510f42e225c7cc17e5
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 SQL module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtSql module helps you provide seamless database integration to your Qt
+ applications.
+
+Package: libqt6test6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 652
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 12), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
+Breaks: libqt6test6t64 (<< 6.11.2+dfsg-10)
+Replaces: libqt6test6t64
+Filename: releases/download/2026.12.25.8/libqt6test6_6.11.2_dfsg-10_amd64.deb
+Size: 201516
+MD5sum: 90c25d8fc5a5e56fd1bcea9ce0f0a764
+SHA1: 2c2e66fd542143a4cbd5765ab75e4df80e317cb3
+SHA256: d59b3e1697652aca1bfbdbb0766981525da24846f1ba570c2f758057e0d8134e
+SHA512: ab71b207024ecc31454e49423e42ec47972b80e343edb737c80830ad1d6e9218fff296729dd2bc8504464c0c834b57370cb80d56f3ed16b3269f0c8be9fc8690
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 test module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtTest module provides classes for unit testing Qt applications and
+ libraries.
+
+Package: libqt6waylandclient6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1908
+Depends: libc6 (>= 2.14), libegl1, libopengl0, libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6opengl6 (>= 6.1.2), libstdc++6 (>= 12), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.8.1), libwayland-egl1 (>= 1.15.0), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.11.2)
+Breaks: qt6-wayland (<< 6.10.2~)
+Replaces: qt6-wayland (<< 6.10.2~)
+Filename: releases/download/2026.12.25.8/libqt6waylandclient6_6.11.2_dfsg-10_amd64.deb
+Size: 387588
+MD5sum: 894e878caf4821bbbeb62b1a48b876eb
+SHA1: f68ceb98df735afd9a14563aabe13af66c6afc53
+SHA256: a406a4df6558c11b79fa173cc5ea7cf8321190428f080b13276e7736bd218210
+SHA512: f983764c7970f3245b42b12a59b206fea7d87c3d46b45e41de62ce1987aa45794916cb0765984a94a108415fdf7d21bfa020fe0ecc437518eeb765ba07701a9a
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Wayland client module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt Wayland Client library provides the necessary functions for an
+ application to act as a Wayland client and connect to a Wayland compositor.
+
+Package: libqt6widgets6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 9113
+Depends: libc6 (>= 2.35), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
+Breaks: libqt6widgets6t64 (<< 6.11.2+dfsg-10)
+Replaces: libqt6widgets6t64
+Filename: releases/download/2026.12.25.8/libqt6widgets6_6.11.2_dfsg-10_amd64.deb
+Size: 2790524
+MD5sum: cf20bec04d9f43aa7832011193f5ba08
+SHA1: 627d0dbc2b004d5792701ebe24d7c1bb154ddfa1
+SHA256: b104a8e11df66b2994e3243c91472fab01573d0a6c0c532522a7c8753b942cd2
+SHA512: 4018be6f8e28aeee66e8f8d4ad51f7ce296c1d7a800e89e1faa63f346378408d1ec0b21e93745714c1a5eb5275269e1af662ac32f2f5de790ce3b1038c634cf0
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 widgets module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtWidgets module extends QtGui with C++ widget functionality.
+
+Package: libqt6wlshellintegration6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 505
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6waylandclient6 (>= 6.11.2), libstdc++6 (>= 12), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.11.2)
+Breaks: qt6-wayland (<< 6.10.2~)
+Replaces: qt6-wayland (<< 6.10.2~)
+Filename: releases/download/2026.12.25.8/libqt6wlshellintegration6_6.11.2_dfsg-10_amd64.deb
+Size: 99376
+MD5sum: 7dda5337f7866d53342580b792b1beb6
+SHA1: fc6e434ef6f2ebe2ff3a7ca7439824916be01b3e
+SHA256: d3bf77bc1302ba629f3481682af36fe64f9a7e17feeb61cb79a222037978d18a
+SHA512: 71783bdd73af6d8449c1f1f5196a277387df26da671ab8607c91f21b9c9c479d9c08229638a580a0b473a932496da628de92625969ba1efd40516efb33da36c8
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Wayland ShellIntegration library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ QtWayland is a Qt 6 module that wraps the functionality of Wayland.
+ .
+ This package contains the Qt 6 Wayland ShellIntegration library.
+
+Package: libqt6xml6
+Architecture: amd64
+Version: 6.11.2+dfsg-10
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-base
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 337
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
+Breaks: libqt6xml6t64 (<< 6.11.2+dfsg-10)
+Replaces: libqt6xml6t64
+Filename: releases/download/2026.12.25.8/libqt6xml6_6.11.2_dfsg-10_amd64.deb
+Size: 88684
+MD5sum: cac6ad0a63a8ceb0b26923834158937a
+SHA1: 3aa27fa79d07143cdfca822a18103b7052d2b12e
+SHA256: 208a75e68ae7d04b47f64568fc53a0ddd75e8e7a33f84e6d857e073d33f17c43
+SHA512: d9024b72eda85c2edbad2bb058f8ace1091e7002d941a0bad3bf33a7ecd4b7e3c08df13ff8d7dd5ea2a57f1e7a0c31c911d40291253a7cc3ab791b995f1fe125
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 XML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtXml module provides a stream reader and writer for XML documents,
+ and C++ implementations of SAX and DOM.
+
+Package: libqtermwidget6-2
+Architecture: amd64
+Version: 2.5.0-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qtermwidget
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 764
+Depends: qtermwidget-data (= 2.5.0-1), libc6 (>= 2.38), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 13.1), libutf8proc3 (>= 2.9.0)
+Recommends: fonts-hack
+Filename: releases/download/2026.12.25.8/libqtermwidget6-2_2.5.0-1_amd64.deb
+Size: 245284
+MD5sum: 88928ce5b0dfc58c2f98c14825d4929e
+SHA1: 419597f7b5c6a7b56a41906e08a22d3a82271925
+SHA256: c4c894c19d7a6494539d55984f7bf123d5476d38d39a1a50eac060338ed61fba
+SHA512: fda3e89ee20787817fca7599084f30030b32a3f5583a93b8a1b79d8d8b08b5137b394e3e06ea8690f86b4c6f28c4252c6c6f8c2b35b781569c2f6eebdd72d08b
+Homepage: https://github.com/lxqt/qtermwidget
+Description: Terminal emulator widget for Qt 6 (shared libraries)
+ QTermWidget is a Unicode-enabled, embeddable Qt widget that can be used as
+ built-in console or terminal emulation widget.
+ .
+ This package provides the shared libraries.
+
+Package: librsvg2-2
+Architecture: amd64
+Version: 2.63.5-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: librsvg
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 6150
+Depends: libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.15.8), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.54.0), libpango-1.0-0 (>= 1.58.2), libpangocairo-1.0-0 (>= 1.58.2), libxml2-16 (>= 2.14.1)
+Recommends: librsvg2-common
+Suggests: librsvg2-bin
+Filename: releases/download/2026.12.25.8/librsvg2-2_2.63.5-1_amd64.deb
+Size: 1838324
+MD5sum: df1bda68f829561cf5645479519fa024
+SHA1: f19edc32f31d080b84857b7c056761ddac315b1d
+SHA256: 60a397214f4d8bd269998a0eafa76d0795d59ac9a6e69653cc9cac01c06b9e6e
+SHA512: 4f8f91a6d18d49481e27e6aa4935e283438d6796ede95f06cfe07817aca02768c2e4953ffbdb19dd6ae9983ab086dd0bb01bb9f9d316438d375605f278306cde
+Homepage: https://gnome.pages.gitlab.gnome.org/librsvg/
+Description: SAX-based renderer library for SVG files (runtime)
+ The rsvg library is an efficient renderer for Scalable Vector Graphics
+ (SVG) pictures.
+ .
+ This package contains the runtime library, necessary to run
+ applications using librsvg.
+
+Package: libshine4
+Architecture: amd64
+Version: 4.0.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: shine
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 397
+Depends: libc6 (>= 2.14)
+Filename: releases/download/2026.12.25.8/libshine4_4.0.1-1_amd64.deb
+Size: 194300
+MD5sum: 7f824ab7498ae6a4bd2f45123bed651d
+SHA1: 9b676c0e4442fce616eb26a3a548fab35dc0231d
+SHA256: f9e050a23ace7d5173a6ed2c0436b74c02f5148b863d3cdc8d38fe100ca2dc7b
+SHA512: 13789e3fe1e637cc2c64c963b02a8844be8b371dc840d873c89f40bd6ce5f92f400cc5e93a4bc4988c9f1698c0bb4776943f1bac158022588a2e42ff36547529
+Homepage: https://github.com/toots/shine
+Description: Fixed-point MP3 encoding library - runtime files
+ Shine can be used to encode audio data on architectures with no floating
+ point processing unit (FPU) at a much better rate than encoding
+ libraries implemented using floating-point arithmetic.
+ .
+ This package contains the files needed to run a program compiled using
+ Shine.
+
+Package: libsqlite3-0
+Architecture: amd64
+Version: 3.55.0-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: sqlite3
+Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Installed-Size: 2049
+Depends: libc6 (>= 2.38)
+Breaks: crowdsec (<< 1.4), python-migrate (<< 0.11.0-4~), python3-migrate (<< 0.11.0-4~)
+Filename: releases/download/2026.12.25.8/libsqlite3-0_3.55.0-1_amd64.deb
+Size: 1041360
+MD5sum: 943dd9af9048cc2e656e90689aa5d9ac
+SHA1: 3497aa47974951a3d9385beb9bd7f4559a13a4f5
+SHA256: ffc824ffcf0031d997987da0fcca9991bf0e58b650e96f7f1625bef18d1ebfb0
+SHA512: 2730288df78067ce028625055e8a70db378b2805c2d5b4b2eba24d2a7eff54b25457392b64774cd877c01be8ea609008ab7990980a01cc2cce22503f398cd2c3
+Homepage: https://www.sqlite.org/
+Description: SQLite 3 shared library
+ SQLite is a C library that implements an SQL database engine.
+ Programs that link with the SQLite library can have SQL database
+ access without running a separate RDBMS process.
+
+Package: libss2
+Architecture: amd64
+Version: 1.47.4-1+b4
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: e2fsprogs (1.47.4-1)
+Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Installed-Size: 76
+Provides: libss2t64 (= 1.47.4-1+b4)
+Depends: libc6 (>= 2.34), libcom-err2 (>= 1.43.9)
+Breaks: libss2t64 (<< 1.47.0-2.4~exp1~)
+Replaces: e2fsprogs (<< 1.34-1), libss2t64
+Filename: releases/download/2026.12.25.8/libss2_1.47.4-1_b4_amd64.deb
+Size: 24704
+MD5sum: 2cb3458089f8218cecc5501b70c67e3f
+SHA1: b68f73f6f90f075f8206dc3e47b1167118cde87d
+SHA256: cb3e5d577172106fbc4adbcf28a839f2d28bc650f3b3448e8ea954f8faacc40d
+SHA512: 159ddca1aa5928a40388976d5596d85ea05f00c748d973394fbaeb4920fc1c3b18a205c2dd8859cd75cd62d65d8baf32d06870736729218450aebe941db31c28
+Homepage: http://e2fsprogs.sourceforge.net
+Description: command-line interface parsing library
+ libss provides a simple command-line interface parser which will
+ accept input from the user, parse the command into an argv argument
+ vector, and then dispatch it to a handler function.
+ .
+ It was originally inspired by the Multics SubSystem library.
+
+Package: libswresample7
+Architecture: amd64
+Version: 7:9.1-3+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg (7:9.1-3)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 286
+Depends: libavutil61 (>= 7:9.1), libc6 (>= 2.34), libsoxr0 (>= 0.1.0)
+Filename: releases/download/2026.12.25.8/libswresample7_7_3a9.1-3_b1_amd64.deb
+Size: 110116
+MD5sum: e8be071b7fd555967b555c90f8f4ff98
+SHA1: 53c6108b5bc3cdd6afa3c86a10405898ec0c4291
+SHA256: 6236262728ea3a8d3e722879c9f1cfe9fe982c26d06f24fe0e89c5b9ed54eda1
+SHA512: 9636b4d06aa892d142761943f087b829c227d03098160d3988a1b3bea690900a98c11b8a0d0716a0d0d962dedba9752ac44a0edbb65119572ade4aefcf1f6f72
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library for audio resampling, rematrixing etc. - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library performs highly optimized audio resampling, rematrixing
+ and sample format conversion operations.
+ Specifically, this library performs the following conversions:
+  * Resampling is the process of changing the audio rate, for example from a
+    high sample rate of 44100Hz to 8000Hz. Audio conversion from high to low
+    sample rate is a lossy process. Several resampling options and algorithms
+    are available.
+  * Rematrixing is the process of changing the channel layout, for example from
+    stereo to mono. When the input channels cannot be mapped to the output
+    streams, the process is lossy, since it involves different gain factors
+    and mixing. Various other audio conversions (e.g. stretching and padding)
+    are enabled through dedicated options.
+  * Format conversion is the process of converting the type of samples, for
+    example from 16-bit signed samples to unsigned 8-bit or float samples.
+    It also handles packing conversion, when passing from packed layout (all
+    samples belonging to distinct channels interleaved in the same buffer), to
+    planar layout (all samples belonging to the same channel stored in a
+    dedicated buffer or "plane").
+ .
+ This package contains the runtime files.
+
+Package: libswscale10
+Architecture: amd64
+Version: 7:9.1-3+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg (7:9.1-3)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 2070
+Depends: libavutil61 (= 7:9.1-3+b1), libc6 (>= 2.43), zlib1g (>= 1:1.1.4)
+Filename: releases/download/2026.12.25.8/libswscale10_7_3a9.1-3_b1_amd64.deb
+Size: 571496
+MD5sum: c2c9e70362f9f58d3ac3c385948c992d
+SHA1: 062f258d05696ffa152556f57ae4f650899f0f48
+SHA256: 86b6d31942ddaea8bbf25d7d0d5dae7554f6b8e62a1cd8e602d588df6a50a754
+SHA512: 02ed546e1f2a3e4a1d3cd280598e6cabd7df5a506234f7c7df7af35df66aa89e1887e6932dc6064ec8c4ab25eee5f26086107bda2e0fd40dea828ede6ac75807
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library for image scaling and various conversions - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library performs highly optimized image scaling and colorspace and pixel
+ format conversion operations.
+ Specifically, this library performs the following conversions:
+  * Rescaling is the process of changing the video size. Several rescaling
+    options and algorithms are available. This is usually a lossy process.
+  * Pixel format conversion is the process of converting the image format and
+    colorspace of the image, for example from planar YUV420P to RGB24 packed.
+    It also handles packing conversion, that is converts from packed layout
+    (all pixels belonging to distinct planes interleaved in the same buffer),
+    to planar layout (all samples belonging to the same plane stored in a
+    dedicated buffer or "plane"). This is usually a lossy process in case the
+    source and destination colorspaces differ.
+ .
+ This package contains the runtime files.
+
+Package: libvlc5
+Architecture: amd64
+Version: 3.0.24-6+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: vlc (3.0.24-6)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 307
+Depends: libc6 (>= 2.34), libvlccore9 (>= 3.0.24)
+Recommends: libvlc-bin (= 3.0.24-6+b1)
+Filename: releases/download/2026.12.25.8/libvlc5_3.0.24-6_b1_amd64.deb
+Size: 145944
+MD5sum: aefd4c9b9372caafe2dbada038da4a53
+SHA1: c4515c49ef6fdd03e9fcb2e2bda40cc2738af83e
+SHA256: fe21309e6ef8e6311f95aecff62240138b561a536ba08a94596dfc09a2705091
+SHA512: 24eb2b16381ce9d6cf0d98a55d3d54ab692e9349a90065d2711bab3491b82b97525607cee1bd7ae302b6d0e9f206a21b1cf48e7a2c82835bf460bb023c4613f6
+Homepage: https://www.videolan.org/vlc/
+Description: multimedia player and streamer library
+ VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
+ DivX, MOV, WMV, QuickTime, WebM, FLAC, MP3, Ogg/Vorbis files, DVDs, VCDs,
+ podcasts, and multimedia streams from various network sources.
+ .
+ This package contains the shared library required by applications using VLC
+ features.
+
+Package: libvlccore9
+Architecture: amd64
+Version: 3.0.24-6+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: vlc (3.0.24-6)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 1314
+Provides: vlc-plugin-abi-3-0-0ft64
+Depends: libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libidn12 (>= 1.13)
+Recommends: libproxy-tools
+Filename: releases/download/2026.12.25.8/libvlccore9_3.0.24-6_b1_amd64.deb
+Size: 538024
+MD5sum: 8a70fd6347f2e3ef1c24e028840965d8
+SHA1: 087d0561278cfb71ee1c1b389379a1e7edb19cee
+SHA256: bf6780f9dbcff31aecd9c8b0e46c2d8853d529a144951d76948dd68d824faf41
+SHA512: d6283d2b47cde5b41db2750b4905ce0011cdc404e51f4ffe1546e84047f2a9f8dec0e95c7d7920853b1ac2236d83ac72b6dfab20d9742f8f3d05f548b88c5e81
+Homepage: https://www.videolan.org/vlc/
+Description: base library for VLC and its modules
+ VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
+ DivX, MOV, WMV, QuickTime, WebM, FLAC, MP3, Ogg/Vorbis files, DVDs, VCDs,
+ podcasts, and multimedia streams from various network sources.
+ .
+ This package contains the shared library required by VLC modules and libvlc.
+
+Package: libx265-224
+Architecture: amd64
+Version: 4.4-4
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: x265
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 17407
+Depends: libc6 (>= 2.38), libnuma1 (>= 2.0.11), libstdc++6 (>= 13.1)
+Filename: releases/download/2026.12.25.8/libx265-224_4.4-4_amd64.deb
+Size: 1313596
+MD5sum: 6e8fe9bc4323dedd007485313d738c19
+SHA1: edb5d4516b562f0741755a78caa3780ca4c81d62
+SHA256: 9c35d152a5076a9b02a3023b04dd473979eb37139ac8f40e51e572b95b26d883
+SHA512: 944dde6eaf28746e7821c1ba9350a6e1e090963b0f3cb0d5b05888aa87032aeaab88be9e3829b49787c2575d75d23bb6c7b3497dea1ab8c155952a5076613164
+Homepage: https://github.com/Multicorewareinc/x265
+Description: H.265/HEVC video stream encoder (shared library)
+ libx265 is an encoding library for creating H.265/High Efficiency Video Coding
+ (HEVC) video streams.
+ .
+ This package contains the shared library.
+
+Package: libxt6t64
+Architecture: amd64
+Version: 1:1.3.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libxt
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 505
+Provides: libxt6 (= 1:1.3.1-1)
+Depends: libc6 (>= 2.38), libice6 (>= 1:1.0.0), libsm6 (>= 2:1.2.6), libx11-6
+Breaks: libxt6 (<< 1:1.3.1-1)
+Replaces: libxt6
+Filename: releases/download/2026.12.25.8/libxt6t64_1_3a1.3.1-1_amd64.deb
+Size: 199072
+MD5sum: b4ade0a70d4d8f542c84c4a3f6da47b4
+SHA1: 812740f9bf22c8f0f983d847386b8395b9aeb221
+SHA256: b6f2d12f454c4f0e0ad8ad120d299705b08d00e972c180b0aa8c73520aac7e24
+SHA512: 3376e97ffc39b1bcff08cb25c296f6941196dcbbee03e5f8b1f30bff8357b21eb2f17cfc1054c35778a028099c23fddb719a9d50ad401e1b83b0cb5f0b6759c5
+Description: X11 toolkit intrinsics library
+ libXt provides the X Toolkit Intrinsics, an abstract widget library upon
+ which other toolkits are based.  Xt is the basis for many toolkits, including
+ the Athena widgets (Xaw), and LessTif (a Motif implementation).
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ git://anongit.freedesktop.org/git/xorg/lib/libXt
+
+Package: libzstd1
+Architecture: amd64
+Version: 1.6.0+dfsg-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libzstd
+Maintainer: Otto Kekäläinen <otto@debian.org>
+Installed-Size: 989
+Depends: libc6 (>= 2.34)
+Filename: releases/download/2026.12.25.8/libzstd1_1.6.0_dfsg-1_amd64.deb
+Size: 343144
+MD5sum: af66df4667e6489ff70a921d71e01cfb
+SHA1: f7650d7ce16a15c322468598f38c646a108035b4
+SHA256: e7b743bddfc8fdbaac9c4ea8891c05ed21b8ac7a878069ceae3d550c5679f490
+SHA512: ccffea8c6c944586e608bd99e461adce7374aedc1f8c49f36426ae45452784017c3472e834e14b808fcb794d0f9bd97f349d8caa35aa16dae0162773eb4f25b4
+Homepage: https://github.com/meta/zstd
+Description: fast lossless compression algorithm
+ Zstd, short for Zstandard, is a fast lossless compression algorithm, targeting
+ real-time compression scenarios at zlib-level compression ratio.
+ .
+ This package contains the shared library.
+
+Package: logsave
+Architecture: amd64
+Version: 1.47.4-1+b4
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Source: e2fsprogs (1.47.4-1)
+Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Installed-Size: 54
+Depends: libc6 (>= 2.34)
+Breaks: e2fsprogs (<< 1.45.3-1)
+Replaces: e2fsprogs (<< 1.45.3-1)
+Filename: releases/download/2026.12.25.8/logsave_1.47.4-1_b4_amd64.deb
+Size: 19364
+MD5sum: 873b654692750a94074d952f225b0e90
+SHA1: 7a3c9abf33835caac35f15870bc9cc4ef3ac40f7
+SHA256: 77970d9d8444f3d7c609fa673a58b0c460155079cbae96f31f59825d6af09e3c
+SHA512: 7dbf743583e29422ee695a0dbdb146bb843fe3d8c9f2529f3ffe8aaa92cd82b4f93c42bef2b46a193834b90b37c4bad6007b5c2d120b5f20d7f149a0717d891d
+Homepage: http://e2fsprogs.sourceforge.net
+Description: save the output of a command in a log file
+ The logsave program will execute cmd_prog with the specified
+ argument(s), and save a copy of its output to logfile.  If the
+ containing directory for logfile does not exist, logsave will
+ accumulate the output in memory until it can be written out.  A copy
+ of the output will also be written to standard output.
+
+Package: lxqt-system-theme
+Architecture: all
+Version: 2.5.0-1
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: lxqt-themes
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 1074
+Depends: x11-utils
+Recommends: papirus-icon-theme | breeze-icon-theme | faenza-icon-theme | oxygen-icon-theme
+Breaks: lxqt-common (<< 0.12.0)
+Replaces: lxqt-common (<< 0.12.0)
+Filename: releases/download/2026.12.25.8/lxqt-system-theme_2.5.0-1_all.deb
+Size: 897396
+MD5sum: 04a5e90f0a0a6d115af41061f2bb77e6
+SHA1: 34aec01e97907598cfc0fd6335c5256bf030b263
+SHA256: 754bc7f9d5be00cb4bba2f918a3c6922d8969203f3e6ee91c81583e44372e09a
+SHA512: 0408951bd2278118b41a217ba5b051fad8b1bafd4ba9647fe63696ffd422b68f4c62852c182c7981f0b8042ae6ab9dc030112de2bf9f7b837742ae933ccb459c
+Homepage: https://github.com/lxqt/lxqt-themes
+Description: System theme for LXQt
+ The System theme for LXQt provide basic styling for LXQt system
+ components
+ .
+ This Package contains LXQt system theme files.
+
+Package: lxqt-themes
+Architecture: all
+Version: 2.5.0-1
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 26810
+Provides: lxqt-theme
+Depends: lxqt-system-theme
+Filename: releases/download/2026.12.25.8/lxqt-themes_2.5.0-1_all.deb
+Size: 26352456
+MD5sum: e7747123785d42c50d0284c2da13ae62
+SHA1: 33db94fd648d70388676e97172e359664e6d7ca5
+SHA256: f9e7112d962878faddbb0e3920e0b0de848e5732885590bb0fee6b5c08564222
+SHA512: f826f0315fc52e27378b550e79fb52f417969faf335413439d21e40adae22604028e983853c52ae5bb58d61d809a021bfe26ae65559913073e4aa0884951b0b9
+Homepage: https://github.com/lxqt/lxqt-themes
+Description: Themes for LXQt
+ Some upstream themes for LXQt
+  * Ambiance
+  * Dark
+  * Frost
+  * KDE-Plasma
+  * Light
+  * System
+  * Silver
+  * Arch-colors
+ .
+ This Package contains LXQt theme files.
+
+Package: parted
+Architecture: amd64
+Version: 3.8-3
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Maintainer: Parted Maintainer Team <parted-maintainers@alioth-lists.debian.net>
+Installed-Size: 126
+Depends: libparted2t64 (= 3.8-3), libc6 (>= 2.38), libreadline8t64 (>= 6.0), libtinfo6 (>= 6), libuuid1 (>= 2.16)
+Suggests: parted-doc
+Conflicts: parted-doc (<< 3.5-2~)
+Filename: releases/download/2026.12.25.8/parted_3.8-3_amd64.deb
+Size: 42324
+MD5sum: f4888b9d21fa1171504d2b65fda46692
+SHA1: 45719084c1e2d50aa06ddd161f202522487b5a27
+SHA256: f10cd0305c58156f3926e537dc009fe5bee1474e13795425ffb854268258fee2
+SHA512: 07d6be9296e754d37277886a0af0714cab97d70edce63d74bee19956dd0c4c8ef3caf11a5c6882d8b00d692285df66d53f0aa5378ff85b72e224fad398ea4538
+Homepage: https://www.gnu.org/software/parted
+Description: disk partition manipulator
+ GNU Parted is a program that allows you to create, destroy, resize,
+ move, and copy disk partitions. This is useful for creating space
+ for new operating systems, reorganizing disk usage, and copying data
+ to new hard disks.
+ .
+ This package contains the binary and manual page. Further
+ documentation is available in parted-doc.
+ .
+ Parted currently supports DOS, Mac, Sun, BSD, GPT, MIPS, and PC98
+ partitioning formats, as well as a "loop" (raw disk) type which
+ allows use on RAID/LVM. It can detect and remove ASFS/AFFS/APFS,
+ Btrfs, ext2/3/4, FAT16/32, HFS, JFS, linux-swap, UFS, XFS, and ZFS
+ file systems. Parted also has the ability to create and modify file
+ systems of some of these types, but using it to perform file system
+ operations is now deprecated.
+ .
+ The nature of this software means that any bugs could cause massive
+ data loss. While there are no such bugs known at the moment, they
+ could exist, so please back up all important files before running
+ it, and do so at your own risk.
+
+Package: python3-platformdirs
+Architecture: all
+Version: 4.16.0-1
+Priority: optional
+Section: python
+Source: platformdirs
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 214
+Depends: python3:any
+Filename: releases/download/2026.12.25.8/python3-platformdirs_4.16.0-1_all.deb
+Size: 31372
+MD5sum: beea8c314310064f56000438ca3420d9
+SHA1: a46d70eaa1b6f20e1a2b2c36dc6b0234224e2a26
+SHA256: ab910b5782950520fb170a1350583eb95dc1dd2a7b4196f52a0dd42602214e63
+SHA512: df4fbfd6fd6f976208ab5ab8d0faee9a806f9dc4a31c71bfee5967e519dfe5f9453c8a6cc05c9f4e12e50fdfd64670388742b1dc0e992712aa066478ae84271d
+Homepage: https://github.com/platformdirs/platformdirs
+Description: determining appropriate platform-specific directories (Python 3)
+ Depending on your system (Linux, Mac OS X, or Windows), you have to use
+ different directories for storing user data. platformdirs will help you choose
+ an appropriate:
+ .
+  * user data directory (user_data_dir function)
+  * user config directory (user_config_dir function)
+  * user cache directory (user_cache_dir function)
+  * site data directory (site_data_dir function)
+  * site config directory (site_config_dir function)
+  * user log directory (user_log_dir function)
+ .
+ On Linux systems, these function return directories based on the XDG Base
+ Directory Specification.
+
+Package: qml6-module-qtquick-pdf
+Architecture: amd64
+Version: 6.140.0+dfsg-1+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-webengine (6.140.0+dfsg-1)
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 294
+Depends: qt6-image-formats-plugin-pdf, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-shapes, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2), libqt6pdfquick6 (>= 6.6.0), libqt6qml6 (>= 6.8), libstdc++6 (>= 5)
+Filename: releases/download/2026.12.25.7/qml6-module-qtquick-pdf_6.140.0_dfsg-1_b1_amd64.deb
+Size: 54904
+MD5sum: 118499dc0671379c14aa2f06b1b05be2
+SHA1: ef42ba8752e69d94a227f692be4b6ccf4b12e180
+SHA256: 0860a6a176a87ad3e407737f443d251c9d3f963eb5fe2fae6d9fd4fae9182752
+SHA512: 909198f5dcd9e2086900ff2343bfe01568e9478dae1fdcda01eda94e55a889cad9a868e065bd9b15f9c6abba85a0114cff5cd529699928fe7626f82bd235b2c3
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 Quick PDF QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt PDF module contains classes and functions for rendering PDF documents.
+ .
+ This package contains the Qt 6 Quick PDF QML module.
+
+Package: qt-style-kvantum-themes
+Architecture: all
+Version: 1.1.9-1
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: kvantum
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 4909
+Breaks: qt5-style-kvantum-themes (<= 1.0.10-1), qt6-style-kvantum-themes (<= 1.1.4-2)
+Replaces: qt5-style-kvantum-themes (<= 1.0.10-1), qt6-style-kvantum-themes (<= 1.1.4-2)
+Filename: releases/download/2026.12.25.8/qt-style-kvantum-themes_1.1.9-1_all.deb
+Size: 310952
+MD5sum: 802056227f204245e68d8ff282c145db
+SHA1: f0ccf0339c29183ecaba70c14d9d2470683e9e84
+SHA256: 940b056d4ffcc39be80e4d56d04a6e4da958d6feff5062cc64113b5265d7a93e
+SHA512: 505d4bd3c9d0c2ce79b90a33bc9658065743e0f8ac4b3c415c70204f9ecebad636e19fdf19c124ff1adc33fec525aeb6ece868823301f147eb87b230942db21e
+Homepage: https://github.com/tsujan/Kvantum
+Description: Kvantum style engine (themes)
+ Kvantum is an SVG-based theme engine for Qt, KDE and LXQt, with an
+ emphasis on elegance, usability and practicality.
+ .
+ This package contain the theme files.
+
+Package: qt-style-kvantum
+Architecture: amd64
+Version: 1.1.9-1
+Priority: optional
+Section: x11
+Source: kvantum
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 3039
+Depends: qt-style-kvantum-themes, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.15.1) | libqt5gui5-gles (>= 5.15.1), libqt5svg5 (>= 5.6.0~beta), libqt5widgets5t64 (>= 5.15.1), libqt5x11extras5 (>= 5.6.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.9.1), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.8.2), libstdc++6 (>= 14), libx11-6
+Recommends: qt-style-kvantum-l10n
+Breaks: qt5-style-kvantum (<= 1.0.10-1), qt6-style-kvantum (<= 1.1.4-2)
+Replaces: qt5-style-kvantum (<= 1.0.10-1), qt6-style-kvantum (<= 1.1.4-2)
+Filename: releases/download/2026.12.25.8/qt-style-kvantum_1.1.9-1_amd64.deb
+Size: 941248
+MD5sum: 66dcd84239418eb663c60b0893c21fe3
+SHA1: 3856c54c0fb35b2a322de85a0dcbb2bad500fb78
+SHA256: e52f7da8e942ce1bddb208763a064421598471c315d9a6dc58378f2a75333df7
+SHA512: bc3dda07db1f48301c457d61ecfcbed1ac6be407be7140ac5e16c24a68c5a105939f47acd5cc69d7860c93897628f3283aa13b407bb240b9c66565ee1e239d79
+Homepage: https://github.com/tsujan/Kvantum
+Description: Kvantum style engine (binaries)
+ Kvantum is an SVG-based theme engine for Qt, KDE and LXQt, with an
+ emphasis on elegance, usability and practicality.
+ .
+ This package contain the application files.
+Commands: kvantummanager, kvantumpreview
+
+Package: qt6-image-formats-plugin-pdf
+Architecture: amd64
+Version: 6.140.0+dfsg-1+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qt6-webengine (6.140.0+dfsg-1)
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 201
+Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8), libqt6pdf6 (>= 6.140.0), libstdc++6 (>= 5), qt6-pdf-private-abi (= 6.140.0)
+Filename: releases/download/2026.12.25.7/qt6-image-formats-plugin-pdf_6.140.0_dfsg-1_b1_amd64.deb
+Size: 47332
+MD5sum: bd4aa3451afa3d107bd61d9d002796c9
+SHA1: 8edc4c2f66896123229f083e0e817b8b336d42e9
+SHA256: 9f6140f2315a212755c9f5f06e263f5da105e106797f0f14f2198bfb74daf97b
+SHA512: bb47da8cf37b43c13a3d1c6d90116f7bd9df8e78dc17e3626b70feefdbc16e2262273eb4a6b0cd85ef6d709891d669644bc93cc6ed5e610a1c17e82297018bc6
+Homepage: https://www.qt.io/developers/
+Description: Qt 6 PDF image format plugin
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt PDF module contains classes and functions for rendering PDF documents.
+ .
+ This package provides an image plugin that allows image-viewing applications
+ to view PDF files (the first page of PDF will be shown).
+
+Package: qterminal
+Architecture: amd64
+Version: 2.5.0-1
+Priority: optional
+Section: x11
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 711
+Provides: x-terminal-emulator
+Depends: libc6 (>= 2.34), liblayershellqtinterface6 (>= 6.6.1), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.7.2), libqtermwidget6-2 (>= 2.5.0), libstdc++6 (>= 5), libx11-6
+Recommends: qterminal-l10n
+Filename: releases/download/2026.12.25.8/qterminal_2.5.0-1_amd64.deb
+Size: 202072
+MD5sum: 81d6d4ecb88f7b4a19154cf541137164
+SHA1: dea29c04dc8b0bfb347369bbaa3ae0373d81ccf1
+SHA256: cf86c1b27d8597fa2ac05a5374c310da387befbe2c846828c97fd2c46ff34cbb
+SHA512: ed26d5762ddd2b273666906ccfa3ae6dd1eb59515772f83ba04b9ffc8b069956cbff6d05473c0092f5f7074a4bf82ecfe93267e34026a30ba5c173f1f0adb5ad
+Homepage: https://github.com/lxqt/qterminal
+Description: Lightweight Qt terminal emulator
+ QTerminal is a lightweight terminal emulator based on QTermWidget.
+ .
+ Among other it features
+   * Split terminals (horizontally and vertically).
+   * Multiple tabs.
+   * Customizable shortcuts.
+   * Various color schemes.
+Commands: qterminal
+
+Package: qtermwidget-data
+Architecture: all
+Version: 2.5.0-1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: qtermwidget
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 263
+Conflicts: qtermwidget5-data
+Replaces: qtermwidget5-data
+Filename: releases/download/2026.12.25.8/qtermwidget-data_2.5.0-1_all.deb
+Size: 46848
+MD5sum: 745bda368bdecbfdb86048ca6fb865fa
+SHA1: 3cf678201ac39c49866eff2718ce202d1ba97268
+SHA256: 9031114dc234741d7590eb07ef5b9680a863092162d2e909b06c5da1aa433926
+SHA512: adc0e00a9355d9636a975229c7bf552060bb24840af715f0f8bf57001d383bdd1e972e2778388ba98e8b2a3a0661ca35ed805cd028a2ea7408d2955a306180ac
+Homepage: https://github.com/lxqt/qtermwidget
+Description: Terminal emulator widget for Qt 6 (data files)
+ QTermWidget is a Unicode-enabled, embeddable Qt widget that can be used as
+ built-in console or terminal emulation widget.
+ .
+ This package provides data files like translations, keyboard layouts
+ and color schemes.
+
+Package: sudo
+Architecture: amd64
+Version: 1.9.17p2-13
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Maintainer: Debian Sudo Maintainers <sudo@packages.debian.org>
+Installed-Size: 6817
+Depends: libpam-modules, libapparmor1 (>= 2.7.0~beta1+bzr1772), libaudit1 (>= 1:2.2.1), libc6 (>= 2.42), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0), zlib1g (>= 1:1.2.0.2)
+Breaks: sudo-ldap (<< 1.9.17p2-1exp1)
+Replaces: sudo-ldap (<< 1.9.17p2-1exp1)
+Filename: releases/download/2026.12.25.8/sudo_1.9.17p2-13_amd64.deb
+Size: 2081020
+MD5sum: 45f0ba7afb7ba5672735c55cdb925e2a
+SHA1: 8698149b016c893f18321d9536509f4c845c64be
+SHA256: e6590c3aafd27830c5cf06bc9b299fca7ff17881ab6218db2d715949cd81143c
+SHA512: 91513b8b066fc851b0970e0d109d071f5d7af6c2dc0f32955f9148716518c32d8f8854fa058de4889908e57954ac971f0b11713a300bc4a44a84ed137adf0744
+Homepage: https://www.sudo.ws/
+Description: Provide limited super user privileges to specific users
+ Sudo is a program designed to allow a sysadmin to give limited root
+ privileges to users and log root activity.  The basic philosophy is to give
+ as few privileges as possible but still allow people to get their work done.
+
+Package: vlc-plugin-base
+Architecture: amd64
+Version: 3.0.24-6+b1
+Multi-Arch: same
+Priority: optional
+Section: video
+Source: vlc (3.0.24-6)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 13218
+Depends: vlc-data (= 3.0.24-6), vlc-plugin-abi-3-0-0ft64, libarchive13t64 (>= 3.1.2), libaribb24-0t64 (>= 1.0.3), libasound2t64 (>= 1.0.27), libass9 (>= 1:0.13.6), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libavc1394-0 (>= 0.5.3), libavcodec63 (>= 7:9.1), libavformat63 (>= 7:9.1), libavutil61 (>= 7:9.1), libbluray4 (>= 1:1.0.0), libc6 (>= 2.43), libcairo2 (>= 1.13.1), libcddb2 (>= 1.3.2), libchromaprint1 (>= 1.3.2), libdav1d7 (>= 1.1.0), libdbus-1-3 (>= 1.10), libdc1394-25 (>= 2.2.6), libdvbpsi10 (>= 1.3.0), libdvdnav4 (>= 6.1.0), libdvdread8t64 (>= 6.1.0), libebml5 (>= 1.4.7), libfaad2 (>= 2.7), libflac14 (>= 1.5.0), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libfribidi0 (>= 1.0.0), libgcc-s1 (>= 3.4), libgcrypt20 (>= 1.12.0), libglib2.0-0t64 (>= 2.28.0), libgnutls30t64 (>= 3.8.4), libgpg-error0 (>= 1.14), libharfbuzz0b (>= 0.9.4), libixml22 (>= 1:1.14.0), libjpeg62-turbo (>= 1.3.1), libkate1 (>= 0.3.0), liblirc-client0t64 (>= 0.10.2), liblua5.4-0 (>= 5.4.6), libmatroska7 (>= 1.7.2), libmpcdec6 (>= 1:0.1~r435), libmpg123-0t64 (>= 1.28.0), libmtp9t64 (>= 1.1.0), libncursesw6 (>= 6), libnfs14 (>= 1.9.7), libogg0 (>= 1.1.0), libopenmpt-modplug1 (>= 0.8.9), libopus0 (>= 1.3~beta+20180516), libpng16-16t64 (>= 1.6.46), libprotobuf-lite32t64 (>= 3.21.12), libpulse0 (>= 1.0), libraw1394-11 (>= 2.1.2), libresid-builder0c2a (>= 2.1.1), librist4 (>= 0.2.6+dfsg), librsvg2-2 (>= 2.14.4), libsamplerate0 (>= 0.1.7), libsecret-1-0 (>= 0.7), libshine4 (>= 3.1.0), libshout3 (>= 2.2.2), libsidplay2 (>= 2.1.1), libsoxr0 (>= 0.1.2), libspatialaudio2 (>= 0.4.1), libspeex1 (>= 1.2~), libspeexdsp1 (>= 1.2.1), libssh2-1t64 (>= 1.2.8), libstdc++6 (>= 14), libswscale10 (>= 7:9.1), libsystemd0, libtag2 (>= 2.0), libtheoradec2 (>= 1.2), libtheoraenc2 (>= 1.2), libtinfo6 (>= 6), libtwolame0 (>= 0.3.6), libudev1 (>= 183), libupnp22 (>= 1:1.14.0), libva-drm2 (>= 1.1.0), libva2 (>= 2.2.0), libvlccore9 (>= 3.0.24), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libx264-165 (>= 2:0.165.3223+git20250910.0480cb0), libx265-224 (>= 4.4), libxcb-keysyms1 (>= 0.4.1), libxcb1, libxml2-16 (>= 2.14.1), libzvbi0t64 (>= 0.2.35), zlib1g (>= 1:1.1.4)
+Recommends: xdg-utils
+Suggests: libdvdcss2
+Filename: releases/download/2026.12.25.8/vlc-plugin-base_3.0.24-6_b1_amd64.deb
+Size: 3246204
+MD5sum: 892aec488cf2be870653bc43738486c6
+SHA1: f4e5c6e9e8d80893c654d7144937d53c49e7c345
+SHA256: 96dc6596ef8612389807ce6e22379d23f7aae172fe9906f86253d5b2ca199dbd
+SHA512: 1f9efb0d3b457e53851b6f954311af046571f71d3a49d5acd8e14f404973b3fd88e63591ba45be2b60bbfd066b0640eff00465d8c5c82a6f5c02e4ada6438f22
+Homepage: https://www.videolan.org/vlc/
+Description: multimedia player and streamer (base plugins)
+ VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
+ DivX, MOV, WMV, QuickTime, WebM, FLAC, MP3, Ogg/Vorbis files, DVDs, VCDs,
+ podcasts, and multimedia streams from various network sources.
+ .
+ This package contains most plugins which are not shipped in more specialized
+ plugin packages.
+
+Package: vlc-plugin-video-output
+Architecture: amd64
+Version: 3.0.24-6+b1
+Multi-Arch: same
+Priority: optional
+Section: video
+Source: vlc (3.0.24-6)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 903
+Depends: vlc-plugin-abi-3-0-0ft64, libaa1 (>= 1.4p5), libavcodec63 (>= 7:9.1), libavutil61 (>= 7:9.1), libc6 (>= 2.34), libegl1, libgl1, libgles2, libva-drm2 (>= 1.1.0), libva-wayland2 (>= 1.3.0), libva-x11-2 (>= 1.0.3), libva2 (>= 2.2.0), libvlccore9 (>= 3.0.24), libwayland-client0 (>= 1.20.0), libwayland-egl1 (>= 1.15.0), libx11-6, libxcb-keysyms1 (>= 0.4.1), libxcb-shm0, libxcb-xv0 (>= 1.2), libxcb1
+Enhances: vlc
+Filename: releases/download/2026.12.25.8/vlc-plugin-video-output_3.0.24-6_b1_amd64.deb
+Size: 239924
+MD5sum: b2e1e595205edf2e9f7f2e9b92acdc71
+SHA1: 4eb90662f49e79ba34bb88fc25939811687eb80a
+SHA256: 5c08c85fe40742026080280a8cd9b2d0ce72fdf27ade46d654e7a36fb6e51454
+SHA512: 7ee57899df3b50b372451fbf83036f0400c48cd334f0a4a141c6abae58b7a3722ad04e4586e3dc2b19cc28802d7a64c0ffb039f98734a7ef2c3f3b274921ad5d
+Homepage: https://www.videolan.org/vlc/
+Description: multimedia player and streamer (video output plugins)
+ VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
+ DivX, MOV, WMV, QuickTime, WebM, FLAC, MP3, Ogg/Vorbis files, DVDs, VCDs,
+ podcasts, and multimedia streams from various network sources.
+ .
+ This package contains the video output plugins.
+
+Package: zsh
+Architecture: amd64
+Version: 5.9.2-2+b1
+Priority: optional
+Section: shells
+Source: zsh (5.9.2-2)
+Maintainer: Debian Zsh Maintainers <pkg-zsh-devel@lists.alioth.debian.org>
+Installed-Size: 2615
+Depends: zsh-common (= 5.9.2-2), libc6 (>= 2.38), libcap2 (>= 1:2.10), libtinfo6 (>= 6), debianutils (>= 5.3-1~)
+Recommends: libc6 (>= 2.44), libgdbm6t64 (>= 1.16), libncursesw6 (>= 6), libpcre2-8-0 (>= 10.47)
+Suggests: zsh-doc
+Filename: releases/download/2026.12.25.8/zsh_5.9.2-2_b1_amd64.deb
+Size: 966292
+MD5sum: 49246acc7f4a8b6fd5ed42509d552295
+SHA1: 1051e803c89fd797121f71ad845ebfbd81b0387b
+SHA256: 9700dd127f50990e610880091d40cb1bf33d0d2610da1efbffc800a75c6a4f8e
+SHA512: 67c9b1f6d5bf8a7b733f01f6b06abbffb3d208e042311896c6b2a9743a7726e5c98e89f7afc7d6dd502104d2600b2fa526dd00b1ebcf735acfd90ca1a5f153b8
+Homepage: https://www.zsh.org/
+Description: shell with lots of features
+ Zsh is a UNIX command interpreter (shell) usable as an
+ interactive login shell and as a shell script command
+ processor. Of the standard shells, zsh most closely resembles
+ ksh but includes many enhancements. Zsh has command-line editing,
+ built-in spelling correction, programmable command completion,
+ shell functions (with autoloading), a history mechanism, and a
+ host of other features.
+
+Package: zstd
+Architecture: amd64
+Version: 1.6.0+dfsg-1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: libzstd
+Maintainer: Otto Kekäläinen <otto@debian.org>
+Installed-Size: 1881
+Depends: liblz4-1 (>= 1.8.0), liblzma5 (>= 5.1.1alpha+20120614), zlib1g (>= 1:1.1.4), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Filename: releases/download/2026.12.25.8/zstd_1.6.0_dfsg-1_amd64.deb
+Size: 494476
+MD5sum: 9ff1fab365ba903b7b521c1cc9134566
+SHA1: 9bf081577a0d94f28d89442af6d215c5d4a54c86
+SHA256: ff3aa412c84770401b54a338cc2fe5019937be5a10883d0dcbcf711478ea1093
+SHA512: 858127a49702908b647b1b34089527cc40df5b67262eaf0f90752803df732ce8ef99cae35cbf53e82a3ef33092e59dc2bd8ba361e33972e3731f68956a4486c1
+Homepage: https://github.com/meta/zstd
+Description: fast lossless compression algorithm -- CLI tool
+ Zstd, short for Zstandard, is a fast lossless compression algorithm, targeting
+ real-time compression scenarios at zlib-level compression ratio.
+ .
+ This package contains the CLI program implementing zstd.
+Commands: pzstd, unzstd, zstd, zstdcat, zstdgrep, zstdless, zstdmt
