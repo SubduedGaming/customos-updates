@@ -1,23 +1,31 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-version 2026.12.26.15
-root 9c8365c907b9a57f22be62fe9f47570aa103a8919be0c0cbb7f5e7c93cdee277
-data 1913696256
-file 1928777728
-sha256 12d0f7e11fcbc7d36d3b60db5993165c6e371c47f54125a6f794a06d43603fec
-start 3ec8e9707ac7cbb2b25fe7ef77a6cf1230b53efee500e90ef5bb950235bccff0
-part 2026.12.26.15.img.0 500000000 cc7a46f8940a8b8cb1736a8861ccd507e78bf77c1aa8febf7af8d47c213d0349
-part 2026.12.26.15.img.1 500000000 d751318726638804b99d61b4630001002eef33f8859e81cec3d8e51f000708a9
-part 2026.12.26.15.img.2 500000000 7518c266fa1061af5692cd2825ebb4303cae62d105001e1f4ab09c47e46eaaae
-part 2026.12.26.15.img.3 428777728 1e028651d7a536b9de55c0bea1019109000999a414002cd32abb07e260ec1c4a
-news System Settings, Drive Lock: the security chip in the computer checks the drive's password, so a copy of the drive is worth nothing
-news Recovery keys for a forgotten password: a written code, and a USB stick with a password of its own
-news A guided setup for all of it, without installing again
+version 2026.12.26.18
+root b51f998fc366090a61d9f1e99519c43d4a275216bfa75e6d9c77861d92bf2a30
+data 1986945024
+file 2002599936
+sha256 ece4104a57ce73c5aa1194b77f5215ad7a4aa9aa8f55bc170b98a62bfe105d44
+start 12f1af74125cd70ac7ec5cb968a7e3b7219685a3720618dbf470982e277d5d15
+part 2026.12.26.18.img.0 500000000 195af10f81e5aa98451f5f0812c9b2132c475d8ef78bfdff76430d06dbaa0a71
+part 2026.12.26.18.img.1 500000000 250ab962135d6a9debc2ed9702a4499404e70ac15fb85a4f44d35ee19fff9be0
+part 2026.12.26.18.img.2 500000000 1643985e947842f78938f9625ca2b78d2cce28f03829091d2b7c96359789c9ce
+part 2026.12.26.18.img.3 500000000 90a1248bc214bbbecf1698e4f2f310efac95e46c18ee30403db87afa46fc2247
+part 2026.12.26.18.img.4 2599936 e27e55fab7adb29cb1a45abb2d4620a4126c675d6aeca8abf7685bdb4a07c71e
+news An installer stick: installs Aura OS on any drive, and puts it back on a damaged one without touching your files (System Settings, Updates)
+news The Containers app: Ubuntu, Debian, Fedora or Arch in a box, with their apps among yours, and Docker containers and compose files, all without the command line
+news Containers and boxes can use the NVIDIA graphics card
+news docker, docker compose and distrobox work in the terminal too, each person's own, without an administrator
+news Services an administrator adds stay after restarts and updates: customos-service, and a list in System Settings, Apps
+news VPNs from a file, WireGuard and OpenVPN: System Settings, Network
+news Python can make places of its own with pip, nvidia-smi is there, and Windows shares can be connected
+news Backup takes over the backups of another computer, and copies films, pictures and other large files many times faster
+news A password typed very early at the start is asked for again instead of counted as wrong
+news Home folders and accounts that were deleted by mistake come back at the next start, as they were at the last hourly snapshot
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCazAAfwAKCRCcjS8fqmlO
-2QQLAQD5hLyFM056ckU0kgHvjkXjr6ekDFNIR4bUSfiAQxkgvwD9GzqJWGkQSkBM
-P6DX0tUi59Wpa+0UywJdCcEjYwdhSgc=
-=qeXA
+iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCazA3aQAKCRCcjS8fqmlO
+2aNYAQC/LoS5JGXuGWGTK5suh4l99w/p4YXlG0DoiM7k/wyqLwEAqliovLzq0YrH
+CS/Gf4w9OCo2i8J8QdP1IXH6kqlMBwc=
+=vZOt
 -----END PGP SIGNATURE-----
