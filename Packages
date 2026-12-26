@@ -1,3 +1,23 @@
+Package: aardvark-dns
+Architecture: amd64
+Version: 1.17.1-3
+Priority: optional
+Section: net
+Maintainer: Reinhard Tartler <siretart@tauware.de>
+Installed-Size: 2554
+Depends: netavark (>> 1.14), libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Enhances: podman
+Filename: releases/download/2026.12.26.18/aardvark-dns_1.17.1-3_amd64.deb
+Size: 802460
+MD5sum: 63bcf00cf792620992755d27ea56990a
+SHA1: 09c286201437534f1990c8baf89e311e7fd65df1
+SHA256: 600b6fbedad8061b0aa80efe7818bcae6e2d2efe22eec0aec6530a6c548c3539
+SHA512: 51259af7de236337c0b4bbe382cbe183912809b5846364cca231aa9e1b0f66ee2d3a0a5dced64e7fa846cd646ac24f97d06cb3dcca713e8a3541a2a7ab38fcd4
+Homepage: https://github.com/containers/aardvark-dns
+Description: Container-focused DNS server
+ Netavark is designed to work with podman but is also applicable for other OCI
+ container management applications.
+
 Package: avahi-daemon
 Architecture: amd64
 Version: 0.8-22
@@ -82,6 +102,70 @@ Description: GNU bc arbitrary precision calculator language
  multi-character variable names, an `else' statement and full Boolean
  expressions.  GNU bc does not require the separate GNU dc program.
 
+Package: cifs-utils
+Architecture: amd64
+Version: 2:7.9-1
+Priority: optional
+Section: otherosfs
+Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>
+Installed-Size: 369
+Depends: libc6 (>= 2.38), libcap-ng0 (>= 0.7.9), libgssapi-krb5-2 (>= 1.17), libkeyutils1 (>= 1.4), libkrb5-3 (>= 1.13~alpha1+dfsg), libpam0g (>= 0.99.7.1), libtalloc2 (>= 2.0.4~git20101213), libwbclient0 (>= 2:4.0.3+dfsg1), python3
+Recommends: keyutils
+Suggests: smbclient, winbind, bash-completion
+Replaces: smbfs (<< 2:4.0~rc1-1)
+Filename: releases/download/2026.12.26.18/cifs-utils_2_3a7.9-1_amd64.deb
+Size: 104632
+MD5sum: 238508a8dcb1c131d71ee71bae649c02
+SHA1: 4844a5660e6d06198eb16f8391bc83eac179d2b1
+SHA256: b7985a763af6c6f90ed0d3bb7bdd6c6f01a8febfa9ec1bfcf415495dfd833ff6
+SHA512: 49fb27418662b832f9c12b99f5bdee10d48454aa5d2b5d553251b1dc02c579bde81e560fa575af2b2fec94442b856d53da4d1d87b3904e937cc37cdd46e21031
+Homepage: https://wiki.samba.org/index.php/LinuxCIFS_utils
+Description: Common Internet File System utilities
+ The SMB/CIFS protocol provides support for cross-platform file sharing with
+ Microsoft Windows, OS X, and other Unix systems.
+ .
+ This package provides utilities for managing mounts of CIFS network
+ file systems.
+
+Package: conmon
+Architecture: amd64
+Version: 2.1.13+ds1-2
+Priority: optional
+Section: admin
+Maintainer: Podman Packaging Team <team+podman@tracker.debian.org>
+Installed-Size: 173
+Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.78.0), libsystemd0
+Filename: releases/download/2026.12.26.18/conmon_2.1.13_ds1-2_amd64.deb
+Size: 40576
+MD5sum: 97a737f2a3a17a85fdfc59ad79c70efe
+SHA1: e84530ec38e07c2dff0a21b67bb25bb2875e8dda
+SHA256: 2979581ecac6822aff4c2d9684c577cb3a915d22b4d7586758e44078bb3c1d81
+SHA512: 240df50294b86f47df413594bb9e84d93baebfced1b4a52c349ae35ae45ef76aa833a2e24331c36be165f1310c375b2ddf85c088d94f571d54f5c381b638f69d
+Homepage: https://github.com/containers/conmon
+Description: OCI container runtime monitor
+ Conmon is a monitoring program and communication tool between a container
+ manager (like podman or CRI-O) and an OCI runtime (like runc or crun) for a
+ single container.
+ .
+ Upon being launched, it double-forks to daemonize and detach from the parent
+ that launched it. It then launches the runtime as its child. This allows
+ managing processes to die in the foreground, but still be able to watch over
+ and connect to the child process (the container).
+ .
+ While the container runs, conmon does two things:
+ .
+ - Provides a socket for attaching to the container, holding open the
+   container's standard streams and forwarding them over the socket.
+ - Writes the contents of the container's streams to a log file (or to the
+   systemd journal) so they can be read after the container's death.
+ .
+ Finally, upon the containers death, conmon will record its exit time and code
+ to be read by the managing programs.
+ .
+ Written in C and designed to have a low memory footprint, conmon is intended to
+ be run by a container managing library. Essentially, conmon is the smallest
+ daemon a container can have.
+
 Package: cpp-x86-64-linux-gnu
 Architecture: amd64
 Version: 4:16.2.0-2
@@ -137,6 +221,31 @@ Description: GNU C preprocessor (cpp)
  require the preprocessor but not the compiler.
  .
  This is a dependency package providing the default GNU C preprocessor.
+
+Package: crun
+Architecture: amd64
+Version: 1.31-1
+Priority: optional
+Section: admin
+Maintainer: Faidon Liambotis <paravoid@debian.org>
+Installed-Size: 2661
+Depends: libblake3-0 (>= 1.8.2), libc6 (>= 2.38), libcap2 (>= 1:2.10), libjson-c5 (>= 0.15), libseccomp2 (>= 2.6.0), libsystemd0 (>= 246)
+Recommends: libcriu2
+Suggests: libwasmedge0
+Filename: releases/download/2026.12.26.18/crun_1.31-1_amd64.deb
+Size: 477228
+MD5sum: 5f67c71bfc68ff503fa7ea2b94b42678
+SHA1: e48413a4659782ca562c13698e974867a8a96984
+SHA256: cdd375d404670228e0cd59770e35a9bb4c0078267692737a880c9029968bc0c2
+SHA512: 01827a5cf4c0008370d2f9bc758cd7bb8291697b299c3744a82e960a2eefcfc222a975cdcdd2815e000897c12405c4d91b65e84938392cda39c258f9c19743e6
+Homepage: https://github.com/containers/crun
+Description: lightweight OCI runtime for running containers
+ crun is a command line program for running Linux containers that follow the
+ Open Container Initiative (OCI) format. It is alternative to runc, but fully
+ written in C, and focused on being fast and low-memory.
+ .
+ As an OCI runtime, crun is low-level and primarily intended to be used through
+ a container engine, such as podman, docker, and containerd.
 
 Package: cups-client
 Architecture: amd64
@@ -434,26 +543,46 @@ Description: command line tool for transferring data with URL syntax
  NTLM, Negotiate, kerberos...), file transfer resume, proxy tunneling and a
  busload of other useful tricks.
 
+Package: customos-nvidia-smi
+Architecture: amd64
+Version: 620.70.10-1
+Maintainer: Aura OS <aura@localhost>
+Depends: libnvidia-ml1 (= 620.70.10-1), libc6
+Filename: releases/download/2026.12.26.18/customos-nvidia-smi_620.70.10-1_amd64.deb
+Size: 470874
+MD5sum: 323debc8a51bc8be77a3287180d89a69
+SHA1: 6c06ed3503aad576d1a550a5c73e96f150514f98
+SHA256: f5fdfa8d4bdd639a563c12bb1adf71731bf83fc7c59e06e76adad28e9567ea12
+SHA512: f9d68532dec5a0378a3520632f4e70dc268bf2e304e5d29545a815fd075db0edb7145c1725ba5101821d0ae214130e80ecaebc7ce1f405666163de5755b5fd81
+Description: nvidia-smi alone, unchanged, out of NVIDIA's nvidia-driver-cuda
+
 Package: customos
 Architecture: amd64
-Version: 2026.12.26.15
+Version: 2026.12.26.18
 Priority: required
 Protected: yes
 Section: base
 Maintainer: Aura OS <updates@customos.invalid>
-Installed-Size: 31008
-Depends: libwebp7, qml6-module-qtquick-pdf, qml6-module-qtmultimedia, python3, apt, sqv, btrfs-progs, flatpak, avahi-daemon (>= 0.8-22), bash (>= 5.3-4+b2), bc (>= 1.07.1-4), cups (>= 2.4.21-2), cups-client (>= 2.4.21-2), cups-common (>= 2.4.21-2), cups-core-drivers (>= 2.4.21-2), cups-daemon (>= 2.4.21-2), cups-filters (>= 1.28.17-7+b3), cups-filters-core-drivers (>= 1.28.17-7+b3), cups-ipp-utils (>= 2.4.21-2), cups-ppdc (>= 2.4.21-2), cups-server-common (>= 2.4.21-2), curl (>= 8.24.0-1), debianutils (>= 5.25), dictionaries-common (>= 1.31.4), dirmngr (>= 2.4.9-9+b1), dosfstools (>= 4.2-1.2), dracut-install (>= 113-7), e2fsprogs (>= 1.47.4-1+b4), emacsen-common (>= 3.0.8), exfatprogs (>= 1.4.5-1), firmware-amd-graphics (>= 20261124-1), firmware-iwlwifi (>= 20261124-1), firmware-linux (>= 20261124-1), firmware-linux-nonfree (>= 20261124-1), firmware-mediatek (>= 20261124-1), firmware-misc-nonfree (>= 20261124-1), firmware-realtek (>= 20261124-1), fonts-noto-color-emoji (>= 2.051-1), fonts-urw-base35 (>= 20200910-9), ghostscript (>= 10.08.1~dfsg-1), git (>= 1:2.53.0-1), git-man (>= 1:2.53.0-1), gpg (>= 2.4.9-9+b1), gpg-agent (>= 2.4.9-9+b1), gpgconf (>= 2.4.9-9+b1), gpgsm (>= 2.4.9-9+b1), hunspell-en-gb (>= 1:26.8.3.1-1), ipp-usb (>= 0.9.31-2+b1), libavahi-core7 (>= 0.8-22), libavcodec63 (>= 7:9.1-3+b1), libavfilter12 (>= 7:9.1-3+b1), libavformat63 (>= 7:9.1-3+b1), libavutil61 (>= 7:9.1-3+b1), libcap2 (>= 1:2.78-1+b3), libcap2-bin (>= 1:2.78-1+b3), libcom-err2 (>= 1.47.4-1+b4), libcupsfilters1t64 (>= 1.28.17-7+b3), libcurl3t64-gnutls (>= 8.24.0-1), libcurl4-gnutls (>= 8.24.0-1), libcurl4t64 (>= 8.24.0-1), libdaemon0 (>= 0.14-7.1+b4), liberror-perl (>= 0.17032-1), libext2fs2t64 (>= 1.47.4-1+b4), libfontembed1t64 (>= 1.28.17-7+b3), libgme0 (>= 0.6.6-1), libgs-common (>= 10.08.1~dfsg-1), libgs10 (>= 10.08.1~dfsg-1), libgs10-common (>= 10.08.1~dfsg-1), libheif-plugin-dav1d (>= 1.23.7-2+b2), libheif-plugin-libde265 (>= 1.23.7-2+b2), libheif1 (>= 1.23.7-2+b2), libidn12 (>= 1.44-1), libijs-0.35 (>= 0.35-16+b2), libjbig2dec0 (>= 0.20-1.1), libnss-mdns (>= 0.15.1-6), libntfs-3g92 (>= 1:2026.11.30-2), libopenh264-8 (>= 2.7.0+dfsg-1), libpaper2 (>= 2.3.0-0.3), libparted2t64 (>= 3.8-3), libpoppler-cpp3 (>= 26.11.0-3), libpoppler166 (>= 26.11.0-3), libqpdf30 (>= 12.4.3-1), libqt6concurrent6 (>= 6.11.2+dfsg-10), libqt6core6t64 (>= 6.11.2+dfsg-10), libqt6dbus6 (>= 6.11.2+dfsg-10), libqt6gui6 (>= 6.11.2+dfsg-10), libqt6network6 (>= 6.11.2+dfsg-10), libqt6opengl6 (>= 6.11.2+dfsg-10), libqt6openglwidgets6 (>= 6.11.2+dfsg-10), libqt6pdf6 (>= 6.140.0+dfsg-1+b1), libqt6pdfquick6 (>= 6.140.0+dfsg-1+b1), libqt6printsupport6 (>= 6.11.2+dfsg-10), libqt6sql6 (>= 6.11.2+dfsg-10), libqt6waylandclient6 (>= 6.11.2+dfsg-10), libqt6widgets6 (>= 6.11.2+dfsg-10), libqt6wlshellintegration6 (>= 6.11.2+dfsg-10), libqt6xml6 (>= 6.11.2+dfsg-10), librsvg2-2 (>= 2.63.5-1), libshine4 (>= 4.0.1-1), libsqlite3-0 (>= 3.55.0-1), libss2 (>= 1.47.4-1+b4), libswresample7 (>= 7:9.1-3+b1), libswscale10 (>= 7:9.1-3+b1), libtext-iconv-perl (>= 1.7-9+b2), libx265-224 (>= 4.4-4), libxt6t64 (>= 1:1.3.1-1), libzstd1 (>= 1.6.0+dfsg-1), logsave (>= 1.47.4-1+b4), lxqt-system-theme (>= 2.5.0-1), lxqt-themes (>= 2.5.0-1), ntfs-3g (>= 1:2026.11.30-2), parted (>= 3.8-3), poppler-data (>= 0.4.12-1.1), poppler-utils (>= 26.11.0-3), qml6-module-qtquick-pdf (>= 6.140.0+dfsg-1+b1), qt-style-kvantum (>= 1.1.9-1), qt-style-kvantum-themes (>= 1.1.9-1), qt6-image-formats-plugin-pdf (>= 6.140.0+dfsg-1+b1), smartmontools (>= 7.5-2), ssl-cert (>= 1.2.0), sudo (>= 1.9.17p2-13), systemd-oomd (>= 262.2-1), xfonts-encodings (>= 1:1.0.4-2.2), xfonts-utils (>= 1:7.7+7), zsh (>= 5.9.2-2+b1), zstd (>= 1.6.0+dfsg-1)
-Breaks: libavdevice63 (<< 7:9.1-3+b1), libqt6test6 (<< 6.11.2+dfsg-10), libqtermwidget6-2 (<< 2.5.0-1), libvlc5 (<< 3.0.24-6+b1), libvlccore9 (<< 3.0.24-6+b1), python3-platformdirs (<< 4.16.0-1), qterminal (<< 2.5.0-1), qtermwidget-data (<< 2.5.0-1), vlc-plugin-base (<< 3.0.24-6+b1), vlc-plugin-video-output (<< 3.0.24-6+b1), cpp (<< 4:16.2.0-2), cpp-x86-64-linux-gnu (<< 4:16.2.0-2), firmware-nvidia-graphics (<< 20261124-1), g++ (<< 4:16.2.0-2), g++-x86-64-linux-gnu (<< 4:16.2.0-2), gcc (<< 4:16.2.0-2), gcc-x86-64-linux-gnu (<< 4:16.2.0-2)
-Filename: releases/download/2026.12.26.15/customos_2026.12.26.15_amd64.deb
-Size: 5091980
-MD5sum: c1e4dc5913a1e867a943b1f0267e3107
-SHA1: 8b0cb58d2d3330ee4057753dc474d12db2294307
-SHA256: 5b45654c780e607c3d4d66efb0ba078dc7f907ab5d769e34228949c413c955a5
-SHA512: b7cea050d2812daf49779bfffb501cba3b25a07b72d498b283ef1c4b4d66a406c3eed0d7b2069aee7ef12b141b4976693a5d837ab06d6e25ca8aaef4d4bd249f
+Installed-Size: 32124
+Depends: libwebp7, qml6-module-qtquick-pdf, qml6-module-qtmultimedia, python3, apt, sqv, btrfs-progs, flatpak, aardvark-dns (>= 1.17.1-3), avahi-daemon (>= 0.8-22), bash (>= 5.3-4+b2), bc (>= 1.07.1-4), cifs-utils (>= 2:7.9-1), conmon (>= 2.1.13+ds1-2), crun (>= 1.31-1), cups (>= 2.4.21-2), cups-client (>= 2.4.21-2), cups-common (>= 2.4.21-2), cups-core-drivers (>= 2.4.21-2), cups-daemon (>= 2.4.21-2), cups-filters (>= 1.28.17-7+b3), cups-filters-core-drivers (>= 1.28.17-7+b3), cups-ipp-utils (>= 2.4.21-2), cups-ppdc (>= 2.4.21-2), cups-server-common (>= 2.4.21-2), curl (>= 8.24.0-1), debianutils (>= 5.25), dictionaries-common (>= 1.31.4), dirmngr (>= 2.4.9-9+b1), distrobox (>= 1.8.2.5-1), docker-compose (>= 2.40.3-3), dosfstools (>= 4.2-1.2), dracut-install (>= 113-7), e2fsprogs (>= 1.47.4-1+b4), emacsen-common (>= 3.0.8), exfatprogs (>= 1.4.5-1), firmware-amd-graphics (>= 20261124-1), firmware-iwlwifi (>= 20261124-1), firmware-linux (>= 20261124-1), firmware-linux-nonfree (>= 20261124-1), firmware-mediatek (>= 20261124-1), firmware-misc-nonfree (>= 20261124-1), firmware-realtek (>= 20261124-1), fonts-noto-color-emoji (>= 2.051-1), fonts-urw-base35 (>= 20200910-9), ghostscript (>= 10.08.1~dfsg-1), git (>= 1:2.53.0-1), git-man (>= 1:2.53.0-1), golang-github-containers-common (>= 0.67.3-1), golang-github-containers-image (>= 5.39.4-3), gpg (>= 2.4.9-9+b1), gpg-agent (>= 2.4.9-9+b1), gpgconf (>= 2.4.9-9+b1), gpgsm (>= 2.4.9-9+b1), hunspell-en-gb (>= 1:26.8.3.1-1), ipp-usb (>= 0.9.31-2+b1), libavahi-core7 (>= 0.8-22), libavcodec63 (>= 7:9.1-3+b1), libavfilter12 (>= 7:9.1-3+b1), libavformat63 (>= 7:9.1-3+b1), libavutil61 (>= 7:9.1-3+b1), libblake3-0 (>= 1.8.2-3), libcap2 (>= 1:2.78-1+b3), libcap2-bin (>= 1:2.78-1+b3), libcom-err2 (>= 1.47.4-1+b4), libcupsfilters1t64 (>= 1.28.17-7+b3), libcurl3t64-gnutls (>= 8.24.0-1), libcurl4-gnutls (>= 8.24.0-1), libcurl4t64 (>= 8.24.0-1), libdaemon0 (>= 0.14-7.1+b4), liberror-perl (>= 0.17032-1), libext2fs2t64 (>= 1.47.4-1+b4), libfontembed1t64 (>= 1.28.17-7+b3), libgme0 (>= 0.6.6-1), libgs-common (>= 10.08.1~dfsg-1), libgs10 (>= 10.08.1~dfsg-1), libgs10-common (>= 10.08.1~dfsg-1), libheif-plugin-dav1d (>= 1.23.7-2+b2), libheif-plugin-libde265 (>= 1.23.7-2+b2), libheif1 (>= 1.23.7-2+b2), libhwloc15 (>= 2.16.0-1), libidn12 (>= 1.44-1), libijs-0.35 (>= 0.35-16+b2), libjbig2dec0 (>= 0.20-1.1), libnss-mdns (>= 0.15.1-6), libntfs-3g92 (>= 1:2026.11.30-2), libopenh264-8 (>= 2.7.0+dfsg-1), libpaper2 (>= 2.3.0-0.3), libparted2t64 (>= 3.8-3), libpkcs11-helper1t64 (>= 1.31.0-2), libpoppler-cpp3 (>= 26.11.0-3), libpoppler166 (>= 26.11.0-3), libqpdf30 (>= 12.4.3-1), libqt6concurrent6 (>= 6.11.2+dfsg-10), libqt6core6t64 (>= 6.11.2+dfsg-10), libqt6dbus6 (>= 6.11.2+dfsg-10), libqt6gui6 (>= 6.11.2+dfsg-10), libqt6network6 (>= 6.11.2+dfsg-10), libqt6opengl6 (>= 6.11.2+dfsg-10), libqt6openglwidgets6 (>= 6.11.2+dfsg-10), libqt6pdf6 (>= 6.140.0+dfsg-1+b1), libqt6pdfquick6 (>= 6.140.0+dfsg-1+b1), libqt6printsupport6 (>= 6.11.2+dfsg-10), libqt6sql6 (>= 6.11.2+dfsg-10), libqt6waylandclient6 (>= 6.11.2+dfsg-10), libqt6widgets6 (>= 6.11.2+dfsg-10), libqt6wlshellintegration6 (>= 6.11.2+dfsg-10), libqt6xml6 (>= 6.11.2+dfsg-10), librsvg2-2 (>= 2.63.5-1), libshine4 (>= 4.0.1-1), libsqlite3-0 (>= 3.55.0-1), libss2 (>= 1.47.4-1+b4), libsubid6 (>= 1:4.20.5-1), libswresample7 (>= 7:9.1-3+b1), libswscale10 (>= 7:9.1-3+b1), libtbb12 (>= 2023.1.0-3), libtbbbind-2-5 (>= 2023.1.0-3), libtbbmalloc2 (>= 2023.1.0-3), libtext-iconv-perl (>= 1.7-9+b2), libx265-224 (>= 4.4-4), libxt6t64 (>= 1:1.3.1-1), libzstd1 (>= 1.6.0+dfsg-1), logsave (>= 1.47.4-1+b4), lxqt-system-theme (>= 2.5.0-1), lxqt-themes (>= 2.5.0-1), netavark (>= 1.17.2-3), network-manager-openvpn (>= 1.12.5-2), ntfs-3g (>= 1:2026.11.30-2), openvpn (>= 2.7.10-1), parted (>= 3.8-3), passt (>= 0.0~git20261204.a39d958-1), podman (>= 5.8.10+ds1-2), podman-docker (>= 5.8.10+ds1-2), poppler-data (>= 0.4.12-1.1), poppler-utils (>= 26.11.0-3), python3-packaging (>= 26.3-1), python3-pip (>= 26.3.1+dfsg-1), python3-pip-whl (>= 26.3.1+dfsg-1), python3-setuptools-whl (>= 84.2.0-1), python3-venv (>= 3.14.8-1), python3-wheel (>= 0.48.0-1), python3.14-venv (>= 3.14.11-1), qml6-module-qtquick-pdf (>= 6.140.0+dfsg-1+b1), qt-style-kvantum (>= 1.1.9-1), qt-style-kvantum-themes (>= 1.1.9-1), qt6-image-formats-plugin-pdf (>= 6.140.0+dfsg-1+b1), smartmontools (>= 7.5-2), ssl-cert (>= 1.2.0), sudo (>= 1.9.17p2-13), systemd-oomd (>= 262.2-1), uidmap (>= 1:4.20.5-1), wireguard-tools (>= 1.0.20260223-2), xfonts-encodings (>= 1:1.0.4-2.2), xfonts-utils (>= 1:7.7+7), zsh (>= 5.9.2-2+b1), zstd (>= 1.6.0+dfsg-1)
+Breaks: libavdevice63 (<< 7:9.1-3+b1), libqt6test6 (<< 6.11.2+dfsg-10), libqtermwidget6-2 (<< 2.5.0-1), libvlc5 (<< 3.0.24-6+b1), libvlccore9 (<< 3.0.24-6+b1), python3-platformdirs (<< 4.16.0-1), qterminal (<< 2.5.0-1), qtermwidget-data (<< 2.5.0-1), vlc-plugin-base (<< 3.0.24-6+b1), vlc-plugin-video-output (<< 3.0.24-6+b1), cpp (<< 4:16.2.0-2), cpp-x86-64-linux-gnu (<< 4:16.2.0-2), customos-nvidia-smi (<< 620.70.10-1), firmware-nvidia-graphics (<< 20261124-1), g++ (<< 4:16.2.0-2), g++-x86-64-linux-gnu (<< 4:16.2.0-2), gcc (<< 4:16.2.0-2), gcc-x86-64-linux-gnu (<< 4:16.2.0-2)
+Filename: releases/download/2026.12.26.18/customos_2026.12.26.18_amd64.deb
+Size: 5300792
+MD5sum: b9cdbe03fdd9013d9f3ca23be3f58502
+SHA1: 3538b14c3592c62ebfdbbac42beb9f7367aed4e9
+SHA256: 393f8df71fa1f8918b6ed4ee822f0b26939a59dba994c67204ef395ae9720131
+SHA512: c94a1b1547a4f835c99715c9d8079fa89dd4a1af88913708c2367785e4675f9b0eff2bfcadfba44c62761a926e2a23e60e91d8a33bfd65a1982559ee05ac67f1
 Description: Aura OS desktop, apps and settings
- System Settings, Drive Lock: the security chip in the computer checks the drive's password, so a copy of the drive is worth nothing
- Recovery keys for a forgotten password: a written code, and a USB stick with a password of its own
- A guided setup for all of it, without installing again
+ An installer stick: installs Aura OS on any drive, and puts it back on a damaged one without touching your files (System Settings, Updates)
+ The Containers app: Ubuntu, Debian, Fedora or Arch in a box, with their apps among yours, and Docker containers and compose files, all without the command line
+ Containers and boxes can use the NVIDIA graphics card
+ docker, docker compose and distrobox work in the terminal too, each person's own, without an administrator
+ Services an administrator adds stay after restarts and updates: customos-service, and a list in System Settings, Apps
+ VPNs from a file, WireGuard and OpenVPN: System Settings, Network
+ Python can make places of its own with pip, nvidia-smi is there, and Windows shares can be connected
+ Backup takes over the backups of another computer, and copies films, pictures and other large files many times faster
+ A password typed very early at the start is asked for again instead of counted as wrong
+ Home folders and accounts that were deleted by mistake come back at the next start, as they were at the last hourly snapshot
 
 Package: debianutils
 Architecture: amd64
@@ -543,6 +672,55 @@ Description: GNU privacy guard - network certificate management service
  dirmngr is used for network access by gpg, gpgsm, and dirmngr-client,
  among other tools.  Unless this package is installed, the parts of
  the GnuPG suite that try to interact with the network will fail.
+
+Package: distrobox
+Architecture: all
+Version: 1.8.2.5-1
+Priority: optional
+Section: admin
+Maintainer: Michel Lind <michel@michel-slm.name>
+Installed-Size: 522
+Depends: podman | docker.io, uidmap
+Filename: releases/download/2026.12.26.18/distrobox_1.8.2.5-1_all.deb
+Size: 213904
+MD5sum: 2417202022d06356da682340b095bc97
+SHA1: 9fb11e83cf9aa1de7473022c400a95ea9f5b9823
+SHA256: d5d7e1fecce6ce62599dcf4baea9cb32fc9924423c8e172ac0521e1dbdb7d50c
+SHA512: 4aa236bae4d40ce0da7196908a2afea463f7b83fadf163eeaf86293211392876fff849769898a88ebe5a76fbc39ce0269ac3bf6b00c1c1a6fc65d96f6c38ba2e
+Homepage: https://distrobox.it/
+Description: Another tool for containerized command line environments on Linux
+ Use any Linux distribution inside your terminal. Distrobox uses podman or
+ docker to create containers using the Linux distribution of your choice.
+ Created container will be tightly integrated with the host, allowing to share
+ the HOME directory of the user, external storage, external usb devices and
+ graphical apps (X11/Wayland) and audio.
+
+Package: docker-compose
+Architecture: amd64
+Version: 2.40.3-3
+Static-Built-Using: containerd (= 2.1.6+ds1-1), continuity (= 0.4.5~ds1-1), docker-buildx (= 0.29.1+ds1-2), docker-registry (= 2.8.3+ds1-2), docker.io (= 28.5.2+dfsg3-2), go-md2man-v2 (= 2.0.7-1), golang-1.26 (= 1.26.2-1), golang-blackfriday-v2 (= 2.1.0-1), golang-fsnotify (= 1.9.0-1), golang-github-acarl005-stripansi (= 0.0~git20180116.5a71ef0-3), golang-github-alecaivazis-survey (= 2.3.7-1), golang-github-aws-aws-sdk-go-v2 (= 1.38.3-2), golang-github-aws-smithy-go (= 1.23.2-1), golang-github-beorn7-perks (= 1.0.1-3), golang-github-buger-goterm (= 0.0+git20181115.c206103-3), golang-github-cenkalti-backoff-v4 (= 4.3.0-3), golang-github-cespare-xxhash (= 2.3.0-1), golang-github-clipperhouse-uax29 (= 2.7.0-2), golang-github-compose-spec-compose-go (= 2.9.1-3), golang-github-containerd-console (= 1.0.5-1), golang-github-containerd-errdefs (= 0.3.0-3), golang-github-containerd-log (= 0.1.0-2), golang-github-containerd-platforms (= 0.2.1-2), golang-github-containerd-typeurl (= 2.2.3-1), golang-github-davecgh-go-spew (= 1.1.1-3), golang-github-defanglabs-secret-detector (= 0.0~git20250811.d4b4214-1), golang-github-distribution-reference (= 0.6.0-4), golang-github-docker-cli-docs-tool (= 0.11.0-1), golang-github-docker-docker-credential-helpers (= 0.6.4+ds1-1), golang-github-docker-go-connections (= 0.4.0-4), golang-github-docker-go-metrics (= 0.0.1-2), golang-github-docker-go-units (= 0.5.0-1), golang-github-docker-spdystream (= 0.5.0-1), golang-github-eiannone-keyboard (= 0.0~git20220611.0d22619-3), golang-github-emicklei-go-restful (= 3.10.2-1), golang-github-evanphx-json-patch (= 5.7.0-1), golang-github-felixge-httpsnoop (= 1.0.3-3), golang-github-fvbommel-sortorder (= 1.0.2-3), golang-github-fxamacker-cbor (= 2.9.1-1), golang-github-go-logr-logr (= 1.4.3-1), golang-github-go-logr-stdr (= 1.2.2-4), golang-github-go-openapi-jsonpointer (= 1:0.21.1-2), golang-github-go-openapi-jsonreference (= 1:0.21.0-1), golang-github-go-openapi-swag (= 1:0.25.1-1), golang-github-go-viper-mapstructure (= 2.5.0-1), golang-github-gofrs-flock (= 0.8.1-1), golang-github-golang-jwt-jwt-v5 (= 5.3.1-1), golang-github-golang-protobuf-1-5 (= 1.5.4-2), golang-github-google-gnostic-models (= 0.6.8-4), golang-github-google-go-cmp (= 0.7.0-1), golang-github-google-gofuzz (= 1.2.0-1), golang-github-google-shlex (= 0.0~git20191202.e7afc7f-1), golang-github-google-uuid (= 1.6.0-1), golang-github-gorilla-mux (= 1.8.1-1), golang-github-gorilla-websocket (= 1.5.3-1), golang-github-grpc-ecosystem-grpc-gateway (= 2.27.2-1), golang-github-hashicorp-errwrap (= 1.1.0-1), golang-github-hashicorp-go-cleanhttp (= 0.5.2-1), golang-github-hashicorp-go-multierror (= 1.1.1-2), golang-github-hashicorp-go-version (= 1.8.0-1), golang-github-inhies-go-bytesize (= 0.0~git20220417.4913239-1), golang-github-jonboulle-clockwork (= 0.5.0+really+0.1.0-1), golang-github-json-iterator-go (= 1.1.12-2), golang-github-kballard-go-shellquote (= 0.0~git20180428.95032a8-2), golang-github-klauspost-compress (= 1.18.1+ds1-1), golang-github-masterminds-semver-dev (= 3.4.0-1), golang-github-mattn-go-colorable (= 0.1.13-1), golang-github-mattn-go-isatty (= 0.0.20-1), golang-github-mattn-go-runewidth (= 0.0.22-1), golang-github-mattn-go-shellwords (= 1.0.12-1), golang-github-mgutz-ansi (= 0.0~git20200706.d51e80e-1), golang-github-mitchellh-hashstructure (= 2.0.2-2), golang-github-moby-docker-image-spec (= 1.3.1-2), golang-github-moby-go-archive (= 0.2.0-1), golang-github-moby-locker (= 1.0.1-3), golang-github-moby-patternmatcher (= 0.6.0-1), golang-github-moby-sys (= 0.0~git20250819.9dc3a90-1), golang-github-moby-term (= 0.0~git20230502.9c3c875-1), golang-github-modern-go-concurrent (= 1.0.3-1.1), golang-github-modern-go-reflect2 (= 1.0.2-2), golang-github-morikuni-aec (= 1.0.0-3), golang-github-munnerz-goautoneg (= 0.0~git20191010.a7dc8b6-2), golang-github-mxk-go-flowrate (= 0.0~git20140419.0.cca7078-2), golang-github-opencontainers-go-digest (= 1.0.0-2), golang-github-opencontainers-image-spec (= 1.1.1-2), golang-github-pelletier-go-toml (= 1.9.5-1), golang-github-pkg-errors (= 0.9.1-3), golang-github-planetscale-vtprotobuf (= 0.6.0-2), golang-github-pmezard-go-difflib (= 1.0.0-3), golang-github-prometheus-client-golang (= 1.23.2-2), golang-github-prometheus-client-model (= 0.6.2-1), golang-github-prometheus-common (= 0.67.4-1), golang-github-prometheus-procfs (= 0.20.1-1), golang-github-santhosh-tekuri-jsonschema (= 6.0.2-3), golang-github-secure-systems-lab-go-securesystemslib (= 0.10.0-1), golang-github-serialx-hashring (= 0.0~git20190422.8b29126-2), golang-github-shibumi-go-pathspec (= 1.3.0-2), golang-github-skratchdot-open-golang (= 0.0~git20160302.0.75fb7ed-3), golang-github-spf13-cobra (= 1.10.2-1), golang-github-spf13-pflag (= 1.0.10-1), golang-github-tonistiigi-dchapes-mode (= 0.0~git20250318.73d941a-1), golang-github-tonistiigi-fsutil (= 0.0~git20251211.a2aa163-3), golang-github-tonistiigi-units (= 0.0~git20180711.6950e57-2), golang-github-tonistiigi-vt100 (= 0.0~git20240514.90bafcd-2), golang-github-x448-float16 (= 0.8.4-3), golang-github-xhit-go-str2duration (= 2.1.0-2), golang-github-zclconf-go-cty (= 1.12.1-1), golang-go.crypto (= 1:0.47.0-1), golang-go.uber-mock (= 0.5.0-1), golang-gogoprotobuf (= 1.3.2-3), golang-gogottrpc (= 1.2.7-1), golang-golang-x-net (= 1:0.53.0-1), golang-golang-x-oauth2 (= 0.27.0-1), golang-golang-x-sync (= 0.19.0-1), golang-golang-x-sys (= 0.42.0-1), golang-golang-x-term (= 0.41.0-1), golang-golang-x-text (= 0.36.0-1), golang-golang-x-time (= 0.14.0-1), golang-google-genproto (= 0.0~git20241118.e639e21-1), golang-google-grpc (= 1.79.3-1), golang-google-protobuf (= 1.36.7-1), golang-gopkg-inf.v0 (= 0.9.1-2), golang-gopkg-ini.v1 (= 1.67.0-1), golang-gopkg-yaml.v3 (= 3.0.4-3), golang-k8s-api (= 0.33.4-1), golang-k8s-apimachinery (= 0.33.4-2), golang-k8s-client-go (= 0.33.4-1), golang-k8s-klog (= 2.130.1-1), golang-k8s-kube-openapi (= 0.0~git20241212.2c72e55-3), golang-k8s-sigs-json (= 0.0~git20241014.cfa47c3-1), golang-k8s-sigs-randfill (= 1.0.0-2), golang-k8s-sigs-structured-merge-diff (= 4.6.0-3), golang-k8s-sigs-yaml (= 1.4.0-2), golang-k8s-utils (= 0.0~git20260319.28399d8-1), golang-logrus (= 1.9.3-1), golang-opentelemetry-contrib (= 0.56.0-5), golang-opentelemetry-otel (= 1.31.0-6), golang-opentelemetry-proto (= 1.3.1-2), golang-tags.cncf-container-device-interface (= 1.0.1-1), golang-testify (= 1.10.0-1), golang-yaml.v2 (= 2.4.3-1), in-toto-golang (= 0.9.0+ds-5)
+Priority: optional
+Section: admin
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Installed-Size: 67728
+Depends: libc6 (>= 2.34)
+Recommends: docker-cli
+Conflicts: docker-compose-plugin
+Filename: releases/download/2026.12.26.18/docker-compose_2.40.3-3_amd64.deb
+Size: 13880040
+MD5sum: 1d764be5b2eabff15d61bf1ac822bf94
+SHA1: 115b6900c6d5dff115297ddc0551e84f2b08a5e7
+SHA256: e7603d5e6df0f8404f7b03da478022b87d7b50644cffe68884b071e5cfc17fd3
+SHA512: 945a780b09818166d91b4b8fe5e75ba1141adbc3903f44f75b651b21f00a56262c99dfc735bbeed76add04339bd2d64d43c7639a882497f09b9c8ae0841cc6c6
+Homepage: https://github.com/docker/compose
+Description: Define and run multi-container applications with Docker (program)
+ Docker Compose is a tool for running multi-container applications on
+ Docker defined using the Compose file format (https://compose-spec.io). A
+ Compose file is used to define how one or more containers that make up
+ your application are configured. Once you have a Compose file, you can
+ create and start your application with a single command:
+ .
+  docker compose up
 
 Package: dosfstools
 Architecture: amd64
@@ -1101,6 +1279,47 @@ Description: fast, scalable, distributed revision control system
  tree visualizer, tools for interoperating with other VCS's, or a web
  interface, is provided as separate git* packages.
 
+Package: golang-github-containers-common
+Architecture: all
+Version: 0.67.3-1
+Priority: optional
+Section: golang
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Installed-Size: 111
+Depends: container-network-stack, golang-github-containers-image
+Recommends: netavark
+Breaks: buildah (<< 1.42), golang-github-containers-common-dev (<< 0.66), golang-github-containers-image-dev (<< 5.39), podman (<< 5.7), skopeo (<< 1.21)
+Filename: releases/download/2026.12.26.18/golang-github-containers-common_0.67.3-1_all.deb
+Size: 47796
+MD5sum: 8ee6f5b1974bd50282d6e198750ab949
+SHA1: 30dd06ec0fed24adefe7dc9be26614aa026af3ca
+SHA256: bea3bc12bc8565409ae4eb369d398b245c53cbed2fadaedbebcec940852bffb6
+SHA512: 029a875306abbb2c44b60cfce3160dde065c3f2bc7b3849d5ea0627f77bf1ca4c5a9aa6fe1ad3f57717eb1fde88bd224efb28b95661b3f8a0032e3de04c6226e
+Homepage: https://github.com/containers/common
+Description: Common files for github.com/containers repositories
+ This package contains common configuration files for use by
+ other container projects.
+
+Package: golang-github-containers-image
+Architecture: all
+Version: 5.39.4-3
+Multi-Arch: foreign
+Priority: optional
+Section: golang
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Installed-Size: 100
+Replaces: buildah (<< 1.17.1+dfsg1-2)
+Filename: releases/download/2026.12.26.18/golang-github-containers-image_5.39.4-3_all.deb
+Size: 67968
+MD5sum: 9a6f47dee9b7dd2c4b188366527e15c0
+SHA1: 5240fd1dd66ae9fac8ec1dc8c38b9eb193486313
+SHA256: 0ebd6ef3781d6924d0ccaace832dc9ee9010d0c896a301eba15d954ca87f61c6
+SHA512: f5f13a7c5055c3a52ebe55724ef3b64a304a67a71201e30fb0edfe8a43b14a17063f5bf01450f3473f8c4a1b69822f49db609d158143e4118f1f7e2e6ed81ef4
+Homepage: https://github.com/containers/image
+Description: Configuration files and manpages for github.com/containers repositories
+ This package contains documentation and configuration files for use by
+ other container projects.
+
 Package: gpg-agent
 Architecture: amd64
 Version: 2.4.9-9+b1
@@ -1466,6 +1685,27 @@ Description: FFmpeg library with functions for simplifying programming - runtime
  The goal for this library is to be modular, small, efficient and useful.
  .
  This package contains the runtime files.
+
+Package: libblake3-0
+Architecture: amd64
+Version: 1.8.2-3
+Priority: optional
+Section: libs
+Source: rust-blake3
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 117
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.4), libstdc++6 (>= 10.2), libtbb12 (>= 2021.4.0)
+Filename: releases/download/2026.12.26.18/libblake3-0_1.8.2-3_amd64.deb
+Size: 24456
+MD5sum: 4df844a36253f6ffa6a5c6f334241b1c
+SHA1: 4d5a840515ead8a67422d974532b0d157114f171
+SHA256: 1eee690ae9dfe4eb1d254ac5bd0de083ed754a467a84fa54a2f4774a85b097b8
+SHA512: 9c593b3aefda36530d17853cfb46801af7e5a184e67fbf1e63cc0e7fa59a7e874ad5e4320ffc270f1b9ae2dd1bbcf384dc3f1e9e4ce2314e173f042e08ff02a0
+Homepage: https://github.com/BLAKE3-team/BLAKE3
+Description: BLAKE3 hash function - C library - shared library
+ BLAKE3 is a cryptographic hash function that is much faster than common
+ alternatives, while at the same time being faster and highly parallelizable.
+ This package contains the shared library.
 
 Package: libcap2-bin
 Architecture: amd64
@@ -1994,6 +2234,42 @@ Description: HEIF and AVIF file format decoder and encoder - shared library
  .
  This package contains the shared library.
 
+Package: libhwloc15
+Architecture: amd64
+Version: 2.16.0-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: hwloc
+Maintainer: Samuel Thibault <sthibault@debian.org>
+Installed-Size: 449
+Depends: libc6 (>= 2.38), libudev1 (>= 183)
+Recommends: libhwloc-plugins
+Suggests: libhwloc-contrib-plugins
+Breaks: libhwloc-contrib-plugins (<< 1.10~), libhwloc-plugins (<< 1.10~)
+Filename: releases/download/2026.12.26.18/libhwloc15_2.16.0-1_amd64.deb
+Size: 178352
+MD5sum: 3ed24123ec3baabb513ec80da251d384
+SHA1: 9ba7afd8210262a072d8d527ba7373274cc02b4a
+SHA256: bb458d30d1dbe056eed8943d94b168d3a5475a52d1456aa972010063fde0685a
+SHA512: e6129daf39f10a3cc9231ac7b1f151166a50882c0ce20c74633fecddc1a63824e91374c28b260f3537651f6b9aeff5294048c28d25f2ac002c4ac0223d86e9bd
+Homepage: https://www.open-mpi.org/projects/hwloc/
+Description: Hierarchical view of the machine - shared libs
+ libhwloc provides a portable abstraction (across OS, versions,
+ architectures, ...) of the hierarchical topology of modern architectures. It
+ primarily aims at helping high-performance computing applications with
+ gathering information about the hardware so as to exploit it accordingly and
+ efficiently.
+ .
+ libhwloc provides a hierarchical view of the machine, NUMA memory nodes,
+ sockets, shared caches, cores and simultaneous multithreading. It also gathers
+ various attributes such as cache and memory information.
+ .
+ libhwloc supports old kernels not having sysfs topology information,
+ with knowledge of cpusets, offline cpus, and Kerrighed support
+ .
+ This package contains shared libraries.
+
 Package: libidn12
 Architecture: amd64
 Version: 1.44-1
@@ -2198,6 +2474,40 @@ Description: disk partition manipulator - shared library
  to new hard disks.
  .
  This package contains the shared library.
+
+Package: libpkcs11-helper1t64
+Architecture: amd64
+Version: 1.31.0-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pkcs11-helper
+Maintainer: Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>
+Installed-Size: 170
+Provides: libpkcs11-helper1 (= 1.31.0-2)
+Depends: libc6 (>= 2.38), libssl3t64 (>= 3.0.0)
+Breaks: libpkcs11-helper1 (<< 1.31.0-2)
+Replaces: libpkcs11-helper1
+Filename: releases/download/2026.12.26.18/libpkcs11-helper1t64_1.31.0-2_amd64.deb
+Size: 53344
+MD5sum: 6723f6de50d111d16310e327a9f75155
+SHA1: 34b619ba786625076d643a970a0330af3be7f933
+SHA256: d3f3055b8d50177793e3eaad53722f6090dd873ac8cf37bd3d0acc6d19213f7c
+SHA512: d399c604018795ada4f0aa11b7ee45f27150f7e25ea6bb1233cef9bd91ba787e46db03b17c193b5fa9131ac933f6fae3c6c4ba42a20386e0044355f01482b2b3
+Homepage: https://github.com/OpenSC/pkcs11-helper
+Description: library that simplifies the interaction with PKCS#11
+ libpkcs11-helper is a library that simplifies the interaction with PKCS#11
+ providers for end-user applications.
+ .
+ libpkcs11-helper allows using multiple PKCS#11 providers at the same time,
+ enumerating available token certificates, or selecting a certificate
+ directly by serialized id, handling card removal and card insert
+ events, handling card re-insert to a different slot, supporting session
+ expiration and much more all using a simple API.
+ .
+ libpkcs11-helper is not designed to manage card content, since object
+ attributes are usually vendor specific, and 99% of application need to
+ access existing objects in order to perform signature and decryption.
 
 Package: libpoppler-cpp3
 Architecture: amd64
@@ -2839,6 +3149,27 @@ Description: command-line interface parsing library
  .
  It was originally inspired by the Multics SubSystem library.
 
+Package: libsubid6
+Architecture: amd64
+Version: 1:4.20.5-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: shadow
+Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>
+Installed-Size: 349
+Depends: libacl1 (>= 2.2.23), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.11.0), libc6 (>= 2.43), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsemanage2 (>= 2.0.32), libsystemd0
+Filename: releases/download/2026.12.26.18/libsubid6_1_3a4.20.5-1_amd64.deb
+Size: 221256
+MD5sum: ab8ba565e6c702bc0a8e59bad3d86eeb
+SHA1: 7699548ab13d480c9428ec76db0bc414d01c9e54
+SHA256: 347258a9f877c6e00144050ad3517d5290b8149e08e38861f537deb73fd701d8
+SHA512: 909a3a69a767711bbc2d58da6f020ed04fc2c96f8ef689b57e930f7b017d453e2ef9d029196c687909cc76220c4233a1aad955909657eeafaede09bae6b29d9e
+Homepage: https://github.com/shadow-maint/shadow
+Description: subordinate id handling library -- shared library
+ The library provides an interface for querying, granding and ungranting
+ subordinate user and group ids.
+
 Package: libswresample7
 Architecture: amd64
 Version: 7:9.1-3+b1
@@ -2920,6 +3251,96 @@ Description: FFmpeg library for image scaling and various conversions - runtime 
     source and destination colorspaces differ.
  .
  This package contains the runtime files.
+
+Package: libtbb12
+Architecture: amd64
+Version: 2023.1.0-3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: onetbb
+Maintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>
+Installed-Size: 312
+Depends: libtbbbind-2-5 (= 2023.1.0-3), libtbbmalloc2 (= 2023.1.0-3), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14)
+Breaks: libtbb2 (<< 2021)
+Filename: releases/download/2026.12.26.18/libtbb12_2023.1.0-3_amd64.deb
+Size: 101496
+MD5sum: e54ea084698c28be698626eddac2829c
+SHA1: 83714928aa69fa5e824614917aa5bd367c2c31c0
+SHA256: ea50e3369e8e01a4317614dc642cf1372041a21ad6dd3a957b53350a92da504e
+SHA512: 4b6eb6a987cbb7f29651948c319b811a764fb8110e304f1d885c689b2376936ca1b9eb392a6c849468731d5343513429f1febfbe01088b57ca0c45a7d6852a03
+Homepage: https://uxlfoundation.github.io/oneTBB/
+Description: parallelism library for C++ - runtime files
+ TBB is a library that helps you leverage multi-core processor
+ performance without having to be a threading expert. It represents a
+ higher-level, task-based parallelism that abstracts platform details
+ and threading mechanism for performance and scalability.
+ .
+ (Note: if you are a user of the i386 architecture, i.e., 32-bit Intel
+ or compatible hardware, this package only supports Pentium4-compatible
+ and higher processors.)
+ .
+ This package includes the TBB runtime files.
+
+Package: libtbbbind-2-5
+Architecture: amd64
+Version: 2023.1.0-3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: onetbb
+Maintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>
+Installed-Size: 46
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libhwloc15 (>= 2.14.0), libstdc++6 (>= 4.1.1)
+Filename: releases/download/2026.12.26.18/libtbbbind-2-5_2023.1.0-3_amd64.deb
+Size: 13220
+MD5sum: 9fd520f7c4921a795a348174a4c489cc
+SHA1: d2fa0b75d8f137be7fca45cf03e8d7c294622eca
+SHA256: 36137455b3db0e098c035073ce0725bcce13301d6089b00c1f400bb0bfbcff21
+SHA512: 9bc8fae806bc6ba49855f5cc11febba9844bff363884b5e9889b46812e8fedada61623d98a63210478adbd7d3aa011bd8d4b3213891d0dd74e79da6b93fffdc9
+Homepage: https://uxlfoundation.github.io/oneTBB/
+Description: parallelism library for C++ - runtime files
+ TBB is a library that helps you leverage multi-core processor
+ performance without having to be a threading expert. It represents a
+ higher-level, task-based parallelism that abstracts platform details
+ and threading mechanism for performance and scalability.
+ .
+ (Note: if you are a user of the i386 architecture, i.e., 32-bit Intel
+ or compatible hardware, this package only supports Pentium4-compatible
+ and higher processors.)
+ .
+ This package includes the TBB runtime files.
+
+Package: libtbbmalloc2
+Architecture: amd64
+Version: 2023.1.0-3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: onetbb
+Maintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>
+Installed-Size: 177
+Depends: libc6 (>= 2.38), libstdc++6 (>= 4.9)
+Breaks: libtbb12 (<< 2021.5-7ubuntu2), libtbb2 (<< 2020.3-1ubuntu2)
+Replaces: libtbb12 (<< 2021.5-7ubuntu2), libtbb2 (<< 2020.3-1ubuntu2)
+Filename: releases/download/2026.12.26.18/libtbbmalloc2_2023.1.0-3_amd64.deb
+Size: 51024
+MD5sum: 52d3f5f90e18758499ded7d0a4e99a1a
+SHA1: dfb08499f366db7eb8c77281c1178a0cfa2903c4
+SHA256: 65bd71954c6b2e38e581efdf4cabc3b20c89ba393a1dc332c68b773703b1a298
+SHA512: e1ccf7a3d0a5ad0418f2301796a8fb20381240734f119464596e308ceaf3cbcff89ea2eaef8b30237de61bd51afe2af9f34bc7d7ad412e986e012e695a768df9
+Homepage: https://uxlfoundation.github.io/oneTBB/
+Description: parallelism helper library for C++ - runtime files
+ TBB is a library that helps you leverage multi-core processor
+ performance without having to be a threading expert. It represents a
+ higher-level, task-based parallelism that abstracts platform details
+ and threading mechanism for performance and scalability.
+ .
+ (Note: if you are a user of the i386 architecture, i.e., 32-bit Intel
+ or compatible hardware, this package only supports Pentium4-compatible
+ and higher processors.)
+ .
+ This package includes the TBB runtime files.
 
 Package: libtext-iconv-perl
 Architecture: amd64
@@ -3156,6 +3577,55 @@ Description: Themes for LXQt
  .
  This Package contains LXQt theme files.
 
+Package: netavark
+Architecture: amd64
+Version: 1.17.2-3
+Built-Using: rust-async-channel (= 2.5.0-2), rust-async-executor (= 1.14.0+ds-1), rust-async-lock (= 3.4.2-1), rust-async-process (= 2.5.0-1), rust-async-task (= 4.7.1-4), rust-axum (= 0.8.9+ds-5), rust-blocking (= 1.7.0+ds-1), rust-event-listener (= 5.4.2+ds-1), rust-nix (= 0.30.1-3), rust-tonic (= 0.14.5+dfsg-4), rustc (= 1.95.0+dfsg1-2)
+Static-Built-Using: rust-aho-corasick (= 1.1.4-2), rust-anstream (= 0.6.21-1), rust-anstyle (= 1.0.14-2), rust-anstyle-parse (= 0.2.7-1), rust-anstyle-query (= 1.1.5-1), rust-anyhow (= 1.0.103-1), rust-arrayvec (= 0.7.8-1), rust-async-broadcast (= 0.7.2-1), rust-async-channel (= 2.5.0-2), rust-async-executor (= 1.14.0+ds-1), rust-async-io (= 2.6.0-1), rust-async-lock (= 3.4.2-1), rust-async-process (= 2.5.0-1), rust-async-signal (= 0.2.13-1), rust-async-task (= 4.7.1-4), rust-atomic-waker (= 1.1.2-1), rust-axum (= 0.8.9+ds-5), rust-base64 (= 0.22.1-3), rust-bitflags (= 2.13.0-1), rust-block-buffer-0.10 (= 0.10.4-1), rust-blocking (= 1.7.0+ds-1), rust-bytes (= 1.12.1-1), rust-cfg-if (= 1.0.4-1), rust-chacha20 (= 0.10.2-1), rust-clap (= 4.6.5-1), rust-clap-builder (= 4.6.5-1), rust-clap-lex (= 1.1.0-1), rust-colorchoice (= 1.0.5-1), rust-concurrent-queue (= 2.5.0-4), rust-cpufeatures (= 0.3.1-1), rust-cpufeatures-0.2 (= 0.2.17-1), rust-crossbeam-utils (= 0.8.22-1), rust-crypto-common-0.1 (= 0.1.7-2), rust-digest-0.10 (= 0.10.7-1), rust-dyn-clone (= 1.0.20-1), rust-endi (= 1.1.1-1), rust-enumflags2 (= 0.7.12-1), rust-env-filter (= 1.0.1-1), rust-env-logger (= 0.11.10-1), rust-equivalent (= 1.0.2-1), rust-errno (= 0.3.14-1), rust-etherparse (= 0.19.0-2), rust-event-listener (= 5.4.2+ds-1), rust-event-listener-strategy (= 0.5.4-2), rust-fastrand (= 2.3.0-2), rust-fnv (= 1.0.7-1), rust-fs2 (= 0.4.3-3), rust-futures (= 0.3.34-1), rust-futures-channel (= 0.3.34-1), rust-futures-core (= 0.3.34-1), rust-futures-executor (= 0.3.34-1), rust-futures-io (= 0.3.34-1), rust-futures-lite (= 2.6.1-1), rust-futures-sink (= 0.3.34-1), rust-futures-task (= 0.3.34-1), rust-futures-util (= 0.3.34-1), rust-generic-array-0.14 (= 0.14.9-2), rust-getrandom (= 0.4.2-3), rust-h2 (= 0.4.19-1), rust-hashbrown (= 0.16.1-2), rust-hex (= 0.4.3-3), rust-http (= 1.5.0-1), rust-http-body (= 1.0.1-1), rust-http-body-util (= 0.1.4-1), rust-httparse (= 1.10.1-1), rust-httpdate (= 1.0.3-1), rust-hyper (= 1.8.1-1), rust-hyper-timeout (= 0.5.2-3), rust-hyper-util (= 0.1.19-1), rust-indexmap (= 2.14.2-1), rust-ipnet (= 2.12.1-1), rust-iptables (= 0.6.0-1), rust-is-terminal-polyfill (= 1.70.2-1), rust-itoa (= 1.0.18-1), rust-jiff (= 0.2.35-1), rust-jiff-core (= 0.1.0-1), rust-lazy-static (= 1.5.0-3), rust-libc (= 0.2.186-1), rust-linux-raw-sys (= 0.12.1-1), rust-log (= 0.4.34-1), rust-matchit (= 0.8.6-2), rust-memchr (= 2.8.3-1), rust-memoffset (= 0.8.0-1), rust-mime (= 0.3.17-1), rust-mio (= 1.2.0-1), rust-mozim (= 0.3.2+dfsg-1), rust-netlink-packet-core (= 0.8.1-3), rust-netlink-packet-route (= 0.28.0+dfsg-1), rust-netlink-proto (= 0.12.0+dfsg-1), rust-netlink-sys (= 0.8.8-1), rust-nftables (= 0.6.3-3), rust-nix (= 0.30.1-3), rust-once-cell (= 1.21.4-1), rust-ordered-stream (= 0.2.0-2), rust-parking (= 2.2.1-1), rust-percent-encoding (= 2.3.2-2), rust-pin-project (= 1.1.13-1), rust-pin-project-lite (= 0.2.17-1), rust-pin-utils (= 0.1.0-1), rust-polling (= 3.11.0-1), rust-ppv-lite86 (= 0.2.21-2), rust-proc-macro2 (= 1.0.106-1), rust-prost (= 0.14.4-1), rust-quote (= 1.0.47-1), rust-rand (= 0.10.2+dfsg-1), rust-rand-0.8 (= 0.8.6+dfsg-1), rust-rand-chacha-0.3 (= 0.3.1-4), rust-rand-core (= 0.10.1-1), rust-rand-core-0.6 (= 0.6.4-5), rust-regex (= 1.13.1-1), rust-regex-automata (= 0.4.18-1), rust-regex-syntax (= 0.8.11+dfsg-1), rust-rtnetlink (= 0.20.0+dfsg-1), rust-rustix (= 1.1.4+dfsg-1), rust-schemars-0.8 (= 0.8.22-3), rust-serde (= 1.0.229-1), rust-serde-core (= 1.0.229-1), rust-serde-json (= 1.0.151-1), rust-serde-path-to-error (= 0.1.20-1), rust-sha2-0.10 (= 0.10.9-2), rust-signal-hook-registry (= 1.4.8-1), rust-slab (= 0.4.12-1), rust-smallvec (= 1.15.2-1), rust-socket2 (= 0.6.5-1), rust-socket2-0.5 (= 0.5.10-1), rust-strsim (= 0.11.1-1), rust-strum (= 0.28.0-2), rust-syn (= 3.0.4-1), rust-sync-wrapper (= 1.0.2-1), rust-thiserror (= 2.0.18-1), rust-thiserror-1 (= 1.0.69-1), rust-tokio (= 1.53.1-1), rust-tokio-stream (= 0.1.19-1), rust-tokio-util (= 0.7.19-2), rust-tonic (= 0.14.5+dfsg-4), rust-tower (= 0.5.3-1), rust-tower-layer (= 0.3.3-1), rust-tower-service (= 0.3.3-1), rust-tracing (= 0.1.44-1), rust-tracing-core (= 0.1.36-1), rust-try-lock (= 0.2.5-1), rust-typenum (= 1.20.1-1), rust-unicode-ident (= 1.0.24-1), rust-utf8parse (= 0.2.2-1), rust-uuid (= 1.26.1-1), rust-want (= 0.3.0-1), rust-winnow (= 0.7.13-1), rust-zbus (= 5.19.0-1), rust-zbus-names (= 4.3.4-1), rust-zcheapstr (= 1.1.0-1), rust-zerocopy (= 0.8.26-4), rust-zmij (= 1.0.21-1), rust-zvariant (= 5.15.0-1), rust-zvariant-utils (= 4.2.0-1), rustc (= 1.95.0+dfsg1-2)
+Priority: optional
+Section: net
+Maintainer: Reinhard Tartler <siretart@tauware.de>
+Installed-Size: 15878
+Provides: container-network-stack (= 2)
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Recommends: aardvark-dns, nftables
+Breaks: aardvark-dns (<< 1.12)
+Enhances: podman
+Filename: releases/download/2026.12.26.18/netavark_1.17.2-3_amd64.deb
+Size: 3670316
+MD5sum: d1b7129bc0c4fb343750e3e7948c8cc2
+SHA1: a3c558fe31f96b594b5bf7a757cd99aa930bb3a1
+SHA256: 5d810107d0910a2b538eab2d51eba78390ca58f8193a57f75f737843ac194553
+SHA512: de7a919aebc8785afbc5ff77ee86fe3ce0975e401bb73a96a2230c32c9e6cceed47b588676ed9dd7d1c926d7392e09938abc3ed2769263db33d645acb122c421
+Homepage: https://github.com/containers/netavark
+Description: Rust based network stack for containers
+ Netavark is designed to work with but is also applicable
+ for other OCI container management applications.
+
+Package: network-manager-openvpn
+Architecture: amd64
+Version: 1.12.5-2
+Priority: optional
+Section: net
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 1512
+Depends: network-manager (>= 1.54.3), openvpn, systemd | systemd-standalone-sysusers | systemd-sysusers, systemd | systemd-standalone-tmpfiles | systemd-tmpfiles, libc6 (>= 2.38), libglib2.0-0t64 (>= 2.36.0), libnm0 (>= 1.56.0)
+Filename: releases/download/2026.12.26.18/network-manager-openvpn_1.12.5-2_amd64.deb
+Size: 247780
+MD5sum: 898211327c7f100e1e6cb005caf20a5b
+SHA1: 7cbd029340129e38712181daf6619dd9f2f1f785
+SHA256: f77f1c3add5a8d0df4419f8d3e4e5d351b2a6f50e99d5468c59392a53663d303
+SHA512: 4613f412102975a4e49b8a41bfa163bb14940a2afa63b40769df7f1725e6324cd032b1210e71d501f25e07a2311c4b488c6552314a2bfc62574f7707bb5a1dcb
+Homepage: https://networkmanager.dev
+Description: network management framework (OpenVPN plugin core)
+ NetworkManager is a system network service that manages your network devices
+ and connections, attempting to keep active network connectivity when
+ available. It manages ethernet, Wi-Fi, mobile broadband (WWAN), and PPPoE
+ devices, and provides VPN integration with a variety of different VPN
+ services.
+ .
+ This package provides a VPN plugin for OpenVPN.
+
 Package: ntfs-3g
 Architecture: amd64
 Version: 1:2026.11.30-2
@@ -3175,6 +3645,36 @@ Homepage: https://github.com/tuxera/ntfs-3g/wiki
 Description: read/write NTFS driver for FUSE
  NTFS-3G uses FUSE (Filesystem in Userspace) to provide support for the NTFS
  filesystem used by Microsoft Windows.
+
+Package: openvpn
+Architecture: amd64
+Version: 2.7.10-1
+Priority: optional
+Section: net
+Maintainer: OpenVPN Maintainers <openvpn@packages.debian.org>
+Installed-Size: 1898
+Depends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.38), libcap-ng0 (>= 0.7.9), liblz4-1 (>= 0.0~r113), liblzo2-2 (>= 2.02), libnl-3-200 (>= 3.11.0), libnl-genl-3-200 (>= 3.11.0), libpam0g (>= 0.99.7.1), libpkcs11-helper1t64 (>= 1.28), libssl3t64 (>= 3.4.0), libsystemd0
+Recommends: easy-rsa
+Suggests: openssl, openvpn-systemd-resolved, resolvconf
+Filename: releases/download/2026.12.26.18/openvpn_2.7.10-1_amd64.deb
+Size: 722684
+MD5sum: 582288aaaaf00c5c330424ffbcdc272a
+SHA1: 8bfebff5696abe066d8bfb09cec6af7ac9f08eba
+SHA256: fc754d5483ecd412eb6189a497557c71f1184125156213a770c011534a6cd770
+SHA512: a7a4b9113b2584fcda3b615d8cc3d9450ec66ddeb4fd476f2f577ba7b5e57faf30d8b96ab841e61434c11bec749728af8058ec6c97e07334b73af0e0f2c07035
+Homepage: https://openvpn.net/community/
+Description: virtual private network daemon
+ OpenVPN is an application to securely tunnel IP networks over a
+ single UDP or TCP port. It can be used to access remote sites, make
+ secure point-to-point connections, enhance wireless security, etc.
+ .
+ OpenVPN uses all of the encryption, authentication, and certification
+ features provided by the OpenSSL library (any cipher, key size, or
+ HMAC digest).
+ .
+ OpenVPN may use static, pre-shared keys or TLS-based dynamic key exchange. It
+ also supports VPNs with dynamic endpoints (DHCP or dial-up clients), tunnels
+ over NAT or connection-oriented stateful firewalls (such as Linux's iptables).
 
 Package: parted
 Architecture: amd64
@@ -3215,6 +3715,139 @@ Description: disk partition manipulator
  data loss. While there are no such bugs known at the moment, they
  could exist, so please back up all important files before running
  it, and do so at your own risk.
+
+Package: passt
+Architecture: amd64
+Version: 0.0~git20261204.a39d958-1
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Maintainer: Stefano Brivio <sbrivio@redhat.com>
+Installed-Size: 966
+Depends: libc6 (>= 2.38)
+Suggests: apparmor
+Filename: releases/download/2026.12.26.18/passt_0.0_git20261204.a39d958-1_amd64.deb
+Size: 308472
+MD5sum: ae9dd05b72124d8395c149d01dcc5295
+SHA1: 7fce58c2806a829789eb12626410d017989b2111
+SHA256: f9ce9d90d77a4a32c13fc34285485608eb9f798e55a6f92dceb05a18552f43a3
+SHA512: 1af623434e1843fc5f09f42a1bb26123b8ad59afe1f438d5d32ef8122ef30289bdc36be61d42f54cf695a94965bff3345d8fb96693aaae99828bfc42b484e133
+Homepage: https://passt.top/
+Description: user-mode networking daemons for virtual machines and namespaces
+ passt implements a translation layer between a Layer-2 network interface and
+ native Layer-4 sockets (TCP, UDP, ICMP/ICMPv6 echo) on a host. It doesn't
+ require any capabilities or privileges, and it can be used as a simple
+ replacement for Slirp.
+ .
+ pasta (same binary as passt, different command) offers equivalent
+ functionality, for network namespaces: traffic is forwarded using a tap
+ interface inside the namespace, without the need to create further interfaces
+ on the host, hence not requiring any capabilities or privileges.
+
+Package: podman-docker
+Architecture: amd64
+Version: 5.8.10+ds1-2
+Static-Built-Using: docker-registry (= 2.8.3+ds1-3), docker.io (= 28.5.2+dfsg4-5), go-containerregistry (= 0.20.7+ds1-5), golang-1.27 (= 1.27.5-1), golang-dbus (= 5.1.0-1), golang-fsnotify (= 1.10.1-1), golang-github-acarl005-stripansi (= 0.0~git20180116.5a71ef0-3), golang-github-aead-serpent (= 0.1-2), golang-github-blang-semver (= 4.0.0-2), golang-github-cespare-xxhash-v2 (= 2.3.0-4), golang-github-checkpoint-restore-checkpointctl (= 1.3.0+ds1-3), golang-github-checkpoint-restore-go-criu (= 7.2.0+ds1-4), golang-github-chzyer-readline (= 1.5.1-1), golang-github-clipperhouse-uax29 (= 2.7.0-4), golang-github-cloudflare-circl (= 1.6.5-3), golang-github-containerd-errdefs (= 0.3.0-4), golang-github-containerd-log (= 0.1.0-2), golang-github-containerd-platforms (= 1.0.0~rc4-2), golang-github-containerd-stargz-snapshotter (= 0.14.3-7), golang-github-containerd-typeurl (= 2.2.3-1), golang-github-containernetworking-plugins (= 1.9.1+ds1-1), golang-github-containers-buildah (= 1.43.6+ds1-1), golang-github-containers-common (= 0.67.3-1), golang-github-containers-gvisor-tap-vsocks (= 0.9.1+ds1-1), golang-github-containers-image (= 5.39.4-3), golang-github-containers-libtrust (= 0.0~git20230121.c1716e8-2), golang-github-containers-luksy (= 0.0~git20240812.2e7307c+ds1-1), golang-github-containers-ocicrypt (= 1.3.2-1), golang-github-containers-psgo (= 1.10.0+ds1-2), golang-github-containers-storage (= 1.64.2-1), golang-github-coreos-bbolt (= 1.4.3-1), golang-github-coreos-go-oidc-v3 (= 3.21.0-2), golang-github-coreos-go-systemd (= 22.6.0-1), golang-github-cyphar-filepath-securejoin (= 0.5.2-2), golang-github-davecgh-go-spew (= 1.1.1-7), golang-github-digitalocean-go-libvirt (= 0.0~git20261013.efbbdf5-1), golang-github-digitalocean-go-qemu (= 0.0~git20250212.ee9b066-1), golang-github-disiqueira-gotree (= 3.0.2-3), golang-github-distribution-reference (= 0.6.0-4), golang-github-docker-docker-credential-helpers (= 0.9.6+ds1-2), golang-github-docker-go-connections (= 0.4.0-4), golang-github-docker-go-plugins-helpers (= 0.20211224-3), golang-github-docker-go-units (= 0.5.0-1), golang-github-felixge-httpsnoop (= 1.0.3-3), golang-github-fsouza-go-dockerclient (= 1.12.3-1), golang-github-go-jose-go-jose (= 4.1.9-1), golang-github-go-logr-logr (= 1.4.4-1), golang-github-go-logr-stdr (= 1.2.2-4), golang-github-golang-protobuf-1-5 (= 1.5.4-2), golang-github-google-go-intervals (= 0.0.2-3), golang-github-google-shlex (= 0.0~git20191202.e7afc7f-1), golang-github-google-uuid (= 1.6.0-1), golang-github-gorilla-handlers (= 1.5.2-2), golang-github-gorilla-mux (= 1.8.1-1), golang-github-gorilla-schema (= 1.4.1-1), golang-github-hashicorp-errwrap (= 1.1.0-1), golang-github-hashicorp-go-cleanhttp (= 0.5.2-1), golang-github-hashicorp-go-multierror (= 1.1.1-2), golang-github-hashicorp-go-retryablehttp (= 0.7.8-1), golang-github-imdario-mergo (= 1.0.1-2), golang-github-jinzhu-copier (= 0.3.2-2), golang-github-json-iterator-go (= 1.1.12-3), golang-github-kevinburke-ssh-config (= 1.6.0-1), golang-github-klauspost-compress (= 1.20.5+ds1-1), golang-github-klauspost-pgzip (= 1.2.6-1), golang-github-kr-fs (= 0.1.0-2), golang-github-manifoldco-promptui (= 0.9.0-1), golang-github-mattn-go-runewidth (= 0.0.27-1), golang-github-mattn-go-shellwords (= 1.0.12-1), golang-github-mattn-go-sqlite3 (= 1.14.52~ds1-1), golang-github-mdlayher-socket (= 0.8.0-1), golang-github-mdlayher-vsock (= 1.4.0-1), golang-github-miekg-pkcs11 (= 1.0.3+dfsg1-5), golang-github-mistifyio-go-zfs-v4 (= 4.0.0-3), golang-github-moby-docker-image-spec (= 1.3.1-2), golang-github-moby-go-archive (= 0.3.3-1), golang-github-moby-patternmatcher (= 0.6.0-1), golang-github-moby-sys (= 0.0~git20260904.79376e0-3), golang-github-moby-term (= 0.0~git20230502.9c3c875-1), golang-github-modern-go-concurrent (= 1.0.3-1.1), golang-github-modern-go-reflect2 (= 1.0.2-2), golang-github-morikuni-aec (= 1.0.0-3), golang-github-nxadm-tail (= 1.4.11+ds1-1), golang-github-opencontainers-cgroups (= 0.0.5-3), golang-github-opencontainers-go-digest (= 1.0.0-2), golang-github-opencontainers-image-spec (= 1.1.1-3), golang-github-opencontainers-runtime-tools (= 0.9.0.109.ge931285-1), golang-github-opencontainers-selinux (= 1.15.1-1), golang-github-opencontainers-specs (= 1.2.1-2), golang-github-openshift-imagebuilder (= 1.2.22+ds1-2), golang-github-pkg-browser (= 0.0~git20240102.5ac0b6a-1), golang-github-pkg-errors (= 0.9.1-4), golang-github-pkg-sftp (= 1.13.11-1), golang-github-planetscale-vtprotobuf (= 0.6.0-3), golang-github-pmezard-go-difflib (= 1.0.0-4), golang-github-proglottis-gpgme (= 0.1.5-1), golang-github-protonmail-go-crypto (= 1.5.2-1), golang-github-secure-systems-lab-go-securesystemslib (= 0.11.1-1), golang-github-shirou-gopsutil (= 4.26.6-1), golang-github-sigstore-fulcio (= 1.10.2-1), golang-github-sigstore-protobuf-specs (= 0.5.2-1), golang-github-sigstore-sigstore (= 1.10.9-2), golang-github-skeema-knownhosts (= 1.3.3-1), golang-github-smallstep-pkcs7 (= 0.2.3-2), golang-github-spf13-cobra (= 1.10.2-1), golang-github-spf13-pflag (= 1.0.10-1), golang-github-stefanberger-go-pkcs11uri (= 0.0~git20201008.78d3cae-2), golang-github-sylabs-sif (= 2.24.1-1), golang-github-tklauser-go-sysconf (= 0.3.11-1), golang-github-tklauser-numcpus (= 0.3.0-2), golang-github-tonistiigi-dchapes-mode (= 0.0~git20250318.73d941a-1), golang-github-ulikunitz-xz (= 0.5.15-1), golang-github-vbatts-tar-split (= 0.12.3-1), golang-github-vbauerster-cupwriter (= 0.0.5-1), golang-github-vbauerster-mpb (= 8.16.3-4), golang-github-vishvananda-netlink (= 1.3.1-1), golang-github-vishvananda-netns (= 0.0.5-1), golang-github-vividcortex-ewma (= 1.1.1-2), golang-github-youmark-pkcs8 (= 1.3-1), golang-go-patricia (= 2.3.3-2), golang-go.crypto (= 1:0.58.0-1), golang-gocapability-dev (= 0.0+git20200815.42c35b4-3), golang-gogoprotobuf (= 1.3.2-3), golang-golang-x-mod (= 0.44.0-1), golang-golang-x-net (= 1:0.63.0-2), golang-golang-x-oauth2 (= 0.38.0-1), golang-golang-x-sync (= 0.25.0-1), golang-golang-x-sys (= 0.50.0+dfsg-1), golang-golang-x-term (= 0.48.0-1), golang-golang-x-text (= 0.44.0-1), golang-golang-x-time (= 0.16.0-1), golang-google-genproto (= 0.0~git20260414.afd174a-2), golang-google-grpc (= 1.81.1-1), golang-google-protobuf (= 1.36.10-2), golang-gopkg-inf.v0 (= 0.9.1-2), golang-gopkg-tomb.v1 (= 0.0~git20141024.0.dd63297-8), golang-gopkg-yaml.v3 (= 3.0.5-1), golang-k8s-sigs-yaml (= 1.6.0-1), golang-logrus (= 1.10.2-1), golang-opentelemetry-contrib (= 1.46.0-4), golang-opentelemetry-otel (= 1.46.0-3), golang-tags.cncf-container-device-interface (= 1.0.1-3), golang-toml (= 1.6.0-1), golang-webpki-org-jsoncanonicalizer (= 1.0.2-1), golang-yaml.v2 (= 2.4.4-1), rootlesskit (= 2.0.2-2), runc (= 1.3.6+ds1-1)
+Priority: optional
+Section: admin
+Source: podman
+Maintainer: Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>
+Installed-Size: 271
+Depends: podman
+Recommends: docker-compose
+Conflicts: docker-ce-cli, docker-cli, docker.io
+Breaks: podman (<< 5.2.1+ds1-3)
+Replaces: podman (<< 5.2.1+ds1-3)
+Filename: releases/download/2026.12.26.18/podman-docker_5.8.10_ds1-2_amd64.deb
+Size: 28012
+MD5sum: 8fc53d05a9e8a2ad67c647b1d4d97c79
+SHA1: 47a5c261951e1c1246f8fe02217a928089981ea6
+SHA256: 926002f379e02a062005dbb2a322c1c1bcdca924cfe3dbb06d9a33295d14a7d5
+SHA512: 61491a31e8ff0408ce10df644c436e1966aa8a9664bf9f3dbaa8b45503859f8eb79b29daa83c22c6853a6bd5bda50254258f2f3d705f915024fe21cf2ff0d0ff
+Homepage: https://github.com/containers/podman
+Description: tool to manage containers and pods (Docker CLI)
+ Podman (the POD MANager) is a tool for managing containers and images, volumes
+ mounted into those containers, and pods made from groups of containers.
+ .
+ At a high level, the scope of Podman and libpod is the following:
+  * Support for multiple container image formats, including OCI and Docker
+    images.
+  * Full management of those images, including pulling from various sources
+    (including trust and verification), creating (built via Containerfile or
+    Dockerfile or committed from a container), and pushing to registries and
+    other storage backends.
+  * Full management of container lifecycle, including creation (both from an
+    image and from an exploded root filesystem), running, checkpointing and
+    restoring (via CRIU), and removal.
+  * Full management of container networking, using Netavark.
+  * Support for pods, groups of containers that share resources and are managed
+    together.
+  * Support for running containers and pods without root or other elevated
+    privileges.
+  * Resource isolation of containers and pods.
+  * Support for a Docker-compatible CLI interface, which can both run
+    containers locally and on remote systems.
+  * No manager daemon, for improved security and lower resource utilization at
+    idle.
+  * Support for a REST API providing both a Docker-compatible interface and an
+    improved interface exposing advanced Podman functionality.
+  * Support for running on Windows and Mac via virtual machines run by podman
+    machine.
+ .
+ Podman is a daemon-less alternative to Docker.
+ .
+ This package installs a Docker-compatible CLI interface, capable of running
+ containers locally and on remote systems.
+
+Package: podman
+Architecture: amd64
+Version: 5.8.10+ds1-2
+Static-Built-Using: docker-registry (= 2.8.3+ds1-3), docker.io (= 28.5.2+dfsg4-5), go-containerregistry (= 0.20.7+ds1-5), golang-1.27 (= 1.27.5-1), golang-dbus (= 5.1.0-1), golang-fsnotify (= 1.10.1-1), golang-github-acarl005-stripansi (= 0.0~git20180116.5a71ef0-3), golang-github-aead-serpent (= 0.1-2), golang-github-blang-semver (= 4.0.0-2), golang-github-cespare-xxhash-v2 (= 2.3.0-4), golang-github-checkpoint-restore-checkpointctl (= 1.3.0+ds1-3), golang-github-checkpoint-restore-go-criu (= 7.2.0+ds1-4), golang-github-chzyer-readline (= 1.5.1-1), golang-github-clipperhouse-uax29 (= 2.7.0-4), golang-github-cloudflare-circl (= 1.6.5-3), golang-github-containerd-errdefs (= 0.3.0-4), golang-github-containerd-log (= 0.1.0-2), golang-github-containerd-platforms (= 1.0.0~rc4-2), golang-github-containerd-stargz-snapshotter (= 0.14.3-7), golang-github-containerd-typeurl (= 2.2.3-1), golang-github-containernetworking-plugins (= 1.9.1+ds1-1), golang-github-containers-buildah (= 1.43.6+ds1-1), golang-github-containers-common (= 0.67.3-1), golang-github-containers-gvisor-tap-vsocks (= 0.9.1+ds1-1), golang-github-containers-image (= 5.39.4-3), golang-github-containers-libtrust (= 0.0~git20230121.c1716e8-2), golang-github-containers-luksy (= 0.0~git20240812.2e7307c+ds1-1), golang-github-containers-ocicrypt (= 1.3.2-1), golang-github-containers-psgo (= 1.10.0+ds1-2), golang-github-containers-storage (= 1.64.2-1), golang-github-coreos-bbolt (= 1.4.3-1), golang-github-coreos-go-oidc-v3 (= 3.21.0-2), golang-github-coreos-go-systemd (= 22.6.0-1), golang-github-cyphar-filepath-securejoin (= 0.5.2-2), golang-github-davecgh-go-spew (= 1.1.1-7), golang-github-digitalocean-go-libvirt (= 0.0~git20261013.efbbdf5-1), golang-github-digitalocean-go-qemu (= 0.0~git20250212.ee9b066-1), golang-github-disiqueira-gotree (= 3.0.2-3), golang-github-distribution-reference (= 0.6.0-4), golang-github-docker-docker-credential-helpers (= 0.9.6+ds1-2), golang-github-docker-go-connections (= 0.4.0-4), golang-github-docker-go-plugins-helpers (= 0.20211224-3), golang-github-docker-go-units (= 0.5.0-1), golang-github-felixge-httpsnoop (= 1.0.3-3), golang-github-fsouza-go-dockerclient (= 1.12.3-1), golang-github-go-jose-go-jose (= 4.1.9-1), golang-github-go-logr-logr (= 1.4.4-1), golang-github-go-logr-stdr (= 1.2.2-4), golang-github-golang-protobuf-1-5 (= 1.5.4-2), golang-github-google-go-intervals (= 0.0.2-3), golang-github-google-shlex (= 0.0~git20191202.e7afc7f-1), golang-github-google-uuid (= 1.6.0-1), golang-github-gorilla-handlers (= 1.5.2-2), golang-github-gorilla-mux (= 1.8.1-1), golang-github-gorilla-schema (= 1.4.1-1), golang-github-hashicorp-errwrap (= 1.1.0-1), golang-github-hashicorp-go-cleanhttp (= 0.5.2-1), golang-github-hashicorp-go-multierror (= 1.1.1-2), golang-github-hashicorp-go-retryablehttp (= 0.7.8-1), golang-github-imdario-mergo (= 1.0.1-2), golang-github-jinzhu-copier (= 0.3.2-2), golang-github-json-iterator-go (= 1.1.12-3), golang-github-kevinburke-ssh-config (= 1.6.0-1), golang-github-klauspost-compress (= 1.20.5+ds1-1), golang-github-klauspost-pgzip (= 1.2.6-1), golang-github-kr-fs (= 0.1.0-2), golang-github-manifoldco-promptui (= 0.9.0-1), golang-github-mattn-go-runewidth (= 0.0.27-1), golang-github-mattn-go-shellwords (= 1.0.12-1), golang-github-mattn-go-sqlite3 (= 1.14.52~ds1-1), golang-github-mdlayher-socket (= 0.8.0-1), golang-github-mdlayher-vsock (= 1.4.0-1), golang-github-miekg-pkcs11 (= 1.0.3+dfsg1-5), golang-github-mistifyio-go-zfs-v4 (= 4.0.0-3), golang-github-moby-docker-image-spec (= 1.3.1-2), golang-github-moby-go-archive (= 0.3.3-1), golang-github-moby-patternmatcher (= 0.6.0-1), golang-github-moby-sys (= 0.0~git20260904.79376e0-3), golang-github-moby-term (= 0.0~git20230502.9c3c875-1), golang-github-modern-go-concurrent (= 1.0.3-1.1), golang-github-modern-go-reflect2 (= 1.0.2-2), golang-github-morikuni-aec (= 1.0.0-3), golang-github-nxadm-tail (= 1.4.11+ds1-1), golang-github-opencontainers-cgroups (= 0.0.5-3), golang-github-opencontainers-go-digest (= 1.0.0-2), golang-github-opencontainers-image-spec (= 1.1.1-3), golang-github-opencontainers-runtime-tools (= 0.9.0.109.ge931285-1), golang-github-opencontainers-selinux (= 1.15.1-1), golang-github-opencontainers-specs (= 1.2.1-2), golang-github-openshift-imagebuilder (= 1.2.22+ds1-2), golang-github-pkg-browser (= 0.0~git20240102.5ac0b6a-1), golang-github-pkg-errors (= 0.9.1-4), golang-github-pkg-sftp (= 1.13.11-1), golang-github-planetscale-vtprotobuf (= 0.6.0-3), golang-github-pmezard-go-difflib (= 1.0.0-4), golang-github-proglottis-gpgme (= 0.1.5-1), golang-github-protonmail-go-crypto (= 1.5.2-1), golang-github-secure-systems-lab-go-securesystemslib (= 0.11.1-1), golang-github-shirou-gopsutil (= 4.26.6-1), golang-github-sigstore-fulcio (= 1.10.2-1), golang-github-sigstore-protobuf-specs (= 0.5.2-1), golang-github-sigstore-sigstore (= 1.10.9-2), golang-github-skeema-knownhosts (= 1.3.3-1), golang-github-smallstep-pkcs7 (= 0.2.3-2), golang-github-spf13-cobra (= 1.10.2-1), golang-github-spf13-pflag (= 1.0.10-1), golang-github-stefanberger-go-pkcs11uri (= 0.0~git20201008.78d3cae-2), golang-github-sylabs-sif (= 2.24.1-1), golang-github-tklauser-go-sysconf (= 0.3.11-1), golang-github-tklauser-numcpus (= 0.3.0-2), golang-github-tonistiigi-dchapes-mode (= 0.0~git20250318.73d941a-1), golang-github-ulikunitz-xz (= 0.5.15-1), golang-github-vbatts-tar-split (= 0.12.3-1), golang-github-vbauerster-cupwriter (= 0.0.5-1), golang-github-vbauerster-mpb (= 8.16.3-4), golang-github-vishvananda-netlink (= 1.3.1-1), golang-github-vishvananda-netns (= 0.0.5-1), golang-github-vividcortex-ewma (= 1.1.1-2), golang-github-youmark-pkcs8 (= 1.3-1), golang-go-patricia (= 2.3.3-2), golang-go.crypto (= 1:0.58.0-1), golang-gocapability-dev (= 0.0+git20200815.42c35b4-3), golang-gogoprotobuf (= 1.3.2-3), golang-golang-x-mod (= 0.44.0-1), golang-golang-x-net (= 1:0.63.0-2), golang-golang-x-oauth2 (= 0.38.0-1), golang-golang-x-sync (= 0.25.0-1), golang-golang-x-sys (= 0.50.0+dfsg-1), golang-golang-x-term (= 0.48.0-1), golang-golang-x-text (= 0.44.0-1), golang-golang-x-time (= 0.16.0-1), golang-google-genproto (= 0.0~git20260414.afd174a-2), golang-google-grpc (= 1.81.1-1), golang-google-protobuf (= 1.36.10-2), golang-gopkg-inf.v0 (= 0.9.1-2), golang-gopkg-tomb.v1 (= 0.0~git20141024.0.dd63297-8), golang-gopkg-yaml.v3 (= 3.0.5-1), golang-k8s-sigs-yaml (= 1.6.0-1), golang-logrus (= 1.10.2-1), golang-opentelemetry-contrib (= 1.46.0-4), golang-opentelemetry-otel (= 1.46.0-3), golang-tags.cncf-container-device-interface (= 1.0.1-3), golang-toml (= 1.6.0-1), golang-webpki-org-jsoncanonicalizer (= 1.0.2-1), golang-yaml.v2 (= 2.4.4-1), rootlesskit (= 2.0.2-2), runc (= 1.3.6+ds1-1)
+Priority: optional
+Section: admin
+Maintainer: Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>
+Installed-Size: 90053
+Depends: conmon, crun | runc, golang-github-containers-common (>= 0.67.3-1~), netavark, libc6 (>= 2.38), libgpgme45 (>= 2.2.0), libseccomp2 (>= 2.6.0), libsqlite3-0 (>= 3.36.0), libsubid6 (>= 1:4.20.2)
+Recommends: buildah (>= 1.43.2), ca-certificates, catatonit | tini | dumb-init, containers-storage (>= 1.63.0-1~), criu, dbus-user-session, gvproxy, libcriu2, passt, slirp4netns, uidmap
+Suggests: containernetworking-plugins, docker-compose, iptables
+Breaks: containers-storage (<< 1.63.0-1~)
+Filename: releases/download/2026.12.26.18/podman_5.8.10_ds1-2_amd64.deb
+Size: 26414708
+MD5sum: fb4b774ece63fd09249f2db0af095990
+SHA1: 31de839120e9a139811008895130c0d1e91841b5
+SHA256: f72311e7d723539a7d16c2097064200b01bb38f5c73ec3c8bd3fe1860ee193a0
+SHA512: bc845b7de7eb6f37a99a289c4f304421f0683c78be08f09a87e4493e8677d8068e8606753da6eb7f31ca638b74d25f086d84a27e1d3f64b3778d350d3d2aa781
+Homepage: https://github.com/containers/podman
+Description: tool to manage containers and pods
+ Podman (the POD MANager) is a tool for managing containers and images, volumes
+ mounted into those containers, and pods made from groups of containers.
+ .
+ At a high level, the scope of Podman and libpod is the following:
+  * Support for multiple container image formats, including OCI and Docker
+    images.
+  * Full management of those images, including pulling from various sources
+    (including trust and verification), creating (built via Containerfile or
+    Dockerfile or committed from a container), and pushing to registries and
+    other storage backends.
+  * Full management of container lifecycle, including creation (both from an
+    image and from an exploded root filesystem), running, checkpointing and
+    restoring (via CRIU), and removal.
+  * Full management of container networking, using Netavark.
+  * Support for pods, groups of containers that share resources and are managed
+    together.
+  * Support for running containers and pods without root or other elevated
+    privileges.
+  * Resource isolation of containers and pods.
+  * Support for a Docker-compatible CLI interface, which can both run
+    containers locally and on remote systems.
+  * No manager daemon, for improved security and lower resource utilization at
+    idle.
+  * Support for a REST API providing both a Docker-compatible interface and an
+    improved interface exposing advanced Podman functionality.
+  * Support for running on Windows and Mac via virtual machines run by podman
+    machine.
+ .
+ Podman is a daemon-less alternative to Docker.
 
 Package: poppler-data
 Architecture: all
@@ -3284,6 +3917,82 @@ Description: PDF utilities (based on Poppler)
   * pdfunite -- document merging tool
 Commands: pdfattach, pdfdetach, pdffonts, pdfimages, pdfinfo, pdfseparate, pdfsig, pdftocairo, pdftohtml, pdftoppm, pdftops, pdftotext, pdfunite
 
+Package: python3-packaging
+Architecture: all
+Version: 26.3-1
+Multi-Arch: foreign
+Priority: optional
+Section: python
+Source: python-packaging
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 520
+Depends: python3:any
+Filename: releases/download/2026.12.26.18/python3-packaging_26.3-1_all.deb
+Size: 109860
+MD5sum: 999afade7e94a9c5d3d300d9cfb5deb3
+SHA1: 7cce70623a1917e175cf36ef044cd4ec4a40f36e
+SHA256: b56adba4a655ac271c98338f7564422655e3cd0bcedf8ea085b940bf0fb2cb6c
+SHA512: c6ffa745734b5af4e8ee7372d8f4d6c783ed5c81662094e53a04f3f4dc0a9fc109e2c09b584fe59af0bd9477d92c5ec34a6d7b5ad43185f34d785aeef2b8df14
+Homepage: https://github.com/pypa/packaging
+Description: core utilities for python3 packages
+ These core utilities currently consist of:
+  - Version Handling (PEP 440)
+  - Dependency Specification (PEP 440)
+
+Package: python3-pip-whl
+Architecture: all
+Version: 26.3.1+dfsg-1
+Multi-Arch: foreign
+Priority: optional
+Section: python
+Source: python-pip
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 1531
+Depends: ca-certificates
+Breaks: python-pip-whl (<< 21.3.1+dfsg-2~)
+Replaces: python-pip-whl (<< 21.3.1+dfsg-2~)
+Filename: releases/download/2026.12.26.18/python3-pip-whl_26.3.1_dfsg-1_all.deb
+Size: 1454588
+MD5sum: 916201f8f50b6e5bbad4a499163d30e2
+SHA1: 9712e509b539d0ec55fd0ff007fc5ffcf77f3843
+SHA256: b81b926bfb71a2e2c41220160492522bc4d4bda6270ee45ba84cd56058702fd3
+SHA512: f289b9d0c8675bde8b684001df88c2ed3d554561f7e56105717a9e124e285f070a36a3d3bb35a630f17c90fc90674d1f45ddbf3f98e48e9bab391f78a6d989a0
+Homepage: https://pip.pypa.io/en/stable/
+Description: Python package installer (pip wheel)
+ pip is the Python package installer.  It integrates with virtualenv, doesn't
+ do partial installs, can save package state for replaying, can install from
+ non-egg sources, and can install from version control repositories.
+ .
+ This is the support package for the PEP 427 wheel version of the package,
+ required for using pip inside a virtual environment.
+
+Package: python3-pip
+Architecture: all
+Version: 26.3.1+dfsg-1
+Priority: optional
+Section: python
+Source: python-pip
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 10343
+Provides: pip
+Depends: ca-certificates, python3-wheel, python3:any
+Recommends: build-essential, python3-dev (>= 3.2), libjs-sphinxdoc (>= 9.0)
+Breaks: python-pip
+Replaces: python-pip
+Filename: releases/download/2026.12.26.18/python3-pip_26.3.1_dfsg-1_all.deb
+Size: 1343624
+MD5sum: f64f865c207c96b498d92a36c8671012
+SHA1: 59f4127caf5e8e6407d7dc5f213b383a3e6a40b2
+SHA256: ea6e8ae4ee3e8877819ab3f0a17d90ad9e457ee4664684f08ea333535c1c4e10
+SHA512: 2457900bb249c99b062e976c9033c7439f07c60b228877b5c6aacf080e39de1b6a0aa76f5ed41cbd1c7403dcffaad4f79911a080b4375a22f81618764b3186c0
+Homepage: https://pip.pypa.io/en/stable/
+Description: Python package installer
+ pip is the Python package installer.  It integrates with virtualenv, doesn't
+ do partial installs, can save package state for replaying, can install from
+ non-egg sources, and can install from version control repositories.
+ .
+ This is the Python 3 version of the package.
+
 Package: python3-platformdirs
 Architecture: all
 Version: 4.16.0-1
@@ -3314,6 +4023,112 @@ Description: determining appropriate platform-specific directories (Python 3)
  .
  On Linux systems, these function return directories based on the XDG Base
  Directory Specification.
+
+Package: python3-setuptools-whl
+Architecture: all
+Version: 84.2.0-1
+Priority: optional
+Section: python
+Source: setuptools
+Maintainer: Matthias Klose <doko@debian.org>
+Installed-Size: 955
+Breaks: python-pip-whl (<< 21.3.1+dfsg-2~)
+Replaces: python-pip-whl (<< 21.3.1+dfsg-2~)
+Filename: releases/download/2026.12.26.18/python3-setuptools-whl_84.2.0-1_all.deb
+Size: 917864
+MD5sum: 6e656691aa5e8826bc536397fa2e2f92
+SHA1: 4bcb76ffdcd55d4411b613bf694b3db99d738245
+SHA256: 017018ec9cf495d2dc757b4d91e50de8444c3e95a10a8a06a03432b06fc7392e
+SHA512: cd59b0b193f19ba005daeecc248d2c500bff9804ca5e5ecf73b6c8d0dd3a11060cceed23295e3a5530b001d3dbfe8ce2b84f911d5c45e05d748954dc199e4293
+Homepage: https://pypi.python.org/pypi/setuptools
+Description: Python Distutils Enhancements (wheel package)
+ Extensions to the python-distutils for large or complex distributions.
+ .
+ This is the support package for the PEP 427 wheel version of the package,
+ required for using setuptools inside a virtual environment.
+
+Package: python3-venv
+Architecture: amd64
+Version: 3.14.8-1
+Multi-Arch: allowed
+Priority: optional
+Section: python
+Source: python3-defaults
+Maintainer: Matthias Klose <doko@debian.org>
+Installed-Size: 6
+Depends: python3.14-venv (>= 3.14.8), python3 (= 3.14.8-1)
+Filename: releases/download/2026.12.26.18/python3-venv_3.14.8-1_amd64.deb
+Size: 1184
+MD5sum: 71fe76dc70f6984c3b4d253c13b1e9f8
+SHA1: ea8decc837eaaafa2550a443c2bcd45229674da7
+SHA256: fccd19c24b861db5975b65063579782bd286fac14132062a8b469f7a559997ca
+SHA512: 4cc4fc26ed2516590ef69ae548bd0fe41a72aa6d3a4d19f79a80159f1e019daaf1bf61773010768a9560c456820bf7cc60b739332afdf5603ff91834fd2be3b5
+Homepage: https://www.python.org/
+Description: venv module for python3 (default python3 version)
+ This package contains the venv module for the Python language (default python3
+ version).
+ .
+ The venv module provides support for creating lightweight "virtual
+ environments" with their own site directories, optionally isolated from system
+ site directories. Each virtual environment has its own Python binary (which
+ matches the version of the binary that was used to create this environment)
+ and can have its own independent set of installed Python packages in its site
+ directories.
+ .
+ This package is a dependency package, which depends on Debian's default
+ Python 3 version's venv module (currently v3.14).
+
+Package: python3-wheel
+Architecture: all
+Version: 0.48.0-1
+Multi-Arch: foreign
+Priority: optional
+Section: python
+Source: wheel
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 122
+Depends: python3-packaging (>= 24), python3:any
+Suggests: python3-setuptools
+Filename: releases/download/2026.12.26.18/python3-wheel_0.48.0-1_all.deb
+Size: 27784
+MD5sum: ec00b2a4ca9750912b5b399233eb6bcb
+SHA1: 9c20ce04b396460c1f8332661a474f9f716a8106
+SHA256: 7a8f39743f51768e3a16d6ade9dd98d69b22cabc4f200de1e380bb1bf801d3cb
+SHA512: 6a9d8daddbe349181f542a01453c8b5e4dab4a9616ab724429ee0196e6eaaeddd61f1b7b3d7f81c0bc42d82e4831e8356a4b5443523a0aaf0f08e7e9959d9320
+Homepage: https://github.com/pypa/wheel
+Description: built-package format for Python
+ A wheel is a ZIP-format archive with a specially formatted filename and the
+ `.whl` extension.  It is designed to contain all the files for a PEP 376
+ compatible install in a way that is very close to the on-disk format.
+ .
+ The wheel project provides a `bdist_wheel` command for setuptools.  Wheel
+ files can be installed with `pip`.
+ .
+ This is the Python 3 compatible package.
+
+Package: python3.14-venv
+Architecture: amd64
+Version: 3.14.11-1
+Multi-Arch: allowed
+Priority: optional
+Section: python
+Source: python3.14
+Maintainer: Matthias Klose <doko@debian.org>
+Installed-Size: 27
+Depends: python3.14 (= 3.14.11-1), python3-pip-whl (>= 22.2), python3-setuptools-whl (>= 70.1)
+Breaks: python3-pip (<< 1.5.6-4)
+Filename: releases/download/2026.12.26.18/python3.14-venv_3.14.11-1_amd64.deb
+Size: 5456
+MD5sum: 72f0a2ba366ef7730b0539d1d82a5b8f
+SHA1: 180bafae64e4141592a626c257141d47a36cb6b1
+SHA256: e5215fe2e063708013cb5563c7235489e9efc42b98dddc206e7a7647645122f3
+SHA512: ca9d6996ea49bed22c57797999f54732b3e6617db48e12b13a641139e9c204d8b8f7f4523ff56c90ed8b59aafd1e7ade98ba4801da3c46fb54a154c19f82b195
+Description: Interactive high-level object-oriented language (pyvenv binary, version 3.14)
+ Python is a high-level, interactive, object-oriented language. Its 3.14 version
+ includes an extensive class library with lots of goodies for
+ network programming, system administration, sounds and graphics.
+ .
+ This package contains the pyvenv-3.14 binary.
 
 Package: qml6-module-qtquick-pdf
 Architecture: amd64
@@ -3561,6 +4376,27 @@ Description: userspace out-of-memory (OOM) killer
  pressure stall information (PSI) to monitor and take action on
  processes before an OOM occurs in kernel space.
 
+Package: uidmap
+Architecture: amd64
+Version: 1:4.20.5-1
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Source: shadow
+Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>
+Installed-Size: 338
+Depends: libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.43), libselinux1 (>= 3.1~), libsubid6 (= 1:4.20.5-1)
+Filename: releases/download/2026.12.26.18/uidmap_1_3a4.20.5-1_amd64.deb
+Size: 194348
+MD5sum: be39d06a84a54a978eee9b096c3b8039
+SHA1: ce14b18d3ffb830444dd7fc11268270ee2ce02a4
+SHA256: 7670c5569da40c3ecb16b1d923e6488a9079de7d3c62fb9ba86b3ff823abfb74
+SHA512: 01fbc5f210891b635b76ad9d4f39f824b470c3920026de913ff7b0e694f5634b39011039bb46cc8f8c0ed0b11cef7107544b7aee50ab887b78e3922229e55560
+Homepage: https://github.com/shadow-maint/shadow
+Description: programs to help use subuids
+ These programs help unprivileged users to create uid and gid mappings in
+ user namespaces.
+
 Package: vlc-plugin-base
 Architecture: amd64
 Version: 3.0.24-6+b1
@@ -3612,6 +4448,38 @@ Description: multimedia player and streamer (video output plugins)
  podcasts, and multimedia streams from various network sources.
  .
  This package contains the video output plugins.
+
+Package: wireguard-tools
+Architecture: amd64
+Version: 1.0.20260223-2
+Priority: optional
+Section: net
+Source: wireguard
+Maintainer: Daniel Kahn Gillmor <dkg@fifthhorseman.net>
+Installed-Size: 319
+Depends: libc6 (>= 2.38)
+Recommends: nftables | iptables, wireguard-modules (>= 0.0.20171001) | wireguard-dkms (>= 0.0.20191219)
+Suggests: openresolv | resolvconf
+Filename: releases/download/2026.12.26.18/wireguard-tools_1.0.20260223-2_amd64.deb
+Size: 85372
+MD5sum: 96d531c822b3fd57a3ff5a49f534d16c
+SHA1: 7ad5ec898cb11866bf692572e77ea307edd0124f
+SHA256: 83cc339b28f266944b8d0df7a44312cedf5a872143a37d783f05b89d1a1aade0
+SHA512: 4fc1d1199ee34a736e6dbdb529ce9eda206c1949fcc46e6f3889fe5a5abcd2c80bec427ff92cacf166feb259e79a0cba3b5987a5324fb0433b18c4ded5738116
+Homepage: https://www.wireguard.com
+Description: fast, modern, secure kernel VPN tunnel (userland utilities)
+ WireGuard is a novel VPN that runs inside the Linux Kernel and uses
+ state-of-the-art cryptography (the "Noise" protocol). It aims to be
+ faster, simpler, leaner, and more useful than IPSec, while avoiding
+ the massive headache. It intends to be considerably more performant
+ than OpenVPN. WireGuard is designed as a general purpose VPN for
+ running on embedded interfaces and super computers alike, fit for
+ many different circumstances. It runs over UDP.
+ .
+ This package contains command-line tools to interact with the
+ WireGuard kernel module.  Currently, it provides only a single tool:
+ .
+ wg: set and retrieve configuration of WireGuard interfaces
 
 Package: xfonts-encodings
 Architecture: all
