@@ -1,3 +1,33 @@
+Package: avahi-daemon
+Architecture: amd64
+Version: 0.8-22
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Source: avahi
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 264
+Depends: adduser, default-dbus-system-bus | dbus-system-bus, libavahi-common3 (= 0.8-22), libavahi-core7 (= 0.8-22), libc6 (>= 2.38), libcap2 (>= 1:2.10), libdaemon0 (>= 0.14), libdbus-1-3 (>= 1.10), libexpat1 (>= 2.0.1), libsystemd0
+Recommends: libnss-mdns
+Filename: releases/download/2026.12.26.11/avahi-daemon_0.8-22_amd64.deb
+Size: 84404
+MD5sum: be4a815751563596a3aea64a776185ed
+SHA1: e5984219e0e72c9c74240bd099149f6527d40c46
+SHA256: c58f9bdf23b0e646d906d29518b64f63231faa8b9183df85a0a2ea5b57b0e826
+SHA512: 37ee4b8066ac9fcd047e731fa7ab50b44a9429cb0cc444076ff4918af7019b0cf6dd66e24747367020bf4a53755d0d7ccae4a7c70b0a4827165b5e4ec9c7ed7f
+Homepage: https://avahi.org/
+Description: Avahi mDNS/DNS-SD daemon
+ Avahi is a fully LGPL framework for Multicast DNS Service Discovery.
+ It allows programs to publish and discover services and hosts
+ running on a local network with no specific configuration. For
+ example you can plug into a network and instantly find printers to
+ print to, files to look at and people to talk to.
+ .
+ This package contains the Avahi Daemon which represents your machine
+ on the network and allows other applications to publish and resolve
+ mDNS/DNS-SD records.
+Commands: avahi-daemon
+
 Package: bash
 Architecture: amd64
 Version: 5.3-4+b2
@@ -29,6 +59,28 @@ Description: GNU Bourne Again SHell
  .
  The Programmable Completion Code, by Ian Macdonald, is now found in
  the bash-completion package.
+
+Package: bc
+Architecture: amd64
+Version: 1.07.1-4
+Multi-Arch: foreign
+Priority: standard
+Section: math
+Maintainer: Ryan Kavanagh <rak@debian.org>
+Installed-Size: 236
+Depends: libc6 (>= 2.34), libreadline8t64 (>= 6.0)
+Filename: releases/download/2026.12.26.11/bc_1.07.1-4_amd64.deb
+Size: 103196
+MD5sum: f2dc0d6416600d680c32c1bedddd8c8d
+SHA1: 3a6da630d418b7d971f0025c0a1e00ccb4375843
+SHA256: d055a11f0f9c5f8fe78b31d502c01dfe46ddf9c24f753aaddadaaff95fcc75ad
+SHA512: b2f3f04c7248b1db80e11e002b323844bf63993814d40cb413ce49114ad6bdeccd24983e1554284091d3ae68fba683de9cf5c5b9421a9eee9daf8f00f64390cc
+Homepage: https://www.gnu.org/software/bc/
+Description: GNU bc arbitrary precision calculator language
+ GNU bc is an interactive algebraic language with arbitrary precision which
+ follows the POSIX 1003.2 draft standard, with several extensions including
+ multi-character variable names, an `else' statement and full Boolean
+ expressions.  GNU bc does not require the separate GNU dc program.
 
 Package: cpp-x86-64-linux-gnu
 Architecture: amd64
@@ -86,6 +138,275 @@ Description: GNU C preprocessor (cpp)
  .
  This is a dependency package providing the default GNU C preprocessor.
 
+Package: cups-client
+Architecture: amd64
+Version: 2.4.21-2
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Source: cups
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 434
+Depends: cups-common (>= 2.4.21-2), libcups2t64 (= 2.4.21-2), systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.38)
+Suggests: cups, cups-bsd, smbclient
+Conflicts: lprng
+Filename: releases/download/2026.12.26.11/cups-client_2.4.21-2_amd64.deb
+Size: 166412
+MD5sum: 3ddef1a2ee60ec1104fcaf864da575d7
+SHA1: 5dfe9edd35947dd4e06749799afaf8bba80eb22e
+SHA256: c254079874673d8c1deb68e59148d6dd71b8ca2199992c1c1a5943f83c32f974
+SHA512: c15799dccfb16e947c488a3dba26d1bcecabc58642e06b885f4cf3a176414a1332e76b05eecb9838096cac018b3d8079d52002079902d7c61125521912b2e503
+Homepage: https://github.com/OpenPrinting/cups/
+Description: Common UNIX Printing System(tm) - client programs (SysV)
+ The Common UNIX Printing System (or CUPS(tm)) is a printing system and
+ general replacement for lpd and the like.  It supports the Internet
+ Printing Protocol (IPP), and has its own filtering driver model for
+ handling various document types.
+ .
+ This package provides the System V style print client programs.
+
+Package: cups-common
+Architecture: all
+Version: 2.4.21-2
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Source: cups
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 4283
+Filename: releases/download/2026.12.26.11/cups-common_2.4.21-2_all.deb
+Size: 275040
+MD5sum: 87baf2100fd4ed0e0873c4ba15b10f67
+SHA1: 6aa93052d226d88105a8d6524914978bb4d9a634
+SHA256: 0800bad70c9976e2816c68683820c797505a32f1e06c16c5a57128130be3b192
+SHA512: f4232c38269f971f741fd716a869e2c2dcdacfc810145740292913807409f007484b27cb3de6f8af50780b338ee79c41d78c7959a9dc13ca2850288be0aee28a
+Homepage: https://github.com/OpenPrinting/cups/
+Description: Common UNIX Printing System(tm) - common files
+ The Common UNIX Printing System (or CUPS(tm)) is a printing system and
+ general replacement for lpd and the like.  It supports the Internet
+ Printing Protocol (IPP), and has its own filtering driver model for
+ handling various document types.
+ .
+ This package provides common files for CUPS server and client packages.
+
+Package: cups-core-drivers
+Architecture: amd64
+Version: 2.4.21-2
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Source: cups
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 129
+Depends: cups-daemon (>= 2.4.21-2), cups-filters-core-drivers, libcups2t64 (= 2.4.21-2), libc6 (>= 2.38)
+Recommends: avahi-daemon
+Breaks: cups-server-common (<< 2.1.0-7~)
+Replaces: cups-server-common (<< 2.1.0-7~)
+Filename: releases/download/2026.12.26.11/cups-core-drivers_2.4.21-2_amd64.deb
+Size: 43048
+MD5sum: 9b0898fd7025ef84e993c84afbc81b65
+SHA1: e439fe81f617ac78255c26935d4d8b542b704f73
+SHA256: 8f753036ea7109ee307272b2847a757a97f4416e811c29c45c1866d47ad3b73b
+SHA512: 09ef81929f80787394f81af18f4322721101b9787f97fc6559837f8205e8caf57c8054963b9fd072abec5732fd992b0b3d95b6f7ef4f4d3c8456925be3ccc690
+Homepage: https://github.com/OpenPrinting/cups/
+Description: Common UNIX Printing System(tm) - driverless printing
+ The Common UNIX Printing System (or CUPS(tm)) is a printing system and
+ general replacement for lpd and the like.  It supports the Internet
+ Printing Protocol (IPP), and has its own filtering driver model for
+ handling various document types.
+ .
+ This package provides the parts of CUPS which are needed for driverless
+ printing on IPP printers with common data formats.
+
+Package: cups-daemon
+Architecture: amd64
+Version: 2.4.21-2
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Source: cups
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 905
+Depends: bc, libcups2t64 (= 2.4.21-2), lsb-base, procps, ssl-cert, systemd | systemd-standalone-sysusers | systemd-sysusers, libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libgssapi-krb5-2 (>= 1.17), libpam0g (>= 0.99.7.1), libpaper2 (>= 2.3.0), libsystemd0
+Recommends: avahi-daemon, colord, cups-browsed, ipp-usb
+Suggests: cups, cups-bsd, cups-client (>= 2.4.21-2), cups-common (>= 2.4.21-2), cups-filters, cups-pdf, cups-ppdc, cups-server-common (>= 2.4.21-2), foomatic-db-compressed-ppds | foomatic-db, ghostscript, poppler-utils, smbclient, udev
+Breaks: cups (<< 2.1.0-6~)
+Replaces: cups (<< 2.1.0-6~)
+Filename: releases/download/2026.12.26.11/cups-daemon_2.4.21-2_amd64.deb
+Size: 375208
+MD5sum: 92a69e44c405544dddc8b59b1c07aaa7
+SHA1: a658071129cd356849b20ac0abb64ec02c3e3e66
+SHA256: 3332661a9a2f253b21521098a3bfc62805e89c8f973847311bf76d049b2aecc6
+SHA512: 537cff47c8f23e539be86b32bb58eb743e745be3a41a4bbea11ce76c30401991199cde5699d3580788f4487e02cd6f8c85e2307e7fc8b2c36cf369c0fd90f200
+Homepage: https://github.com/OpenPrinting/cups/
+Description: Common UNIX Printing System(tm) - daemon
+ The Common UNIX Printing System (or CUPS(tm)) is a printing system and
+ general replacement for lpd and the like.  It supports the Internet
+ Printing Protocol (IPP), and has its own filtering driver model for
+ handling various document types.
+ .
+ This package provides the CUPS scheduler/daemon.
+
+Package: cups-filters-core-drivers
+Architecture: amd64
+Version: 1.28.17-7+b3
+Priority: optional
+Section: net
+Source: cups-filters (1.28.17-7)
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 693
+Depends: bc, cups-ipp-utils | ippsample, poppler-utils, libc6 (>= 2.38), libcups2t64 (>= 2.3~b6), libcupsfilters1t64 (>= 1.28.0), libgcc-s1 (>= 3.0), liblcms2-2 (>= 2.2+git20110628), libpoppler-cpp3 (>= 26.07.0), libqpdf30 (>> 12.4.0~), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
+Breaks: cups-filters (<< 1.13.0)
+Replaces: cups-filters (<< 1.13.0)
+Filename: releases/download/2026.12.26.11/cups-filters-core-drivers_1.28.17-7_b3_amd64.deb
+Size: 223104
+MD5sum: 5c63e31bfb15e8edbffa39af076c3ee3
+SHA1: 03056cf5d62884d1d624fda0ba926f5b6feea551
+SHA256: bb52d8ada1990283cc09aaee5fac56dba8d7d51cb730b57aa985081dea33030e
+SHA512: b4c1539f606caf0079f06b6823f54dc537da714e4ba223136408f5992aada13174e988a43f7b96b874c75b15e641872f454945504f0b6f6658feabfa06e94f76
+Homepage: http://www.openprinting.org/
+Description: OpenPrinting CUPS Filters - Driverless printing
+ This package provides additional CUPS filters which are not provided
+ by the CUPS project itself. This includes filters for a PDF based
+ printing workflow.
+ .
+ This package contains only the filters needed for driverless printing of
+ PDF input files on IPP printers with known, common languages (PDF,
+ PostScript, PWG Raster, Apple Raster, PCL).
+
+Package: cups-filters
+Architecture: amd64
+Version: 1.28.17-7+b3
+Priority: optional
+Section: net
+Source: cups-filters (1.28.17-7)
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 1949
+Provides: foomatic-filters, foomatic-filters-beh, ghostscript-cups
+Depends: bc, cups-filters-core-drivers (>= 1.28.17-7+b3), ghostscript, poppler-utils, libc6 (>= 2.42), libcups2t64 (>= 2.3~b6), libcupsfilters1t64 (>= 1.22.2), libfontconfig1 (>= 2.12.6), libfontembed1t64 (>= 1.0.31), libgcc-s1 (>= 3.0), libqpdf30 (>> 12.4.0~), libstdc++6 (>= 13.1)
+Recommends: colord, liblouisutdml-bin | liblouis-bin, lynx
+Suggests: antiword, docx2txt, foomatic-db-compressed-ppds | foomatic-db, imagemagick
+Conflicts: foomatic-filters, foomatic-filters-beh, ghostscript-cups
+Replaces: foomatic-filters, foomatic-filters-beh, ghostscript-cups
+Filename: releases/download/2026.12.26.11/cups-filters_1.28.17-7_b3_amd64.deb
+Size: 580156
+MD5sum: 96bc54ef847f9fd13bbf2e2b9731260a
+SHA1: 4a9be38998b5c7b41303f7c70ea09ab460cdb69f
+SHA256: 66ec8e9de516c19fab2840bf434c819af271df8d76c5de2d3dec2995170b6262
+SHA512: ca4556579b73e7cb5bc714e413206e3336030a24aa10c618a9097b02ac7109fbb4c5a46a5dcec71e7e37acaabb519bebec1ba1025cd4cfeaa24a77ef2aed1b3a
+Homepage: http://www.openprinting.org/
+Description: OpenPrinting CUPS Filters - Main Package
+ This package provides additional CUPS filters which are not provided
+ by the CUPS project itself. This includes filters for a PDF based
+ printing workflow.
+ .
+ This package contains the filters for printing with drivers/PPDs and
+ for converting non-PDF input files to PDF.
+
+Package: cups-ipp-utils
+Architecture: amd64
+Version: 2.4.21-2
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Source: cups
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 990
+Depends: libcups2t64 (= 2.4.21-2), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libpam0g (>= 0.99.7.1)
+Recommends: avahi-daemon
+Breaks: cups-client (<< 2.0.3-2~)
+Replaces: cups-client (<< 2.0.3-2~)
+Filename: releases/download/2026.12.26.11/cups-ipp-utils_2.4.21-2_amd64.deb
+Size: 242592
+MD5sum: 76221b86d74bcb34d97c1cd1189a812a
+SHA1: e5b485c60f0258b287286b4cca7025ba81f10562
+SHA256: cbc6b05b7b4bfe9691b5b746c1b9068f503e39f8cfe31f72b63b5eca82f53e0e
+SHA512: ca0b0f4e99eafa7184359a66a643b91592a810e7115591b1053e515c8a5639c9971ab01046bd8ee267dff168135056c8b37ff871d5dd6dedfbe17c192574797b
+Homepage: https://github.com/OpenPrinting/cups/
+Description: Common UNIX Printing System(tm) - IPP developer/admin utilities
+ The Common UNIX Printing System (or CUPS(tm)) is a printing system and
+ general replacement for lpd and the like.  It supports the Internet
+ Printing Protocol (IPP), and has its own filtering driver model for
+ handling various document types.
+ .
+ This package provides IPP utilities for developers and system administrators
+
+Package: cups-ppdc
+Architecture: amd64
+Version: 2.4.21-2
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: cups
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 569
+Depends: cups-common (>= 2.4.21-2), libc6 (>= 2.38), libcups2t64 (>= 2.3~b6), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Filename: releases/download/2026.12.26.11/cups-ppdc_2.4.21-2_amd64.deb
+Size: 132336
+MD5sum: a3ba6c9bbe41d500b43c20814ff99f6e
+SHA1: eb87b30cf6c4c2d96609486547aefa2b3dc3eebc
+SHA256: 1da11094335444ac2a1367b63ed3b76782dc92e13fdb15a7e65b967f6dcc70ab
+SHA512: 07b674d838c99730badf19665deec84259c6809cffc439eb96253eff97ff6cd017175473a4a9a9eba0353b700fead275bff55e1cd484634b5d202457d88fe8a0
+Homepage: https://github.com/OpenPrinting/cups/
+Description: Common UNIX Printing System(tm) - PPD manipulation utilities
+ The Common UNIX Printing System (or CUPS(tm)) is a printing system and
+ general replacement for lpd and the like.  It supports the Internet
+ Printing Protocol (IPP), and has its own filtering driver model for
+ handling various document types.
+ .
+ This package provides utilities to generate and manipulate PPD files.
+
+Package: cups-server-common
+Architecture: all
+Version: 2.4.21-2
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Source: cups
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 2415
+Filename: releases/download/2026.12.26.11/cups-server-common_2.4.21-2_all.deb
+Size: 417512
+MD5sum: a96a69c9b082fea4152b3b3d476d4cd3
+SHA1: 45c2c9591f8f8f3382a98b759cc5ab39f664fe8f
+SHA256: 432de2a9bea45006e54829fceaba91a43a67e6a1b524b7b4252bb14ffb0aebe0
+SHA512: 14a1a3c55af4d17f1fa8105568e479c6ce527c6b9a8c660c8180ff20a641221c8591f7a7c1735151e718b1d2c97eee00c98c312e27502df7fd34da10500edefd
+Homepage: https://github.com/OpenPrinting/cups/
+Description: Common UNIX Printing System(tm) - server common files
+ The Common UNIX Printing System (or CUPS(tm)) is a printing system and
+ general replacement for lpd and the like.  It supports the Internet
+ Printing Protocol (IPP), and has its own filtering driver model for
+ handling various document types.
+ .
+ This package provides common files for CUPS server.
+
+Package: cups
+Architecture: amd64
+Version: 2.4.21-2
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 1108
+Depends: cups-client (>= 2.4.21-2), cups-common (>= 2.4.21-2), cups-core-drivers (>= 2.4.21-2), cups-daemon (>= 2.4.21-2), cups-filters, cups-ppdc, cups-server-common (>= 2.4.21-2), debconf (>= 0.5) | debconf-2.0, ghostscript, libcups2t64 (= 2.4.21-2), poppler-utils, procps, libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), libusb-1.0-0 (>= 2:1.0.16)
+Recommends: avahi-daemon, colord
+Suggests: cups-bsd, cups-pdf, foomatic-db-compressed-ppds | foomatic-db, smbclient, udev
+Filename: releases/download/2026.12.26.11/cups_2.4.21-2_amd64.deb
+Size: 302856
+MD5sum: 08266d940d2e1a49569f130a5012931c
+SHA1: 32cb740a45668d7e2a2c46e6fa59baf8626aa905
+SHA256: 0f68fc702e233da61f7176cb87bcf025b1d1ff7d950452ef82787802c77580a3
+SHA512: 950d2c595a09ede0c0a8944770dda99bc2925464735745d9047f4c9822cd7238bf67e1c0ae77136bbec3adff59029156121dc2fd4f9ce891797af9926ff0d5a2
+Homepage: https://github.com/OpenPrinting/cups/
+Description: Common UNIX Printing System(tm) - PPD/driver support, web interface
+ The Common UNIX Printing System (or CUPS(tm)) is a printing system and
+ general replacement for lpd and the like.  It supports the Internet
+ Printing Protocol (IPP), and has its own filtering driver model for
+ handling various document types.
+ .
+ This package provides the parts of CUPS which are needed for using printer
+ drivers.
+
 Package: curl
 Architecture: amd64
 Version: 8.24.0-1
@@ -115,24 +436,24 @@ Description: command line tool for transferring data with URL syntax
 
 Package: customos
 Architecture: amd64
-Version: 2026.12.25.8
+Version: 2026.12.26.15
 Priority: required
 Protected: yes
 Section: base
 Maintainer: Aura OS <updates@customos.invalid>
-Installed-Size: 29192
-Depends: libwebp7, qml6-module-qtquick-pdf, qml6-module-qtmultimedia, python3, apt, sqv, btrfs-progs, flatpak, bash (>= 5.3-4+b2), curl (>= 8.24.0-1), debianutils (>= 5.25), dirmngr (>= 2.4.9-9+b1), dracut-install (>= 113-7), e2fsprogs (>= 1.47.4-1+b4), firmware-amd-graphics (>= 20261124-1), firmware-iwlwifi (>= 20261124-1), firmware-linux (>= 20261124-1), firmware-linux-nonfree (>= 20261124-1), firmware-mediatek (>= 20261124-1), firmware-misc-nonfree (>= 20261124-1), firmware-realtek (>= 20261124-1), gpg (>= 2.4.9-9+b1), gpg-agent (>= 2.4.9-9+b1), gpgconf (>= 2.4.9-9+b1), gpgsm (>= 2.4.9-9+b1), libavcodec63 (>= 7:9.1-3+b1), libavfilter12 (>= 7:9.1-3+b1), libavformat63 (>= 7:9.1-3+b1), libavutil61 (>= 7:9.1-3+b1), libcap2 (>= 1:2.78-1+b3), libcap2-bin (>= 1:2.78-1+b3), libcom-err2 (>= 1.47.4-1+b4), libcurl4-gnutls (>= 8.24.0-1), libcurl4t64 (>= 8.24.0-1), libext2fs2t64 (>= 1.47.4-1+b4), libgme0 (>= 0.6.6-1), libheif-plugin-dav1d (>= 1.23.7-2+b2), libheif-plugin-libde265 (>= 1.23.7-2+b2), libheif1 (>= 1.23.7-2+b2), libopenh264-8 (>= 2.7.0+dfsg-1), libparted2t64 (>= 3.8-3), libqt6concurrent6 (>= 6.11.2+dfsg-10), libqt6core6t64 (>= 6.11.2+dfsg-10), libqt6dbus6 (>= 6.11.2+dfsg-10), libqt6gui6 (>= 6.11.2+dfsg-10), libqt6network6 (>= 6.11.2+dfsg-10), libqt6opengl6 (>= 6.11.2+dfsg-10), libqt6openglwidgets6 (>= 6.11.2+dfsg-10), libqt6pdf6 (>= 6.140.0+dfsg-1+b1), libqt6pdfquick6 (>= 6.140.0+dfsg-1+b1), libqt6printsupport6 (>= 6.11.2+dfsg-10), libqt6sql6 (>= 6.11.2+dfsg-10), libqt6waylandclient6 (>= 6.11.2+dfsg-10), libqt6widgets6 (>= 6.11.2+dfsg-10), libqt6wlshellintegration6 (>= 6.11.2+dfsg-10), libqt6xml6 (>= 6.11.2+dfsg-10), librsvg2-2 (>= 2.63.5-1), libshine4 (>= 4.0.1-1), libsqlite3-0 (>= 3.55.0-1), libss2 (>= 1.47.4-1+b4), libswresample7 (>= 7:9.1-3+b1), libswscale10 (>= 7:9.1-3+b1), libx265-224 (>= 4.4-4), libxt6t64 (>= 1:1.3.1-1), libzstd1 (>= 1.6.0+dfsg-1), logsave (>= 1.47.4-1+b4), lxqt-system-theme (>= 2.5.0-1), lxqt-themes (>= 2.5.0-1), parted (>= 3.8-3), qml6-module-qtquick-pdf (>= 6.140.0+dfsg-1+b1), qt-style-kvantum (>= 1.1.9-1), qt-style-kvantum-themes (>= 1.1.9-1), qt6-image-formats-plugin-pdf (>= 6.140.0+dfsg-1+b1), sudo (>= 1.9.17p2-13), zsh (>= 5.9.2-2+b1), zstd (>= 1.6.0+dfsg-1)
+Installed-Size: 31008
+Depends: libwebp7, qml6-module-qtquick-pdf, qml6-module-qtmultimedia, python3, apt, sqv, btrfs-progs, flatpak, avahi-daemon (>= 0.8-22), bash (>= 5.3-4+b2), bc (>= 1.07.1-4), cups (>= 2.4.21-2), cups-client (>= 2.4.21-2), cups-common (>= 2.4.21-2), cups-core-drivers (>= 2.4.21-2), cups-daemon (>= 2.4.21-2), cups-filters (>= 1.28.17-7+b3), cups-filters-core-drivers (>= 1.28.17-7+b3), cups-ipp-utils (>= 2.4.21-2), cups-ppdc (>= 2.4.21-2), cups-server-common (>= 2.4.21-2), curl (>= 8.24.0-1), debianutils (>= 5.25), dictionaries-common (>= 1.31.4), dirmngr (>= 2.4.9-9+b1), dosfstools (>= 4.2-1.2), dracut-install (>= 113-7), e2fsprogs (>= 1.47.4-1+b4), emacsen-common (>= 3.0.8), exfatprogs (>= 1.4.5-1), firmware-amd-graphics (>= 20261124-1), firmware-iwlwifi (>= 20261124-1), firmware-linux (>= 20261124-1), firmware-linux-nonfree (>= 20261124-1), firmware-mediatek (>= 20261124-1), firmware-misc-nonfree (>= 20261124-1), firmware-realtek (>= 20261124-1), fonts-noto-color-emoji (>= 2.051-1), fonts-urw-base35 (>= 20200910-9), ghostscript (>= 10.08.1~dfsg-1), git (>= 1:2.53.0-1), git-man (>= 1:2.53.0-1), gpg (>= 2.4.9-9+b1), gpg-agent (>= 2.4.9-9+b1), gpgconf (>= 2.4.9-9+b1), gpgsm (>= 2.4.9-9+b1), hunspell-en-gb (>= 1:26.8.3.1-1), ipp-usb (>= 0.9.31-2+b1), libavahi-core7 (>= 0.8-22), libavcodec63 (>= 7:9.1-3+b1), libavfilter12 (>= 7:9.1-3+b1), libavformat63 (>= 7:9.1-3+b1), libavutil61 (>= 7:9.1-3+b1), libcap2 (>= 1:2.78-1+b3), libcap2-bin (>= 1:2.78-1+b3), libcom-err2 (>= 1.47.4-1+b4), libcupsfilters1t64 (>= 1.28.17-7+b3), libcurl3t64-gnutls (>= 8.24.0-1), libcurl4-gnutls (>= 8.24.0-1), libcurl4t64 (>= 8.24.0-1), libdaemon0 (>= 0.14-7.1+b4), liberror-perl (>= 0.17032-1), libext2fs2t64 (>= 1.47.4-1+b4), libfontembed1t64 (>= 1.28.17-7+b3), libgme0 (>= 0.6.6-1), libgs-common (>= 10.08.1~dfsg-1), libgs10 (>= 10.08.1~dfsg-1), libgs10-common (>= 10.08.1~dfsg-1), libheif-plugin-dav1d (>= 1.23.7-2+b2), libheif-plugin-libde265 (>= 1.23.7-2+b2), libheif1 (>= 1.23.7-2+b2), libidn12 (>= 1.44-1), libijs-0.35 (>= 0.35-16+b2), libjbig2dec0 (>= 0.20-1.1), libnss-mdns (>= 0.15.1-6), libntfs-3g92 (>= 1:2026.11.30-2), libopenh264-8 (>= 2.7.0+dfsg-1), libpaper2 (>= 2.3.0-0.3), libparted2t64 (>= 3.8-3), libpoppler-cpp3 (>= 26.11.0-3), libpoppler166 (>= 26.11.0-3), libqpdf30 (>= 12.4.3-1), libqt6concurrent6 (>= 6.11.2+dfsg-10), libqt6core6t64 (>= 6.11.2+dfsg-10), libqt6dbus6 (>= 6.11.2+dfsg-10), libqt6gui6 (>= 6.11.2+dfsg-10), libqt6network6 (>= 6.11.2+dfsg-10), libqt6opengl6 (>= 6.11.2+dfsg-10), libqt6openglwidgets6 (>= 6.11.2+dfsg-10), libqt6pdf6 (>= 6.140.0+dfsg-1+b1), libqt6pdfquick6 (>= 6.140.0+dfsg-1+b1), libqt6printsupport6 (>= 6.11.2+dfsg-10), libqt6sql6 (>= 6.11.2+dfsg-10), libqt6waylandclient6 (>= 6.11.2+dfsg-10), libqt6widgets6 (>= 6.11.2+dfsg-10), libqt6wlshellintegration6 (>= 6.11.2+dfsg-10), libqt6xml6 (>= 6.11.2+dfsg-10), librsvg2-2 (>= 2.63.5-1), libshine4 (>= 4.0.1-1), libsqlite3-0 (>= 3.55.0-1), libss2 (>= 1.47.4-1+b4), libswresample7 (>= 7:9.1-3+b1), libswscale10 (>= 7:9.1-3+b1), libtext-iconv-perl (>= 1.7-9+b2), libx265-224 (>= 4.4-4), libxt6t64 (>= 1:1.3.1-1), libzstd1 (>= 1.6.0+dfsg-1), logsave (>= 1.47.4-1+b4), lxqt-system-theme (>= 2.5.0-1), lxqt-themes (>= 2.5.0-1), ntfs-3g (>= 1:2026.11.30-2), parted (>= 3.8-3), poppler-data (>= 0.4.12-1.1), poppler-utils (>= 26.11.0-3), qml6-module-qtquick-pdf (>= 6.140.0+dfsg-1+b1), qt-style-kvantum (>= 1.1.9-1), qt-style-kvantum-themes (>= 1.1.9-1), qt6-image-formats-plugin-pdf (>= 6.140.0+dfsg-1+b1), smartmontools (>= 7.5-2), ssl-cert (>= 1.2.0), sudo (>= 1.9.17p2-13), systemd-oomd (>= 262.2-1), xfonts-encodings (>= 1:1.0.4-2.2), xfonts-utils (>= 1:7.7+7), zsh (>= 5.9.2-2+b1), zstd (>= 1.6.0+dfsg-1)
 Breaks: libavdevice63 (<< 7:9.1-3+b1), libqt6test6 (<< 6.11.2+dfsg-10), libqtermwidget6-2 (<< 2.5.0-1), libvlc5 (<< 3.0.24-6+b1), libvlccore9 (<< 3.0.24-6+b1), python3-platformdirs (<< 4.16.0-1), qterminal (<< 2.5.0-1), qtermwidget-data (<< 2.5.0-1), vlc-plugin-base (<< 3.0.24-6+b1), vlc-plugin-video-output (<< 3.0.24-6+b1), cpp (<< 4:16.2.0-2), cpp-x86-64-linux-gnu (<< 4:16.2.0-2), firmware-nvidia-graphics (<< 20261124-1), g++ (<< 4:16.2.0-2), g++-x86-64-linux-gnu (<< 4:16.2.0-2), gcc (<< 4:16.2.0-2), gcc-x86-64-linux-gnu (<< 4:16.2.0-2)
-Filename: releases/download/2026.12.25.8/customos_2026.12.25.8_amd64.deb
-Size: 4748014
-MD5sum: 686546b2d0f579002feffdd1d995c348
-SHA1: 625a6cc6fe2a1d427941a49ed22109ccaff74e36
-SHA256: 7b94069720feaadf3eb700a7e7737556d11bfe6a68d408991a2ceba5614e375a
-SHA512: d64a4948bcfc691831e74eedf4492386db3c73662a686b6388b1dc47f175a4bb1ca134986a24a84f190f21fa74cb4674dc227418aefb41f5c59c3521b195ce1e
+Filename: releases/download/2026.12.26.15/customos_2026.12.26.15_amd64.deb
+Size: 5091980
+MD5sum: c1e4dc5913a1e867a943b1f0267e3107
+SHA1: 8b0cb58d2d3330ee4057753dc474d12db2294307
+SHA256: 5b45654c780e607c3d4d66efb0ba078dc7f907ab5d769e34228949c413c955a5
+SHA512: b7cea050d2812daf49779bfffb501cba3b25a07b72d498b283ef1c4b4d66a406c3eed0d7b2069aee7ef12b141b4976693a5d837ab06d6e25ca8aaef4d4bd249f
 Description: Aura OS desktop, apps and settings
- Newer versions of 70 system packages, tested together
- Closes 37 known security holes, among them in sudo, SQLite and Qt
- Updates now bring every part of a version, also on computers that started with an older one
+ System Settings, Drive Lock: the security chip in the computer checks the drive's password, so a copy of the drive is worth nothing
+ Recovery keys for a forgotten password: a written code, and a USB stick with a password of its own
+ A guided setup for all of it, without installing again
 
 Package: debianutils
 Architecture: amd64
@@ -160,6 +481,35 @@ Description: Miscellaneous utilities specific to Debian
  add-shell installkernel ischroot remove-shell run-parts savelog
  update-shells which
 Commands: add-shell, installkernel, ischroot, remove-shell, run-parts, savelog, tempfile, update-shells, which.debianutils
+
+Package: dictionaries-common
+Architecture: all
+Version: 1.31.4
+Multi-Arch: foreign
+Priority: optional
+Section: text
+Maintainer: Agustin Martin Domingo <agmartin@debian.org>
+Installed-Size: 717
+Provides: openoffice.org-updatedicts
+Depends: debconf (>= 0.5) | debconf-2.0, libtext-iconv-perl, emacsen-common
+Suggests: ispell | aspell | hunspell, wordlist
+Breaks: myspell-ca (<= 0.6-10), myspell-cs-cz (<= 20040229-5), myspell-de-de-oldspell (<= 1:2-27), myspell-eu-es (<= 0.4.20081029-4), myspell-fi (<= 0.7-17.3), myspell-gl-es (<= 2.2a-8), myspell-ku (<= 0.20.0-1.1), myspell-nl (<= 1:2.0-1), myspell-nr (<< 20070206-4ubuntu1), myspell-ns (<< 20070206-4ubuntu1), myspell-sl (<< 1.0-3ubuntu1), myspell-ss (<< 20070206-4ubuntu1), myspell-tn (<< 20070206-4ubuntu1), myspell-ts (<< 20070207-4ubuntu1), myspell-ve (<< 20070206-3ubuntu1), myspell-xh (<< 20070206-4ubuntu1), myspell-zu (<< 20070207-5ubuntu1), openoffice.org-thesaurus-it (<< 2.0.7.gh.deb1-1.1ubuntu3)
+Replaces: openoffice.org-updatedicts
+Filename: releases/download/2026.12.26.11/dictionaries-common_1.31.4_all.deb
+Size: 172432
+MD5sum: 769c3bd9a72b83970df3607b366f3afb
+SHA1: 1b747b4dab91215b858b7020fff621d909172434
+SHA256: cfb7797446de8fadc08d734a6aa68b4f454a113e54db804f9b57a1348c77968a
+SHA512: b2d9eeee1d881065f5a0ecc7875b254de386b1c5e2cb343cf5420c05d6ba718988bc01ae48b0e06f7e9adbdc12f1c061a33d4766076416c738cc2ace49dffc88
+Homepage: https://salsa.debian.org/debian/dictionaries-common
+Description: spelling dictionaries - common utilities
+ This package provides utilities shared between all wordlists and spelling
+ dictionaries for Ispell, Aspell, or MySpell/Hunspell. It also includes
+ support infrastructure for software using them (such as JED and Mutt),
+ and some patched spell-checking Lisp files for better Emacs integration.
+ .
+ More information about the availability of these dictionaries and their
+ naming conventions is available in the README.Debian file.
 
 Package: dirmngr
 Architecture: amd64
@@ -193,6 +543,25 @@ Description: GNU privacy guard - network certificate management service
  dirmngr is used for network access by gpg, gpgsm, and dirmngr-client,
  among other tools.  Unless this package is installed, the parts of
  the GnuPG suite that try to interact with the network will fail.
+
+Package: dosfstools
+Architecture: amd64
+Version: 4.2-1.2
+Priority: optional
+Section: otherosfs
+Maintainer: Andreas Bombe <aeb@debian.org>
+Installed-Size: 310
+Depends: libc6 (>= 2.38)
+Filename: releases/download/2026.12.26.11/dosfstools_4.2-1.2_amd64.deb
+Size: 133092
+MD5sum: 5ce72aa7528549613fdfe9e27e5fda9b
+SHA1: c15c83dc2fd38334bd1ccbe8a7dba6ecc14232f3
+SHA256: 628551496a02e80eee83054b9c696b06ba8177159bf0afe9a5b4ab2fb94b1b41
+SHA512: 6dc32e2fe3e40c66cfabd3f713db43ec3cf0a4194ab8c96a25aca345accd2adc200021e46493caa5aeb454362a304ac45d069eee05c8631f8dac27dceb2c92c1
+Homepage: https://github.com/dosfstools/dosfstools
+Description: utilities for making and checking MS-DOS FAT filesystems
+ The dosfstools package includes the mkfs.fat and fsck.fat utilities, which
+ respectively make and check MS-DOS FAT filesystems.
 
 Package: dracut-install
 Architecture: amd64
@@ -246,6 +615,55 @@ Description: ext2/ext3/ext4 file system utilities
  This package contains programs for creating, checking, and maintaining
  ext2/3/4-based file systems.  It also includes the "badblocks" program,
  which can be used to scan for bad blocks on a disk or other storage device.
+
+Package: emacsen-common
+Architecture: all
+Version: 3.0.8
+Priority: optional
+Section: editors
+Maintainer: Rob Browning <rlb@defaultvalue.org>
+Installed-Size: 61
+Conflicts: emacs19, emacs20, emacs21-common, emacs22-common, emacs23-common, emacs24-common, emacs25-common, xemacs21-support (<< 21.4.24-6~)
+Filename: releases/download/2026.12.26.11/emacsen-common_3.0.8_all.deb
+Size: 13636
+MD5sum: 0c82db6f126820d2de1cff0960b6daab
+SHA1: 36f32a30fb456bc35734be7f25877330cc75b9d7
+SHA256: 8b164951c11937eae26b0528f65d75d5dda64985ec8ccf0cb48605842b4d5495
+SHA512: 7e433b0d3c2cfb306c95344270097c8edc44615d22becd1bf7c4044d1470a384f5fcf023e22e396b7205fc247efdeebecb930523dbf12b60cf7fbec4c7ab8c30
+Description: Common facilities for all emacsen
+ This package contains code that is needed by all the (x)emacs
+ packages.  It will be automatically installed when needed.
+
+Package: exfatprogs
+Architecture: amd64
+Version: 1.4.5-1
+Priority: optional
+Section: otherosfs
+Maintainer: Sven Hoexter <hoexter@debian.org>
+Installed-Size: 624
+Depends: libblkid1 (>= 2.17.2), libc6 (>= 2.38)
+Breaks: libblockdev3 (<< 3.5.0-2), udisks2 (<< 2.11.1-2)
+Filename: releases/download/2026.12.26.11/exfatprogs_1.4.5-1_amd64.deb
+Size: 118744
+MD5sum: 013be1f103bd0c0dc2dfd66e0b09e603
+SHA1: 6c6d3f799c7424c59dd5d4dba84ed43e406bc3b7
+SHA256: d13a7b61f22c6e30a648f6aee21abcf6c2e25f084c5e2dabee3e1541095f8586
+SHA512: c90a3d25c30f4e0f6127d1d6d5eb0718f3438f4e7ba24972a87193df11549531846519a2a239caed41614abecd602c6b41e0147752ab9e56359261c29ae00fa3
+Homepage: https://github.com/exfatprogs/exfatprogs
+Description: exFAT file system utilities
+ Tools to manage extended file allocation table filesystem.
+ This package provides tools to create, check, dump
+ and label the filesystem. It contains
+  - mkfs.exfat to create an exFAT filesystem
+  - fsck.exfat to check and repair an exFAT filesystem
+  - tune.exfat to print and edit the volume label or serial
+  - dump.exfat to show on-disk information of an exFAT filesystem
+  - exfat2img to dump exFAT metadata
+  - lsdosattr to show DOS file attributes
+  - chdosattr to change DOS file attributes
+ The tools included in this package are the exfatprogs
+ maintained by Samsung and LG engineers, who provided Linux exFAT
+ support.
 
 Package: firmware-amd-graphics
 Architecture: all
@@ -416,6 +834,80 @@ Description: Binary firmware for Realtek network and audio chips
  This package contains the binary firmware for Realtek Ethernet, Wi-Fi,
  Bluetooth and audio chips supported by various drivers.
 
+Package: fonts-noto-color-emoji
+Architecture: all
+Version: 2.051-1
+Multi-Arch: foreign
+Priority: optional
+Section: fonts
+Maintainer: Debian Fonts Task Force <pkg-fonts-devel@lists.alioth.debian.org>
+Installed-Size: 10859
+Filename: releases/download/2026.12.26.11/fonts-noto-color-emoji_2.051-1_all.deb
+Size: 9992156
+MD5sum: 18540a3eb547440912a78cc8dff29a1c
+SHA1: 4e38bbf6b4efa2b83da3182f9b17b189227637ad
+SHA256: fd24bbdf01db0e146682eea6d9f10448260fa77da579a6cc0aa336912f143638
+SHA512: 7f54ae50c2d449340b04c9ba207e1ce923b84d0e2fbce7b0b6f813b89894fcf37dae61530717e61ee5b47c6444d91b52bc50c5047c8212cbc5d9229952b12ea4
+Homepage: https://fonts.google.com/noto/specimen/Noto+Color+Emoji
+Description: color emoji font from Google
+ Noto is a collection of font families, each visually harmonized across
+ scripts.
+ .
+ The name "Noto" is short for "No Tofu", describing the aim of covering
+ all living Unicode scripts.
+ .
+ Tofu (豆腐) is Japanese jargon for unicode replacement character "�"
+ (U+FFFD) often displayed as replacement for unassigned or unknown
+ characters.
+ .
+ This package contains the color emoji font used on "stock" Android devices
+ such as the Google Pixel.
+
+Package: fonts-urw-base35
+Architecture: all
+Version: 20200910-9
+Multi-Arch: foreign
+Priority: optional
+Section: fonts
+Maintainer: Debian Fonts Task Force <debian-fonts@lists.debian.org>
+Installed-Size: 15558
+Depends: xfonts-utils
+Suggests: fonts-freefont-otf | fonts-freefont-ttf, fonts-texgyre
+Breaks: gsfonts (<< 2:20200910-2~), gsfonts-x11 (<< 2:20200910-2~)
+Replaces: gsfonts (<< 2:20200910-2~), gsfonts-x11 (<< 2:20200910-2~)
+Filename: releases/download/2026.12.26.11/fonts-urw-base35_20200910-9_all.deb
+Size: 10802552
+MD5sum: d14a668ae60114a66e697f15802e2d81
+SHA1: 9c2edc22b6bedf3e749220634edf48b4338a785d
+SHA256: 2437749f51c187c2f9382db03aa9c62a0681651e8d0f39f97574815d13f2b3d2
+SHA512: 388c8c7c242be8e19a448671d6f963b4eb65705c55c154e2f85121743ecc58590d9f9502224c36e6fa60005df5c2196949d3c24b57859c68f0e253bf3d8e4c6c
+Homepage: https://github.com/ArtifexSoftware/urw-base35-fonts
+Description: font set metric-compatible with the 35 PostScript Level 2 Base Fonts
+ A commercial-quality set of PostScript Type 1 fonts, metric-compatible
+ with the 35 PostScript Language Level 2 Base Fonts. This package contains
+ outlines in .t1 format and metrics in .afm format of the following fonts:
+ .
+  C059
+  D050000L
+  Nimbus Mono PS
+  Nimbus Roman
+  Nimbus Sans
+  Nimbus Sans Narrow
+  P052
+  Standard Symbols PS
+  URW Bookman
+  URW Gothic
+  Z003
+ .
+ This package also makes the fonts available to an X server under both
+ their "urw" names and via fonts.alias under the official "adobe" names.
+ .
+ Extensive remakes of these fonts in the OpenType format are available in the
+ GUST TeX Gyre collection in the fonts-texgyre package. The Cyrillic glyphs
+ added to the now obsolete urwcyr fork of these fonts have been merged into
+ the GNU FreeFont collection available in the fonts-freefont-otf or
+ fonts-freefont-ttf packages.
+
 Package: g++-x86-64-linux-gnu
 Architecture: amd64
 Version: 4:16.2.0-2
@@ -511,6 +1003,103 @@ Description: GNU C compiler
  This is the GNU C compiler, a fairly portable optimizing compiler for C.
  .
  This is a dependency package providing the default GNU C compiler.
+
+Package: ghostscript
+Architecture: amd64
+Version: 10.08.1~dfsg-1
+Multi-Arch: foreign
+Priority: optional
+Section: text
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 177
+Provides: ghostscript-x (= 10.08.1~dfsg-1), postscript-viewer
+Depends: libgs10 (= 10.08.1~dfsg-1), libc6 (>= 2.34)
+Suggests: texlive-binaries
+Conflicts: ghostscript-x (<< 10.02.0~dfsg-1)
+Breaks: manpages-l10n (<< 4.22)
+Replaces: ghostscript-x (<< 10.02.0~dfsg-1)
+Filename: releases/download/2026.12.26.11/ghostscript_10.08.1_dfsg-1_amd64.deb
+Size: 45056
+MD5sum: 8e6ec5757fb183a04ada3a692d611616
+SHA1: 8c2c22d8b602ae0038371de1e7e0f9b7d9a7b944
+SHA256: bb05e3a7e564230c8c3afb78da90e4c10efb868542245a812f9791ccc442ee21
+SHA512: e806a0f71044aefb3079eb0ee3b17e475bf4a026e1988d818b6b2c89cdf656f32e58f71015a715fef40031337784f8f46dad8026fe132ab205d4378bfe1dbc49
+Homepage: https://www.ghostscript.com/
+Description: interpreter for the PostScript language and for PDF
+ GPL Ghostscript is used for PostScript/PDF preview and printing.
+ Usually as a back-end to a program such as ghostview,
+ it can display PostScript and PDF documents in an X11 environment.
+ .
+ Furthermore, it can render PostScript and PDF files as graphics
+ to be printed on non-PostScript printers.
+ Supported printers include common dot-matrix, inkjet and laser models.
+ .
+ The suggested texlive-binaries package is only required when using dvipdf.
+Commands: dvipdf, eps2eps, ghostscript, gs, gsbj, gsdj, gsdj500, gslj, gslp, gsnd, pdf2dsc, pdf2ps, pf2afm, pfbtopfa, pphs, printafm, ps2ascii, ps2epsi, ps2pdf, ps2pdf12, ps2pdf13, ps2pdf14, ps2pdfwr, ps2ps, ps2ps2, ps2txt, update-gsfontmap
+
+Package: git-man
+Architecture: all
+Version: 1:2.53.0-1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: git
+Maintainer: Jonathan Nieder <jrnieder@gmail.com>
+Installed-Size: 2369
+Filename: releases/download/2026.12.26.11/git-man_1_3a2.53.0-1_all.deb
+Size: 2326272
+MD5sum: c485b2cbd1cc824528c0cc02863ace6b
+SHA1: 8c352e710bfe0525f4b12a8336ffa87126f4a137
+SHA256: d43f53335ac640c07e4d79c5fd7d1a0e615987f807e3ff64a346b24aa38100b2
+SHA512: 7ce9fcd828cd014a83d989cd7e09706f07b7c65aea146aa067a9ada084c37c93741c5e39870ffea96bb716eab332d820e6a67851a0b4c2dffa7c3d1a4042e169
+Homepage: https://git-scm.com/
+Description: fast, scalable, distributed revision control system (manual pages)
+ Git is popular version control system designed to handle very large
+ projects with speed and efficiency; it is used for many high profile
+ open source projects, most notably the Linux kernel.
+ .
+ Git falls in the category of distributed source code management tools.
+ Every Git working directory is a full-fledged repository with full
+ revision tracking capabilities, not dependent on network access or a
+ central server.
+ .
+ This package provides reference documentation for use by the 'man'
+ utility and the 'git help' command.
+
+Package: git
+Architecture: amd64
+Version: 1:2.53.0-1
+Multi-Arch: foreign
+Priority: optional
+Section: vcs
+Maintainer: Jonathan Nieder <jrnieder@gmail.com>
+Installed-Size: 50972
+Provides: git-completion, git-core
+Depends: libc6 (>= 2.42), libcurl3t64-gnutls (>= 8.3.0), libexpat1 (>= 2.0.1), libpcre2-8-0 (>= 10.34), zlib1g (>= 1:1.2.2), perl, liberror-perl, git-man (>> 1:2.53.0), git-man (<< 1:2.53.0-.)
+Recommends: ca-certificates, patch, less, ssh-client
+Suggests: gettext-base, git-doc, git-email, git-gui, gitk, gitweb, git-cvs, git-svn
+Breaks: bash-completion (<< 1:1.90-1), cogito (<= 0.18.2+), dgit (<< 5.1~), git-buildpackage (<< 0.6.5), git-el (<< 1:2.32.0~rc2-1~), gitosis (<< 0.2+20090917-7), gitpkg (<< 0.15), guilt (<< 0.33), openssh-client (<< 1:6.8), stgit (<< 0.15), stgit-contrib (<< 0.15)
+Filename: releases/download/2026.12.26.11/git_1_3a2.53.0-1_amd64.deb
+Size: 9409868
+MD5sum: 1e519d5487f0036a319d880d914f257c
+SHA1: 8e92558490b401eab8ff6893f3c69d9ce9146c09
+SHA256: 54828afcd38dd8403b910259d8f47ff7c86908e40a2be8ec3339993dd02926dc
+SHA512: 91a01ec86970a58bfa0af6789ea30430f83230125e610556cc1b2690e9db784b2d0314425322647ffea44051a918518b04462764cb7c2b284d84ecedc20a333e
+Homepage: https://git-scm.com/
+Description: fast, scalable, distributed revision control system
+ Git is popular version control system designed to handle very large
+ projects with speed and efficiency; it is used for many high profile
+ open source projects, most notably the Linux kernel.
+ .
+ Git falls in the category of distributed source code management tools.
+ Every Git working directory is a full-fledged repository with full
+ revision tracking capabilities, not dependent on network access or a
+ central server.
+ .
+ This package provides the git main components with minimal dependencies.
+ Additional functionality, e.g. a graphical user interface and revision
+ tree visualizer, tools for interoperating with other VCS's, or a web
+ interface, is provided as separate git* packages.
 
 Package: gpg-agent
 Architecture: amd64
@@ -634,6 +1223,95 @@ Description: GNU privacy guard - S/MIME version
  This package contains the gpgsm program. gpgsm is a tool to provide
  digital encryption and signing services on X.509 certificates and the
  CMS protocol. gpgsm includes complete certificate management.
+
+Package: hunspell-en-gb
+Architecture: all
+Version: 1:26.8.3.1-1
+Multi-Arch: foreign
+Priority: optional
+Section: text
+Source: libreoffice-dictionaries
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Installed-Size: 2648
+Provides: hunspell-dictionary, hunspell-dictionary-en-gb
+Depends: dictionaries-common
+Suggests: hunspell, libreoffice-writer
+Breaks: myspell-en-gb (<< 1:5.0.1+dfsg-1)
+Replaces: myspell-en-gb (<< 1:5.0.1+dfsg-1)
+Filename: releases/download/2026.12.26.11/hunspell-en-gb_1_3a26.8.3.1-1_all.deb
+Size: 1070392
+MD5sum: 3c93cea36ad2f03fa427bbe698186502
+SHA1: 98171303663c73de3447724cc2df629d468fb9c6
+SHA256: cdf32292ab370031524c51443d4d3b684490ae26462a299d77ddb2d712b97967
+SHA512: 0c524cf701a9e8d1fd595ead1c1d6da303183122c55055da1e1c2d4d3dd2a621938dff691eaeb79534bbdedb5d5f6e8e34757741a3eba1e28d72cce690d5ef63
+Homepage: https://wiki.documentfoundation.org/Language_support_of_LibreOffice
+Description: English (GB) dictionary for hunspell
+ This is the English (GB) dictionary for use with the hunspell
+ spellchecker.
+ .
+ Hunspell is a spell checker and morphological analyzer library and program
+ designed for languages with rich morphology and complex word compounding or
+ character encoding. It is based on MySpell and features an Ispell-like
+ terminal interface using Curses library, an Ispell pipe interface and a
+ LibreOffice UNO module.
+
+Package: ipp-usb
+Architecture: amd64
+Version: 0.9.31-2+b1
+Built-Using: golang-1.27 (= 1.27.4-1)
+Multi-Arch: foreign
+Priority: optional
+Section: comm
+Source: ipp-usb (0.9.31-2)
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 7020
+Depends: avahi-daemon, libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.34), libusb-1.0-0 (>= 2:1.0.21)
+Filename: releases/download/2026.12.26.11/ipp-usb_0.9.31-2_b1_amd64.deb
+Size: 2391688
+MD5sum: f80bfc369efe1162576b9e5722bdce69
+SHA1: 48ecaba95aaa86e61a94f72721692b4f7eda5197
+SHA256: f6bed05b9e7a30b6b8d82803e4b1a130c46d4ba5e9cf1da36a3213cbad31bd4d
+SHA512: 82bc0cb5365cc2e88584f4b0fa8b0a0d62b1ab89ff7f20b094d3b58c2c387fdb74a4b5bb15c6edcd4d0fb9f9015a3b8fb9f2eb2a4b93a01561df071400a9d091
+Homepage: https://github.com/OpenPrinting/ipp-usb
+Description: Daemon for IPP over USB printer support
+ ipp-usb is a userland driver for USB devices (printers, scanners, MFC),
+ supporting the IPP over USB protocol. It enables these USB devices to
+ be seen as regular network printers.
+ .
+ It is designed to be a replacement of ippusbxd daemon, previously
+ used for this purpose. It has a greatly rethought architecture, in
+ comparison with ippusbxd, and fixes all of its major flaws and issues.
+
+Package: libavahi-core7
+Architecture: amd64
+Version: 0.8-22
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: avahi
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 298
+Depends: libavahi-common3 (= 0.8-22), libc6 (>= 2.25)
+Filename: releases/download/2026.12.26.11/libavahi-core7_0.8-22_amd64.deb
+Size: 110852
+MD5sum: 6d2478bcc441a6ca0b81b76ca8044c6a
+SHA1: d770a6c255055429b0b55e6dda5bd8afc1089734
+SHA256: 65baf61ddc2019cbedb366d47cb5662193beebd587702d70c8e062e3df858766
+SHA512: 075e14f552c36e48c4fc4c366e93b50ae9d5faa7f3be3f3ea812a134efbeda5d255b13d12ff50866bceb6de0ba1a37fac57cca0c2d45cb0b9a90951d98b9f713
+Homepage: https://avahi.org/
+Description: Avahi's embeddable mDNS/DNS-SD library
+ Avahi is a fully LGPL framework for Multicast DNS Service Discovery.
+ It allows programs to publish and discover services and hosts
+ running on a local network with no specific configuration. For
+ example you can plug into a network and instantly find printers to
+ print to, files to look at and people to talk to.
+ .
+ This package contains the library for Avahi's embeddable mDNS/DNS-SD stack.
+ This can be used by embedded applications to integrate mDNS/DNS-SD
+ functionality into their applications.
+ .
+ You should not however use this library for non-embedded applications, you
+ should use libavahi-client which interacts with the avahi daemon.
 
 Package: libavcodec63
 Architecture: amd64
@@ -865,6 +1543,52 @@ Description: common error description library
  manipulate the most common form of error code in a fashion that does not
  have the problems identified with mechanisms commonly in use.
 
+Package: libcupsfilters1t64
+Architecture: amd64
+Version: 1.28.17-7+b3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: cups-filters (1.28.17-7)
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 320
+Provides: libcupsfilters1 (= 1.28.17-7+b3)
+Depends: libc6 (>= 2.38), libcups2t64 (>= 2.3~b6), libdbus-1-3 (>= 1.10), libexif12 (>= 0.6.21), libjpeg62-turbo (>= 1.3.1), libpng16-16t64 (>= 1.6.46), libtiff6 (>= 4.0.3)
+Breaks: libcupsfilters1 (<< 1.28.17-7)
+Replaces: libcupsfilters1
+Filename: releases/download/2026.12.26.11/libcupsfilters1t64_1.28.17-7_b3_amd64.deb
+Size: 127416
+MD5sum: 4434241f092bccb6dd87e493ca45db16
+SHA1: de8960b1d264594e9a772fddafd0798b191025d4
+SHA256: e6300822990bf5b19568709cdc7cc0453261e15bf4184740aa11a712d0ad616c
+SHA512: 637cc642dd525f33d3eb69c5a0cb83e7f02e4d7ba15a52918153829fe00fa5e8a39eba60846dd9a3807966228ac2a9799b5ee815b886ed2613514f9fccde98cc
+Homepage: http://www.openprinting.org/
+Description: OpenPrinting CUPS Filters - Shared library
+ This library contains functions commonly used by the CUPS filters
+ in the OpenPrinting CUPS filters package, currently functions to read
+ several different image formats and to convert bitmaps between different
+ color spaces.
+
+Package: libcurl3t64-gnutls
+Architecture: amd64
+Version: 8.24.0-1
+Multi-Arch: same
+Priority: optional
+Section: oldlibs
+Source: curl
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Installed-Size: 37
+Depends: libcurl4-gnutls (>= 8.24.0-1)
+Filename: releases/download/2026.12.26.11/libcurl3t64-gnutls_8.24.0-1_amd64.deb
+Size: 18144
+MD5sum: 5ffd94433a65ec84add4327129541c97
+SHA1: df2196c03561e1d363c55e22106f6f2822588541
+SHA256: ce4c43459201ac90a5a35adc5db10f75ebab902878d68835ff39cfba56708bcc
+SHA512: dd5358ecfff59bc3dbc303ea7681e121f40d4c1b5d57135faf9ee999ed4d251d08f9bdc8b1e0797d675bbe6d81c9fca49d8f8ae890aca724d51f8dd6b9d3b5fb
+Homepage: https://curl.se/
+Description: transitional package for libcurl4-gnutls
+ This is a transitional package.  It can be safely removed.
+
 Package: libcurl4-gnutls
 Architecture: amd64
 Version: 8.24.0-1
@@ -939,6 +1663,72 @@ Description: easy-to-use client-side URL transfer library (OpenSSL flavour)
  .
  SSL support is provided by OpenSSL.
 
+Package: libdaemon0
+Architecture: amd64
+Version: 0.14-7.1+b4
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdaemon (0.14-7.1)
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 48
+Depends: libc6 (>= 2.38)
+Filename: releases/download/2026.12.26.11/libdaemon0_0.14-7.1_b4_amd64.deb
+Size: 12988
+MD5sum: 7bf00eb8e5787543c337ec0a330799ae
+SHA1: 4ea1e9d2a81205875747f54215a7a475c3bb7df7
+SHA256: a812fcf5715adf824c7ff5fbc62385defcbf4bc993d417a445262368aab19611
+SHA512: f3018607bb82d91886872bd26605029c7556854ebde398473dea6ce6a845eab222243943d0c83490eccbce4f3591c9afd63b3209033ff9764fbe2f433704377f
+Homepage: http://0pointer.de/lennart/projects/libdaemon/
+Description: lightweight C library for daemons - runtime library
+ libdaemon is a lightweight C library which eases the writing of UNIX daemons.
+ It consists of the following parts:
+ .
+  * Wrapper around fork() for correct daemonization of a process
+  * Wrapper around syslog() for simple log output to syslog or STDERR
+  * An API for writing PID files
+  * An API for serializing signals into a pipe for use with select() or poll()
+  * An API for running subprocesses with STDOUT and STDERR redirected to syslog
+ .
+ Routines like these are included in most of the daemon software available. It
+ is not simple to get these done right and code duplication is not acceptable.
+ .
+ This package includes the libdaemon run time shared library.
+
+Package: liberror-perl
+Architecture: all
+Version: 0.17032-1
+Multi-Arch: foreign
+Priority: optional
+Section: perl
+Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>
+Installed-Size: 68
+Depends: perl:any
+Filename: releases/download/2026.12.26.11/liberror-perl_0.17032-1_all.deb
+Size: 24376
+MD5sum: 8667f7c09335c4615e2c4fa61d691b45
+SHA1: 97867a8d8c437e251d4338f548f5d371eade42c5
+SHA256: 3b18d026009acdec6a08bd2b2b258d6a090bf18699e0132767920a3529cafe17
+SHA512: 478829e053cb1552e774961c60891f91715b754d941b6887b282a900a562566bd3202957eed0226f3c74d74bf42ecc8a878a07eca88528201d8c6abc7d981a5e
+Homepage: https://metacpan.org/release/Error
+Description: Perl module for error/exception handling in an OO-ish way
+ The Error module provides two interfaces.  Firstly "Error" provides a
+ procedural interface to exception handling. Secondly "Error" is a base class
+ for errors/exceptions that can either be thrown, for subsequent catch, or can
+ simply be recorded.
+ .
+ Errors in the class "Error" should not be thrown directly, but the user
+ should throw errors from a sub-class of "Error".
+ .
+ Warning: Using the "Error" module is no longer recommended due to the
+ black-magical nature of its syntactic sugar, which often tends to break. Its
+ maintainers have stopped actively writing code that uses it, and discourage
+ people from doing so.
+ .
+ Recommended alternatives are Exception::Class (libexception-class-perl),
+ Error::Exception (not packaged), TryCatch (libtrycatch-perl), and Try::Tiny
+ (libtry-tiny-perl).
+
 Package: libext2fs2t64
 Architecture: amd64
 Version: 1.47.4-1+b4
@@ -968,6 +1758,30 @@ Description: ext2/ext3/ext4 file system libraries
  that directly accesses extended file systems. Programs that use libext2fs
  include e2fsck, mke2fs, and tune2fs. Programs that use libe2p include
  dumpe2fs, chattr, and lsattr.
+
+Package: libfontembed1t64
+Architecture: amd64
+Version: 1.28.17-7+b3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: cups-filters (1.28.17-7)
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 112
+Provides: libfontembed1 (= 1.28.17-7+b3)
+Depends: libc6 (>= 2.38)
+Breaks: libfontembed1 (<< 1.28.17-7)
+Replaces: libfontembed1
+Filename: releases/download/2026.12.26.11/libfontembed1t64_1.28.17-7_b3_amd64.deb
+Size: 52252
+MD5sum: d0a0567aad65998a4736a5bb874c88a7
+SHA1: ec06b3d32f1046b5291d0bdcba4b15c2b2178d1d
+SHA256: d25f7feddc6834796a6734b3723ee54772ec709409800d8616b0ff4aa9ce0604
+SHA512: 8927e4d4112354bfb3a3b4b57780977291aeabef4f045f3d643ab97714fbcf697c8e81af25f7699b31fe4e4843555f020acef0fd0abac081d4b8b4fd64624bac
+Homepage: http://www.openprinting.org/
+Description: OpenPrinting CUPS Filters - Font Embed Shared library
+ This library contains functions for font embedding in PDF files, commonly
+ used by CUPS filters.
 
 Package: libgme0
 Architecture: amd64
@@ -1001,6 +1815,87 @@ Description: Playback library for video game music files - shared library
  .
  This package contains the shared libraries necessary to run programs
  using libgme.
+
+Package: libgs-common
+Architecture: all
+Version: 10.08.1~dfsg-1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: ghostscript
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 310
+Filename: releases/download/2026.12.26.11/libgs-common_10.08.1_dfsg-1_all.deb
+Size: 143112
+MD5sum: 1412dc5b81fb1f912976cad3670a8b1c
+SHA1: f4aafd293072a87f314a7f89f251acf6a59c8a62
+SHA256: 51fdc1432a9e9c19ea3d1857cf3ba20d658ab2404a153c66473b9e9c0bb39a38
+SHA512: bb014bc5b7fe1c58b83d9eb2c38ebc3dcbb57fa8eae725124974b2f828f4b532417b5efaee7b6ac6d0fbddbc4dc346e40fb56abe750c39f95a8b1bca9e0ac92e
+Homepage: https://www.ghostscript.com/
+Description: interpreter for the PostScript language and for PDF - ICC profiles
+ GPL Ghostscript is used for PostScript/PDF preview and printing.
+ Usually as a back-end to a program such as ghostview,
+ it can display PostScript and PDF documents in an X11 environment.
+ .
+ This package provides common ICC profiles.
+
+Package: libgs10-common
+Architecture: all
+Version: 10.08.1~dfsg-1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: ghostscript
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 2235
+Depends: libgs-common, fonts-urw-base35 (>= 20200910)
+Recommends: fonts-droid-fallback
+Filename: releases/download/2026.12.26.11/libgs10-common_10.08.1_dfsg-1_all.deb
+Size: 470032
+MD5sum: 102fdc16e70291fec9506a5f7405d4c5
+SHA1: 182dd3b2561bc52fe03185704079496fc4cb6d74
+SHA256: 1b820da82db4ae32e354ad776beff1196d85f910c12b4bebe8b998b74c08f2db
+SHA512: 307833f6340bd813e4315fab3384e743210030794734799d969469e23fb7cccd272f6f75f4e07e794d5b7e49b8183f92735e013d621f05011b60c63b0d5346bb
+Homepage: https://www.ghostscript.com/
+Description: interpreter for the PostScript language and for PDF - common files
+ GPL Ghostscript is used for PostScript/PDF preview and printing.
+ Usually as a back-end to a program such as ghostview,
+ it can display PostScript and PDF documents in an X11 environment.
+ .
+ This package provides common architecture-independent files
+ needed by the GPL Ghostscript library.
+ .
+ By default, GPL Ghostscript uses a font from the fonts-droid package
+ to approximate glyphs in PDFs
+ for which the requested CJK TrueType font is missing.
+ If the fonts-droid package is not installed,
+ these glyphs will be rendered as bullets.
+
+Package: libgs10
+Architecture: amd64
+Version: 10.08.1~dfsg-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ghostscript
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 20460
+Depends: libgs10-common (= 10.08.1~dfsg-1), poppler-data, libc6 (>= 2.38), libcups2t64 (>= 2.3~b6), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.10.1), libidn12 (>= 1.13), libijs-0.35 (>= 0.35), libjbig2dec0 (>= 0.16+20190905), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.6), libopenjp2-7 (>= 2.0.0), libpaper2 (>= 2.3.0), libpng16-16t64 (>= 1.6.46), libtiff6 (>= 4.0.3), libx11-6, libxt6t64, zlib1g (>= 1:1.2.0)
+Filename: releases/download/2026.12.26.11/libgs10_10.08.1_dfsg-1_amd64.deb
+Size: 2855020
+MD5sum: 66a75c8104e18bf2e88746a4bc2fc633
+SHA1: 0c60284fb3b8181e2d2776f671e55eef9cac11e3
+SHA256: d0ecba8c460d5245908aa465e2f3db666f60d46f705f00f7794bb375d156afb5
+SHA512: 1c7597b47de09a5e0a21b47a66d6e169514858ff6c8c30c12d3908efc591c223c6f1d0117e6403b7622e3dbccb0b07aafd846fcdcbafb0a6219dd5c4fe6236d8
+Homepage: https://www.ghostscript.com/
+Description: interpreter for the PostScript language and for PDF - Library
+ GPL Ghostscript is used for PostScript/PDF preview and printing.
+ Usually as a back-end to a program such as ghostview,
+ it can display PostScript and PDF documents in an X11 environment.
+ .
+ This package provides the Ghostscript library
+ which makes the facilities of GPL Ghostscript available
+ to applications.
 
 Package: libheif-plugin-dav1d
 Architecture: amd64
@@ -1099,6 +1994,136 @@ Description: HEIF and AVIF file format decoder and encoder - shared library
  .
  This package contains the shared library.
 
+Package: libidn12
+Architecture: amd64
+Version: 1.44-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libidn
+Maintainer: Debian Commons <team+debian@tracker.debian.org>
+Installed-Size: 236
+Depends: libc6 (>= 2.14)
+Filename: releases/download/2026.12.26.11/libidn12_1.44-1_amd64.deb
+Size: 47476
+MD5sum: 5e04f45a5f8ef15f121d23ab86a8eb25
+SHA1: e33af5c38a94c1c5f1a30d79144cad9280184736
+SHA256: 5c28ee08d68e11a7d370c0d8decf952f59df75f69fc4b70943ba923ebf970b6a
+SHA512: 3cf7b9b90254d622c50f9474b225c3c18397aee546e8ce93baac59eb6266807345a33cf5d0b54279393e9c32ca55325a4055e02f127d76e77c4078d1c6615538
+Homepage: https://www.gnu.org/software/libidn/
+Description: GNU Libidn library, implementation of IETF IDN specifications
+ GNU Libidn is a fully documented implementation of the Stringprep,
+ Punycode and IDNA specifications.  Libidn's purpose is to encode and
+ decode internationalized domain names.  The Nameprep, XMPP, SASLprep,
+ and iSCSI profiles are supported.
+ .
+ This package contains the shared library.
+
+Package: libijs-0.35
+Architecture: amd64
+Version: 0.35-16+b2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ijs (0.35-16)
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 49
+Depends: libc6 (>= 2.14)
+Filename: releases/download/2026.12.26.11/libijs-0.35_0.35-16_b2_amd64.deb
+Size: 14992
+MD5sum: e848b5bca8b61498d5026393bcf2103b
+SHA1: b8721044dffa90595055d0f38a667a5c744a3cc0
+SHA256: 7c95ab43facf11f2c6cf7758e54ca42c0c2b5a585a6f457c638ebebcda141006
+SHA512: 8b48e72812be6048dfba17e6945211ebc134a101f977b6c0f68149d87af77f00b44a020855cd137f0de1ac3626a7da2e747a602b7a8b9ba107f3c730976998fb
+Homepage: https://www.linuxprinting.org/ijs/
+Description: IJS raster image transport protocol: shared library
+ IJS is, first and foremost, a protocol for transmission of raster page
+ images. This snapshot provides a reference implementation of the protocol,
+ the design of which is still in flux. When the protocol specification is
+ published, it will be authoritative. Applications should feel free to link
+ against the library provided in this package, adapt that code for their own
+ needs, or roll a completely new implementation.
+ .
+ IJS is a client-server protocol, used to write ghostscript drivers. The
+ drivers are separate programs. The client and server communicate via pipes,
+ though shared memory may be used additionally in the future. Currently IJS
+ is used by the hpijs and ijsgimpprint drivers.
+ .
+ Code for both the client- and server-side is included in the library. This
+ package provides the shared library.
+
+Package: libjbig2dec0
+Architecture: amd64
+Version: 0.20-1.1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: jbig2dec
+Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
+Installed-Size: 182
+Depends: libc6 (>= 2.38)
+Filename: releases/download/2026.12.26.11/libjbig2dec0_0.20-1.1_amd64.deb
+Size: 65128
+MD5sum: 860d77fddf3f973c4917d3cade6ea5c3
+SHA1: 4e9b7ca7945bf33d54e21cb0cd0c8bde980dd2c1
+SHA256: 9812e1f7eeca19eb19eef757cb4ef55c767ee4c25550387d3ff807dfb6b0cf5f
+SHA512: 0fca488ab72dc2d1e442c76dc1b13bc02121bdc40e51e5112edd9c2184298867cde2d95b35988e0e06d478bb80a5e0d93da7fdcca65b925f64a39e14ac6cf63a
+Homepage: https://jbig2dec.com/
+Description: JBIG2 decoder library - shared libraries
+ jbig2dec is a decoder library and example utility implementing the JBIG2
+ bi-level image compression spec. Also known as ITU T.88 and ISO IEC
+ 14492, and included by reference in Adobe's PDF version 1.4 and later.
+ .
+ This package contains the shared library libjbig2dec.
+
+Package: libnss-mdns
+Architecture: amd64
+Version: 0.15.1-6
+Multi-Arch: same
+Priority: optional
+Section: admin
+Source: nss-mdns
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 135
+Depends: libc6 (>= 2.38)
+Recommends: avahi-daemon
+Filename: releases/download/2026.12.26.11/libnss-mdns_0.15.1-6_amd64.deb
+Size: 21152
+MD5sum: 68bc2011a285b072d1b61e4b798bece6
+SHA1: 2bae713f51f082e7fa0bc45b630059d5ab68cffe
+SHA256: d4250c54eff96b3f22e784ea55db5453bc8c88949a08089e7a9a563933c89bf4
+SHA512: 986948d6f7cd83f849d7f4e7e8af10cb1a51184e6f351eafe39d18cae813c8ef8b1309fa062f05281ae328a1f4dbe4d250cd91f11993702ceb4dac6185ff2f67
+Homepage: https://github.com/lathiat/nss-mdns
+Description: NSS module for Multicast DNS name resolution
+ nss-mdns is a plugin for the GNU Name Service Switch (NSS) functionality
+ of the GNU C Library (glibc) providing host name resolution via Multicast
+ DNS (using Zeroconf, aka Apple Bonjour / Apple Rendezvous ), effectively
+ allowing name resolution by common Unix/Linux programs in the ad-hoc mDNS
+ domain .local.
+
+Package: libntfs-3g92
+Architecture: amd64
+Version: 1:2026.11.30-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ntfs-3g
+Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Installed-Size: 410
+Depends: libc6 (>= 2.38)
+Filename: releases/download/2026.12.26.11/libntfs-3g92_1_3a2026.11.30-2_amd64.deb
+Size: 182868
+MD5sum: 64c6e909a61fab85dffb1441fee0373a
+SHA1: bd254cc15170d0fa56493e60633c39cd099fd9dd
+SHA256: 8a6b8121a98bc91819fd4de6c0e0c1ed1de119958dc2f69d4cdab7272dbeaf7b
+SHA512: 3ab81896420352c948bac3fdfcceb842030039e26e7551b9ebe4d8c999c0d5b324ab72cd087f306626bba8e1081e8cdf30c0e12db1699c57044d60dfa1ef2719
+Homepage: https://github.com/tuxera/ntfs-3g/wiki
+Description: read/write NTFS driver for FUSE (runtime library)
+ NTFS-3G uses FUSE (Filesystem in Userspace) to provide support for the NTFS
+ filesystem used by Microsoft Windows.
+ .
+ This package contains the actual library.
+
 Package: libopenh264-8
 Architecture: amd64
 Version: 2.7.0+dfsg-1
@@ -1119,6 +2144,31 @@ Homepage: https://www.openh264.org
 Description: OpenH264 Video Codec
  OpenH264 is a codec library which supports H.264 encoding and decoding.
  It is suitable for use in real time applications such as WebRTC.
+
+Package: libpaper2
+Architecture: amd64
+Version: 2.3.0-0.3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libpaper
+Maintainer: Giuseppe Sacco <eppesuig@debian.org>
+Installed-Size: 71
+Provides: libpaperg
+Depends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.14)
+Recommends: libpaper-utils
+Filename: releases/download/2026.12.26.11/libpaper2_2.3.0-0.3_amd64.deb
+Size: 16608
+MD5sum: 64b2e448f1bc67ebc7e4d8c21a4d1936
+SHA1: 7ed6bc08c2fa22360b0361b2fe26e30d57145186
+SHA256: e03fa8b1ad29d4274c37fd9b58c7a9b24b4df92cc52ae040f25fb29377b481e7
+SHA512: f0cb0be6d495f3423183b30d32122ffa91aa91e4ef71364b0adb45ebd5f80adc963d1722e4384f7d613d2c840bb12017bd7900b203cf30ecf9bed2832dd450a8
+Homepage: https://github.com/rrthomas/libpaper
+Description: Paper sizes catalogue
+ Libpaper supports paper size configuration and automates recognition of
+ many different paper sizes for programs that need to deal with paper.
+ .
+ This package contains the shared libraries.
 
 Package: libparted2t64
 Architecture: amd64
@@ -1148,6 +2198,91 @@ Description: disk partition manipulator - shared library
  to new hard disks.
  .
  This package contains the shared library.
+
+Package: libpoppler-cpp3
+Architecture: amd64
+Version: 26.11.0-3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: poppler
+Maintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>
+Installed-Size: 163
+Depends: libpoppler166 (= 26.11.0-3), libc6 (>= 2.32), libstdc++6 (>= 13.1)
+Filename: releases/download/2026.12.26.11/libpoppler-cpp3_26.11.0-3_amd64.deb
+Size: 54416
+MD5sum: ea514f2b1b5b14294904030dffaa901d
+SHA1: 7bc1cd816e4d943f35ae046d2d2287857d0963eb
+SHA256: 7914c8d6877f6f7d7378565c5f9acd960680bcda3d372cbfbc27a8f6f4002400
+SHA512: 9b50738568af610d43e885cbe2a0954545f6f2c8d6c0909d5420c2d5ca87de2411f091f815f8520b6180350d94ebafd21df58999a9177701c371cab63beed179
+Homepage: https://poppler.freedesktop.org/
+Description: PDF rendering library (CPP shared library)
+ Poppler is a PDF rendering library based on Xpdf PDF viewer.
+ .
+ This package provides the CPP shared library for applications
+ using a simple C++ interface (using STL, and no other dependency) to Poppler.
+
+Package: libpoppler166
+Architecture: amd64
+Version: 26.11.0-3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: poppler
+Maintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>
+Installed-Size: 5430
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcurl4-gnutls (>= 8.20.0-3~), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libgpgmepp7 (>= 2.2.0), libharfbuzz-subset0 (>= 6.0.0), libharfbuzz0b (>= 0.9.4), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.2+git20110628), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.16), libopenjp2-7 (>= 2.0.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 13.1), libtiff6 (>= 4.0.3), zlib1g (>= 1:1.1.4)
+Recommends: poppler-data
+Suggests: gpgsm (>= 2.2.42)
+Filename: releases/download/2026.12.26.11/libpoppler166_26.11.0-3_amd64.deb
+Size: 2322744
+MD5sum: 46de746891b8cab27b874019afa60e7d
+SHA1: e3ce69819126b51e7b25d25b698ac6d2c1472b80
+SHA256: e102454146022bde6cf5d3ae0763d0508cc730397dff166f7054ee293cec201e
+SHA512: 985e2ee60b1bbb406a60a1c304d5fc5a5a51c3e7c75b935d87f7b16b4df89645fa77e795890a8694a0f1cd9ef2afe31ad4543ce0ead87d6d592b2c10df6e4544
+Homepage: https://poppler.freedesktop.org/
+Description: PDF rendering library
+ Poppler is a PDF rendering library based on Xpdf PDF viewer.
+ .
+ This package contains the shared core library.
+
+Package: libqpdf30
+Architecture: amd64
+Version: 12.4.3-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: qpdf
+Maintainer: Jay Berkenbilt <qjb@debian.org>
+Installed-Size: 3561
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgnutls30t64 (>= 3.8.2), libjpeg62-turbo (>= 1.3.1), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
+Filename: releases/download/2026.12.26.11/libqpdf30_12.4.3-1_amd64.deb
+Size: 1105160
+MD5sum: 78c60da7a9b3b821a4061046ac6ae27d
+SHA1: 8156210294db79912a2c495c07104ff45ca217b8
+SHA256: 39511b2e6d43117e586ad6d1a4b7a4eace0f47abf97f44ddbc23fc0d5b7d3ee1
+SHA512: e2d5864637c27adffddf74e9d8001318e7dda23e2d0fb2f8545cf6d81d86d68cc1245976148bf7ca0458dfb2a4e433fddb41fc260939b7c7917104c1f4b4a12d
+Homepage: https://qpdf.sourceforge.io
+Description: runtime library for PDF transformation/inspection software
+ QPDF is a program that can be used to linearize (web-optimize),
+ encrypt (password-protect), decrypt, and inspect PDF files from the
+ command-line.  It does these and other structural, content-preserving
+ transformations on PDF files, reading a PDF file as input and
+ creating a new one as output.  It also provides many useful
+ capabilities to developers of PDF-producing software or for people
+ who just want to look at the innards of a PDF file to learn more
+ about how they work.
+ .
+ QPDF understands PDF files that use compressed object streams
+ (supported by newer PDF applications) and can convert such files into
+ those that can be read with older viewers.  It can also be used for
+ checking PDF files for structural errors, inspecting stream contents,
+ or extracting objects from PDF files.  QPDF is not PDF content
+ creation or viewing software -- it does not have the capability to
+ create PDF files from scratch or to display PDF files.
+ .
+ This package contains the qpdf runtime libraries required to run
+ programs that link with the qpdf library.
 
 Package: libqt6concurrent6
 Architecture: amd64
@@ -1786,6 +2921,31 @@ Description: FFmpeg library for image scaling and various conversions - runtime 
  .
  This package contains the runtime files.
 
+Package: libtext-iconv-perl
+Architecture: amd64
+Version: 1.7-9+b2
+Multi-Arch: same
+Priority: optional
+Section: perl
+Source: libtext-iconv-perl (1.7-9)
+Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>
+Installed-Size: 49
+Depends: perl-base (>= 5.44.0-3), perlapi-5.44.0, libc6 (>= 2.4)
+Filename: releases/download/2026.12.26.11/libtext-iconv-perl_1.7-9_b2_amd64.deb
+Size: 14440
+MD5sum: 0d651d4d51f520752516cb968b8cdf88
+SHA1: d451138920d1f1ad978ff88df6e276c9836348a8
+SHA256: 1ae12f6ba9f710e1fdf68d934ff8163f68135f9ff4bf3f445857816fcce21af2
+SHA512: 26b9feae00b567925647f39508dc73f6d7900919bdb9de225a9d7f26c0fa21c2fc043a96a78adcde411973f066b76018cc1b558557c4f3915c9b091f38689adc
+Homepage: https://metacpan.org/release/Text-Iconv
+Description: module to convert between character sets in Perl
+ The iconv() family of functions from XPG4 defines an API for converting
+ between character sets (e.g. UTF-8 to Latin1, EBCDIC to ASCII). They
+ are provided by libc6.
+ .
+ This package allows access to them from Perl via the Text::Iconv
+ package.
+
 Package: libvlc5
 Architecture: amd64
 Version: 3.0.24-6+b1
@@ -1996,6 +3156,26 @@ Description: Themes for LXQt
  .
  This Package contains LXQt theme files.
 
+Package: ntfs-3g
+Architecture: amd64
+Version: 1:2026.11.30-2
+Priority: optional
+Section: otherosfs
+Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Installed-Size: 1537
+Depends: libc6 (>= 2.38), libgcrypt20 (>= 1.12.0), libgnutls30t64 (>= 3.7.2), libntfs-3g92 (= 1:2026.11.30-2), fuse3
+Suggests: fdisk
+Filename: releases/download/2026.12.26.11/ntfs-3g_1_3a2026.11.30-2_amd64.deb
+Size: 428380
+MD5sum: 6c60598ccc5763f29897d7bc6affcaca
+SHA1: 9fcb39ea5dfec229760798f361d27eeb3bba36a4
+SHA256: edb966349f63480e2a14b9dec7fb0707340f6c2e09c3ac973e12989fa308fb79
+SHA512: cda2b9c46d1ed7dd45cc48117af3ec3b0c88dbaf21c22e7e24127a631ea50d398b6667f9446c23a65529d500d05887916d516834f0d5bfd92bd7370972ccec2b
+Homepage: https://github.com/tuxera/ntfs-3g/wiki
+Description: read/write NTFS driver for FUSE
+ NTFS-3G uses FUSE (Filesystem in Userspace) to provide support for the NTFS
+ filesystem used by Microsoft Windows.
+
 Package: parted
 Architecture: amd64
 Version: 3.8-3
@@ -2035,6 +3215,74 @@ Description: disk partition manipulator
  data loss. While there are no such bugs known at the moment, they
  could exist, so please back up all important files before running
  it, and do so at your own risk.
+
+Package: poppler-data
+Architecture: all
+Version: 0.4.12-1.1
+Multi-Arch: foreign
+Priority: optional
+Section: misc
+Maintainer: Hideki Yamane <henrich@debian.org>
+Installed-Size: 13101
+Pre-Depends: dpkg (>= 1.15.6~)
+Suggests: poppler-utils, ghostscript, fonts-japanese-mincho | fonts-ipafont-mincho, fonts-japanese-gothic | fonts-ipafont-gothic, fonts-arphic-ukai, fonts-arphic-uming, fonts-nanum (>= 20131007~)
+Enhances: ghostscript
+Filename: releases/download/2026.12.26.11/poppler-data_0.4.12-1.1_all.deb
+Size: 1606396
+MD5sum: 4857f2ba1cde63c6d4d40775b01c5d17
+SHA1: c02e70f99556d04a7e416f63916bfbbe418447dc
+SHA256: 0e54771231771f40e76275b8d5f2adba7578e188472bedb000caaaf2578e1ee7
+SHA512: 130bf57b6f195992960016f474c64417980945a620199b340eada25dac930209580c9555a9391c686f6b112b792f2736708f8dee069eb167e3736f1fcd22fde1
+Homepage: https://poppler.freedesktop.org/
+Description: encoding data for the poppler PDF rendering library
+ This package provides the CMap tables required to display PDF documents
+ containing CJK characters with libpoppler. They were previously provided
+ by the packages cmap-adobe-{cns1,gb1,japan1,japan2,korea1} and
+ gs-cjk-resource.
+ .
+ Users who want to view or create PDF files in Chinese, Japanese, or
+ Korean without embedded fonts will need this package.
+
+Package: poppler-utils
+Architecture: amd64
+Version: 26.11.0-3
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: poppler
+Maintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>
+Installed-Size: 867
+Provides: pdftohtml, xpdf-utils
+Depends: libpoppler166 (= 26.11.0-3), libc6 (>= 2.38), libcairo2 (>= 1.17.8), libfreetype6 (>= 2.2.1), liblcms2-2 (>= 2.2+git20110628), libstdc++6 (>= 13.1)
+Conflicts: pdftohtml
+Breaks: xpdf-utils (<< 3.02-2~)
+Replaces: pdftohtml, xpdf-reader, xpdf-utils (<< 3.02-2~)
+Filename: releases/download/2026.12.26.11/poppler-utils_26.11.0-3_amd64.deb
+Size: 260188
+MD5sum: b35906b1e58921ab6031a78ce3c559df
+SHA1: 024a5de376d279167bc98e220f94577cb7a82551
+SHA256: a3d09cb37430d7627cc3e786a4eb12ec27ca93d3f3612d27dc35e30bd89c5fad
+SHA512: a3c7a3e4839f47c1816bd9f98a06db77addf739fb3f32f1fa02eeaa45713e0bf5e20aae2103a2e466c2c4d992b3c1ef5fede7a32b6167b8a5910e162fb1942c1
+Homepage: https://poppler.freedesktop.org/
+Description: PDF utilities (based on Poppler)
+ Poppler is a PDF rendering library based on Xpdf PDF viewer.
+ .
+ This package contains command line utilities (based on Poppler) for getting
+ information of PDF documents, convert them to other formats, or manipulate
+ them:
+  * pdfdetach -- lists or extracts embedded files (attachments)
+  * pdffonts -- font analyzer
+  * pdfimages -- image extractor
+  * pdfinfo -- document information
+  * pdfseparate -- page extraction tool
+  * pdfsig -- verifies digital signatures
+  * pdftocairo -- PDF to PNG/JPEG/PDF/PS/EPS/SVG converter using Cairo
+  * pdftohtml -- PDF to HTML converter
+  * pdftoppm -- PDF to PPM/PNG/JPEG image converter
+  * pdftops -- PDF to PostScript (PS) converter
+  * pdftotext -- text extraction
+  * pdfunite -- document merging tool
+Commands: pdfattach, pdfdetach, pdffonts, pdfimages, pdfinfo, pdfseparate, pdfsig, pdftocairo, pdftohtml, pdftoppm, pdftops, pdftotext, pdfunite
 
 Package: python3-platformdirs
 Architecture: all
@@ -2220,6 +3468,53 @@ Description: Terminal emulator widget for Qt 6 (data files)
  This package provides data files like translations, keyboard layouts
  and color schemes.
 
+Package: smartmontools
+Architecture: amd64
+Version: 7.5-2
+Priority: optional
+Section: utils
+Maintainer: Dmitry Smirnov <onlyjob@debian.org>
+Installed-Size: 2455
+Depends: debianutils (>= 2.2), sysvinit-utils (>= 3.05-4~), libc6 (>= 2.38), libcap-ng0 (>= 0.7.9), libgcc-s1 (>= 3.0), libselinux1 (>= 3.1~), libstdc++6 (>= 5.2), libsystemd0
+Suggests: gsmartcontrol, smart-notifier, mailx | mailutils, curl | wget | lynx, gpg
+Conflicts: smartsuite, ucsc-smartsuite
+Breaks: smart-notifier (<= 0.28-8)
+Filename: releases/download/2026.12.26.11/smartmontools_7.5-2_amd64.deb
+Size: 671248
+MD5sum: bc91953b71d7058be14f765a89751817
+SHA1: e4139bfd5aeb0af5884b6c6e4dafc3921eca1eb7
+SHA256: 6c3ce81fad6fafb26a790325d13b37b60b46dc664866bd27d272346a9d0729af
+SHA512: 7f49668568a40476379f70ac973f814dc5185d82a9ded3b821690abd4ef91186214fed12b03ceb824e8e44f921e65f132634e7654715ff07c798a15d06ddc702
+Homepage: https://www.smartmontools.org/
+Description: control and monitor storage systems using S.M.A.R.T.
+ The smartmontools package contains two utility programs (smartctl and smartd)
+ to control and monitor storage systems using the Self-Monitoring, Analysis and
+ Reporting Technology System (S.M.A.R.T.) built into most modern ATA and SCSI
+ hard disks. It is derived from the smartsuite package, and includes support
+ for ATA/ATAPI-5 disks. It should run on any modern Linux system.
+
+Package: ssl-cert
+Architecture: all
+Version: 1.2.0
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Installed-Size: 64
+Depends: debconf (>= 0.5) | debconf-2.0, systemd | systemd-standalone-sysusers | systemd-sysusers, openssl (>= 0.9.8g-9)
+Filename: releases/download/2026.12.26.11/ssl-cert_1.2.0_all.deb
+Size: 17040
+MD5sum: 88c4b4b788e22607ee62ae83e227ae9d
+SHA1: 4497cdb8733f579dda4754807f82f1a4633fecbe
+SHA256: 05968f97687e9f308d797a0fb92a2bf5aa76013923e2e8240c38ce428ae63e03
+SHA512: 47d6f34c771b7f4c04ebb0f41dfeaf07aa214f312277f7d94e3ba9fabb6f41bf8c0bc9214caa4264b0c88600a339bb303a1393fceb8b40abb374745d1b1cb83a
+Description: simple debconf wrapper for OpenSSL
+ This package enables unattended installs of packages that
+ need to create SSL certificates.
+ .
+ It is a simple wrapper for OpenSSL's certificate request utility that
+ feeds it with the correct user variables.
+
 Package: sudo
 Architecture: amd64
 Version: 1.9.17p2-13
@@ -2242,6 +3537,29 @@ Description: Provide limited super user privileges to specific users
  Sudo is a program designed to allow a sysadmin to give limited root
  privileges to users and log root activity.  The basic philosophy is to give
  as few privileges as possible but still allow people to get their work done.
+
+Package: systemd-oomd
+Architecture: amd64
+Version: 262.2-1
+Priority: optional
+Section: admin
+Source: systemd
+Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Installed-Size: 216
+Depends: libc6 (>= 2.34), libsystemd-shared (= 262.2-1), systemd | systemd-standalone-sysusers | systemd-sysusers
+Breaks: systemd (<< 250.2-2~)
+Replaces: systemd (<< 250.2-2~)
+Filename: releases/download/2026.12.26.11/systemd-oomd_262.2-1_amd64.deb
+Size: 83396
+MD5sum: b99b3448778313cddac968389aa7767e
+SHA1: 02f4c504b3bd9a9796df43610c402e19eebc7bea
+SHA256: 5d70683d2a8e46e7bf054001bd5c48595e81241355fe09a54d9b441c1f6adb0c
+SHA512: f2260ad7f2de5229dc4d95bcf6e0e3b612270bb359e263f34e4ef4a562c0176f0581a70ac472e01e73c43f56158bdc9026c48e1a2bbb9d2ec76ed55dcd5f03ad
+Homepage: https://systemd.io
+Description: userspace out-of-memory (OOM) killer
+ systemd-oomd is a system service that uses cgroups-v2 and
+ pressure stall information (PSI) to monitor and take action on
+ processes before an OOM occurs in kernel space.
 
 Package: vlc-plugin-base
 Architecture: amd64
@@ -2294,6 +3612,52 @@ Description: multimedia player and streamer (video output plugins)
  podcasts, and multimedia streams from various network sources.
  .
  This package contains the video output plugins.
+
+Package: xfonts-encodings
+Architecture: all
+Version: 1:1.0.4-2.2
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 667
+Depends: x11-common
+Replaces: xfonts-base (<< 1:1.0.0)
+Filename: releases/download/2026.12.26.11/xfonts-encodings_1_3a1.0.4-2.2_all.deb
+Size: 577104
+MD5sum: a6b7f3c5d55ef0155e8308e50e67fd4d
+SHA1: 2aa094b7fd84725c1ca70ee6ecaaae639d9bbd70
+SHA256: 56143f317d241b6dee0275aa1066df936a776810d3bb83fe58563965d9bbe3d3
+SHA512: c0f5558358e31a572788298bda4b8bafeb146805a92f4dc13444f73ddea9820536abf1e250f04ec3c1796d0b8853945f1f0bdfb37cb5fb7182cdd181dde89ad1
+Description: Encodings for X.Org fonts
+ This package contains the encodings that map to specific characters.
+
+Package: xfonts-utils
+Architecture: amd64
+Version: 1:7.7+7
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 429
+Depends: libc6 (>= 2.38), libfontenc1 (>= 1:1.1.8), libfreetype6 (>= 2.6), zlib1g (>= 1:1.1.4), x11-common, xfonts-encodings
+Filename: releases/download/2026.12.26.11/xfonts-utils_1_3a7.7_7_amd64.deb
+Size: 93340
+MD5sum: a6938d5ee1fc2e3736116c83de8ebece
+SHA1: 197eadefc84564cbcd296752ef437c19c5a45e33
+SHA256: 36e77ba3fd25a42d4b807808de93eba87c0bd53981ee94d27da4cee502387f35
+SHA512: 189846437755e3647b897469fd265e1630bcb6c33c56beab5c80ffc8a4854320e700835112f1cedb8c40d4b221c531b4e1607cbadc9bc982457ec9a39b611287
+Description: X Window System font utility programs
+ xfonts-utils provides a set of utility programs shipped with the X Window
+ System that are needed for font management.
+ .
+ The programs in this package include:
+  - bdftopcf, which converts BDF fonts to PCF fonts;
+  - bdftruncate and ucs2any, tools to generate fonts with various encodings
+    from ISO 10646-encoded fonts
+  - mkfontdir, a program to generate fonts.dir files;
+  - mkfontscale, a program to generate fonts.scale files;
+  - fonttosfnt, a program to wrap bitmap fonts in a sfnt (TrueType) wrapper.
 
 Package: zsh
 Architecture: amd64

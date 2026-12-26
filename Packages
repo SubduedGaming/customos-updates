@@ -436,43 +436,24 @@ Description: command line tool for transferring data with URL syntax
 
 Package: customos
 Architecture: amd64
-Version: 2026.12.26.11
+Version: 2026.12.26.15
 Priority: required
 Protected: yes
 Section: base
 Maintainer: Aura OS <updates@customos.invalid>
-Installed-Size: 30788
+Installed-Size: 31008
 Depends: libwebp7, qml6-module-qtquick-pdf, qml6-module-qtmultimedia, python3, apt, sqv, btrfs-progs, flatpak, avahi-daemon (>= 0.8-22), bash (>= 5.3-4+b2), bc (>= 1.07.1-4), cups (>= 2.4.21-2), cups-client (>= 2.4.21-2), cups-common (>= 2.4.21-2), cups-core-drivers (>= 2.4.21-2), cups-daemon (>= 2.4.21-2), cups-filters (>= 1.28.17-7+b3), cups-filters-core-drivers (>= 1.28.17-7+b3), cups-ipp-utils (>= 2.4.21-2), cups-ppdc (>= 2.4.21-2), cups-server-common (>= 2.4.21-2), curl (>= 8.24.0-1), debianutils (>= 5.25), dictionaries-common (>= 1.31.4), dirmngr (>= 2.4.9-9+b1), dosfstools (>= 4.2-1.2), dracut-install (>= 113-7), e2fsprogs (>= 1.47.4-1+b4), emacsen-common (>= 3.0.8), exfatprogs (>= 1.4.5-1), firmware-amd-graphics (>= 20261124-1), firmware-iwlwifi (>= 20261124-1), firmware-linux (>= 20261124-1), firmware-linux-nonfree (>= 20261124-1), firmware-mediatek (>= 20261124-1), firmware-misc-nonfree (>= 20261124-1), firmware-realtek (>= 20261124-1), fonts-noto-color-emoji (>= 2.051-1), fonts-urw-base35 (>= 20200910-9), ghostscript (>= 10.08.1~dfsg-1), git (>= 1:2.53.0-1), git-man (>= 1:2.53.0-1), gpg (>= 2.4.9-9+b1), gpg-agent (>= 2.4.9-9+b1), gpgconf (>= 2.4.9-9+b1), gpgsm (>= 2.4.9-9+b1), hunspell-en-gb (>= 1:26.8.3.1-1), ipp-usb (>= 0.9.31-2+b1), libavahi-core7 (>= 0.8-22), libavcodec63 (>= 7:9.1-3+b1), libavfilter12 (>= 7:9.1-3+b1), libavformat63 (>= 7:9.1-3+b1), libavutil61 (>= 7:9.1-3+b1), libcap2 (>= 1:2.78-1+b3), libcap2-bin (>= 1:2.78-1+b3), libcom-err2 (>= 1.47.4-1+b4), libcupsfilters1t64 (>= 1.28.17-7+b3), libcurl3t64-gnutls (>= 8.24.0-1), libcurl4-gnutls (>= 8.24.0-1), libcurl4t64 (>= 8.24.0-1), libdaemon0 (>= 0.14-7.1+b4), liberror-perl (>= 0.17032-1), libext2fs2t64 (>= 1.47.4-1+b4), libfontembed1t64 (>= 1.28.17-7+b3), libgme0 (>= 0.6.6-1), libgs-common (>= 10.08.1~dfsg-1), libgs10 (>= 10.08.1~dfsg-1), libgs10-common (>= 10.08.1~dfsg-1), libheif-plugin-dav1d (>= 1.23.7-2+b2), libheif-plugin-libde265 (>= 1.23.7-2+b2), libheif1 (>= 1.23.7-2+b2), libidn12 (>= 1.44-1), libijs-0.35 (>= 0.35-16+b2), libjbig2dec0 (>= 0.20-1.1), libnss-mdns (>= 0.15.1-6), libntfs-3g92 (>= 1:2026.11.30-2), libopenh264-8 (>= 2.7.0+dfsg-1), libpaper2 (>= 2.3.0-0.3), libparted2t64 (>= 3.8-3), libpoppler-cpp3 (>= 26.11.0-3), libpoppler166 (>= 26.11.0-3), libqpdf30 (>= 12.4.3-1), libqt6concurrent6 (>= 6.11.2+dfsg-10), libqt6core6t64 (>= 6.11.2+dfsg-10), libqt6dbus6 (>= 6.11.2+dfsg-10), libqt6gui6 (>= 6.11.2+dfsg-10), libqt6network6 (>= 6.11.2+dfsg-10), libqt6opengl6 (>= 6.11.2+dfsg-10), libqt6openglwidgets6 (>= 6.11.2+dfsg-10), libqt6pdf6 (>= 6.140.0+dfsg-1+b1), libqt6pdfquick6 (>= 6.140.0+dfsg-1+b1), libqt6printsupport6 (>= 6.11.2+dfsg-10), libqt6sql6 (>= 6.11.2+dfsg-10), libqt6waylandclient6 (>= 6.11.2+dfsg-10), libqt6widgets6 (>= 6.11.2+dfsg-10), libqt6wlshellintegration6 (>= 6.11.2+dfsg-10), libqt6xml6 (>= 6.11.2+dfsg-10), librsvg2-2 (>= 2.63.5-1), libshine4 (>= 4.0.1-1), libsqlite3-0 (>= 3.55.0-1), libss2 (>= 1.47.4-1+b4), libswresample7 (>= 7:9.1-3+b1), libswscale10 (>= 7:9.1-3+b1), libtext-iconv-perl (>= 1.7-9+b2), libx265-224 (>= 4.4-4), libxt6t64 (>= 1:1.3.1-1), libzstd1 (>= 1.6.0+dfsg-1), logsave (>= 1.47.4-1+b4), lxqt-system-theme (>= 2.5.0-1), lxqt-themes (>= 2.5.0-1), ntfs-3g (>= 1:2026.11.30-2), parted (>= 3.8-3), poppler-data (>= 0.4.12-1.1), poppler-utils (>= 26.11.0-3), qml6-module-qtquick-pdf (>= 6.140.0+dfsg-1+b1), qt-style-kvantum (>= 1.1.9-1), qt-style-kvantum-themes (>= 1.1.9-1), qt6-image-formats-plugin-pdf (>= 6.140.0+dfsg-1+b1), smartmontools (>= 7.5-2), ssl-cert (>= 1.2.0), sudo (>= 1.9.17p2-13), systemd-oomd (>= 262.2-1), xfonts-encodings (>= 1:1.0.4-2.2), xfonts-utils (>= 1:7.7+7), zsh (>= 5.9.2-2+b1), zstd (>= 1.6.0+dfsg-1)
 Breaks: libavdevice63 (<< 7:9.1-3+b1), libqt6test6 (<< 6.11.2+dfsg-10), libqtermwidget6-2 (<< 2.5.0-1), libvlc5 (<< 3.0.24-6+b1), libvlccore9 (<< 3.0.24-6+b1), python3-platformdirs (<< 4.16.0-1), qterminal (<< 2.5.0-1), qtermwidget-data (<< 2.5.0-1), vlc-plugin-base (<< 3.0.24-6+b1), vlc-plugin-video-output (<< 3.0.24-6+b1), cpp (<< 4:16.2.0-2), cpp-x86-64-linux-gnu (<< 4:16.2.0-2), firmware-nvidia-graphics (<< 20261124-1), g++ (<< 4:16.2.0-2), g++-x86-64-linux-gnu (<< 4:16.2.0-2), gcc (<< 4:16.2.0-2), gcc-x86-64-linux-gnu (<< 4:16.2.0-2)
-Filename: releases/download/2026.12.26.11/customos_2026.12.26.11_amd64.deb
-Size: 5047342
-MD5sum: 0f8527a002c977031b098af70360a6fc
-SHA1: 829b200ee03e3765cd0c6618c02391bcbfbafdd1
-SHA256: 8479a14336e0bbc2402d2fab99b8a55fb57aefd2eee649babb0f50fc06855c82
-SHA512: ac996d33fccfdf9c6dfeaff8ef6a9790863e71190d38dda22078b0a7910fe2b1272e6fbcaa8208698cdb62ed9c1cd5cc80d15469e77dbfff419383d3d37d377e
+Filename: releases/download/2026.12.26.15/customos_2026.12.26.15_amd64.deb
+Size: 5091980
+MD5sum: c1e4dc5913a1e867a943b1f0267e3107
+SHA1: 8b0cb58d2d3330ee4057753dc474d12db2294307
+SHA256: 5b45654c780e607c3d4d66efb0ba078dc7f907ab5d769e34228949c413c955a5
+SHA512: b7cea050d2812daf49779bfffb501cba3b25a07b72d498b283ef1c4b4d66a406c3eed0d7b2069aee7ef12b141b4976693a5d837ab06d6e25ca8aaef4d4bd249f
 Description: Aura OS desktop, apps and settings
- Nothing can damage the system any more, not even an administrator: the kernel itself refuses it
- Slot A, slot B and the recovery system have partitions of their own on newly installed computers
- Aura OS repairs itself: spoiled system settings are put right at every start, and your files, apps and accounts stay
- Recovery: hold Space at the start to repair or reinstall the system without losing anything
- Homebrew can be installed without administrator rights
- Apps from the App Store have our window buttons too: red, yellow and green, on the left
- Apps from the App Store follow light and dark better
- Printing: printers in the network or on a USB cable appear by themselves, with a page in System Settings and one print window for every app
- Emoji in colour, and British spelling while you type in the browser
- USB sticks of every usual kind can be repaired and formatted
- When memory runs out, the one app that took it closes, not the whole desktop
- The drive is read and compared once a month, and you are told when it begins to fail
- apt says where to go instead, now that the system is sealed; git is there
- Two system slots, A and B: an update goes into the one that is not running, and the other stays as the way back
- A keychain of our own keeps the passwords of your apps, and opens when you sign in
- Apps from outside run in a box, and ask before they see your files, camera or microphone (System Settings, Privacy)
- Apps can be signed by their maker; one that was changed afterwards is refused
- Earlier versions of your files, hour by hour, in Files and in the Backup app
- The desktop no longer restarts now and then when an app is added or removed
- Apps can be folders: put Name.app into Applications, and it is there
- The system can become one sealed piece that nothing can change; this version prepares for it
- Updates: the Install button is there as soon as something is found
+ System Settings, Drive Lock: the security chip in the computer checks the drive's password, so a copy of the drive is worth nothing
+ Recovery keys for a forgotten password: a written code, and a USB stick with a password of its own
+ A guided setup for all of it, without installing again
 
 Package: debianutils
 Architecture: amd64
