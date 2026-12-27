@@ -1,22 +1,24 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-version 2026.12.27.1
-root 71bcfd3a6851755c5c073d910c40a5e135f90f1533ce22b64267af9e0fc14994
-data 1986768896
-file 2002423808
-sha256 00574699637a9b3a68193d10e43a9ce19c691860f905970744ded0c04e903786
-start 28517dea65324a8d16f5ba231b2ee23743e86fd9e6766c657a99d708b5b329c6
-part 2026.12.27.1.img.0 500000000 c32da1226fb20c9c82cc890c6041e076ea885a616484421c621c914aee034f85
-part 2026.12.27.1.img.1 500000000 2d4d23d427df2b95f8607de84fc3e10913e82cc75d9b954304270b5ca9dc62d6
-part 2026.12.27.1.img.2 500000000 a1d03702f145cd7dca8063ba30aa3d71c84825f38c1f42bc32b1a6f1c7b2b844
-part 2026.12.27.1.img.3 500000000 25bc012545795072e23e0b1d18c44ed5ad9d0a98735a734d6e8b0d339f23d2eb
-part 2026.12.27.1.img.4 2423808 cfbbb2f314e829c47ea567943a48312e580e57d18f75acfdebc277ac0ed9b813
-news Containers and boxes find the NVIDIA graphics card: it was looked for at the start before its device files were there
+version 2026.12.27.2
+root 09d2bbb3096f235b3da735715e270336c843d5c79f03cc4a4acc69547c472333
+data 1987153920
+file 2002812928
+sha256 82249a55d4364e04251f24141a7a24489b6f9c2fa8f8e8da21944eeeb1095e1d
+start 97f920da93bfb4e64607f2974b4d438ab855508cd9910ec92d8c3e1d9f4c4ba3
+part 2026.12.27.2.img.0 500000000 ae48292cd4ae670dffe5d5cc7e184f569f158d5685d8020a0f36fa768d97e912
+part 2026.12.27.2.img.1 500000000 d957ae961dcefb2bdef9813d58150c2dd25e139b969aa107cac3e50503a61a86
+part 2026.12.27.2.img.2 500000000 bf63d9c07cf1c49b3b45dac8cb3b0ab29cd418c1d7eb6f9ec02aecf2cf0d4312
+part 2026.12.27.2.img.3 500000000 243dde76f593ccf6a03ed377b286e1a3c9b559b963ad0fc22f14f65e80227329
+part 2026.12.27.2.img.4 2812928 79f4c450c81121db9f264ddeb81d19e6073223bb253fa0760faa90f7c6ca2e54
+news With Aura OS on two drives, the computer keeps to the drive it was started from: files, accounts and System A and B no longer come from the other one
+news The question for the drive's password says which drive it means
+news Other drives in the computer can be added in System Settings, Drives: with what is on them, or erased and locked. They are in Files at every start
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCazBdyQAKCRCcjS8fqmlO
-2eY2AQDSOq07a6wwxwn7myMT17o4JDSjZPIqgHg2r6CdN3m54wEA7Q7hEXUnk6WN
-y67GbZ98hFidtc7i6V6vOvHTYgCFCwg=
-=hZ64
+iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCazDhYAAKCRCcjS8fqmlO
+2brFAQDy88vLJcvhK5UWDXeLU+sUhqwRFfenmpu0SoJ6AY8y4wEAz1wDJrASLnkZ
+yWVBxMvYktJDuI7qoqF77WZh9dgz/QY=
+=fPrm
 -----END PGP SIGNATURE-----
