@@ -1,31 +1,22 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-version 2026.12.26.18
-root b51f998fc366090a61d9f1e99519c43d4a275216bfa75e6d9c77861d92bf2a30
-data 1986945024
-file 2002599936
-sha256 ece4104a57ce73c5aa1194b77f5215ad7a4aa9aa8f55bc170b98a62bfe105d44
-start 12f1af74125cd70ac7ec5cb968a7e3b7219685a3720618dbf470982e277d5d15
-part 2026.12.26.18.img.0 500000000 195af10f81e5aa98451f5f0812c9b2132c475d8ef78bfdff76430d06dbaa0a71
-part 2026.12.26.18.img.1 500000000 250ab962135d6a9debc2ed9702a4499404e70ac15fb85a4f44d35ee19fff9be0
-part 2026.12.26.18.img.2 500000000 1643985e947842f78938f9625ca2b78d2cce28f03829091d2b7c96359789c9ce
-part 2026.12.26.18.img.3 500000000 90a1248bc214bbbecf1698e4f2f310efac95e46c18ee30403db87afa46fc2247
-part 2026.12.26.18.img.4 2599936 e27e55fab7adb29cb1a45abb2d4620a4126c675d6aeca8abf7685bdb4a07c71e
-news An installer stick: installs Aura OS on any drive, and puts it back on a damaged one without touching your files (System Settings, Updates)
-news The Containers app: Ubuntu, Debian, Fedora or Arch in a box, with their apps among yours, and Docker containers and compose files, all without the command line
-news Containers and boxes can use the NVIDIA graphics card
-news docker, docker compose and distrobox work in the terminal too, each person's own, without an administrator
-news Services an administrator adds stay after restarts and updates: customos-service, and a list in System Settings, Apps
-news VPNs from a file, WireGuard and OpenVPN: System Settings, Network
-news Python can make places of its own with pip, nvidia-smi is there, and Windows shares can be connected
-news Backup takes over the backups of another computer, and copies films, pictures and other large files many times faster
-news A password typed very early at the start is asked for again instead of counted as wrong
-news Home folders and accounts that were deleted by mistake come back at the next start, as they were at the last hourly snapshot
+version 2026.12.27.1
+root 71bcfd3a6851755c5c073d910c40a5e135f90f1533ce22b64267af9e0fc14994
+data 1986768896
+file 2002423808
+sha256 00574699637a9b3a68193d10e43a9ce19c691860f905970744ded0c04e903786
+start 28517dea65324a8d16f5ba231b2ee23743e86fd9e6766c657a99d708b5b329c6
+part 2026.12.27.1.img.0 500000000 c32da1226fb20c9c82cc890c6041e076ea885a616484421c621c914aee034f85
+part 2026.12.27.1.img.1 500000000 2d4d23d427df2b95f8607de84fc3e10913e82cc75d9b954304270b5ca9dc62d6
+part 2026.12.27.1.img.2 500000000 a1d03702f145cd7dca8063ba30aa3d71c84825f38c1f42bc32b1a6f1c7b2b844
+part 2026.12.27.1.img.3 500000000 25bc012545795072e23e0b1d18c44ed5ad9d0a98735a734d6e8b0d339f23d2eb
+part 2026.12.27.1.img.4 2423808 cfbbb2f314e829c47ea567943a48312e580e57d18f75acfdebc277ac0ed9b813
+news Containers and boxes find the NVIDIA graphics card: it was looked for at the start before its device files were there
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCazA3aQAKCRCcjS8fqmlO
-2aNYAQC/LoS5JGXuGWGTK5suh4l99w/p4YXlG0DoiM7k/wyqLwEAqliovLzq0YrH
-CS/Gf4w9OCo2i8J8QdP1IXH6kqlMBwc=
-=vZOt
+iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCazBdyQAKCRCcjS8fqmlO
+2eY2AQDSOq07a6wwxwn7myMT17o4JDSjZPIqgHg2r6CdN3m54wEA7Q7hEXUnk6WN
+y67GbZ98hFidtc7i6V6vOvHTYgCFCwg=
+=hZ64
 -----END PGP SIGNATURE-----
