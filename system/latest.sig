@@ -1,24 +1,23 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-version 2026.12.27.2
-root 09d2bbb3096f235b3da735715e270336c843d5c79f03cc4a4acc69547c472333
-data 1987153920
-file 2002812928
-sha256 82249a55d4364e04251f24141a7a24489b6f9c2fa8f8e8da21944eeeb1095e1d
-start 97f920da93bfb4e64607f2974b4d438ab855508cd9910ec92d8c3e1d9f4c4ba3
-part 2026.12.27.2.img.0 500000000 ae48292cd4ae670dffe5d5cc7e184f569f158d5685d8020a0f36fa768d97e912
-part 2026.12.27.2.img.1 500000000 d957ae961dcefb2bdef9813d58150c2dd25e139b969aa107cac3e50503a61a86
-part 2026.12.27.2.img.2 500000000 bf63d9c07cf1c49b3b45dac8cb3b0ab29cd418c1d7eb6f9ec02aecf2cf0d4312
-part 2026.12.27.2.img.3 500000000 243dde76f593ccf6a03ed377b286e1a3c9b559b963ad0fc22f14f65e80227329
-part 2026.12.27.2.img.4 2812928 79f4c450c81121db9f264ddeb81d19e6073223bb253fa0760faa90f7c6ca2e54
-news With Aura OS on two drives, the computer keeps to the drive it was started from: files, accounts and System A and B no longer come from the other one
-news The question for the drive's password says which drive it means
-news Other drives in the computer can be added in System Settings, Drives: with what is on them, or erased and locked. They are in Files at every start
+version 2026.12.27.3
+root 79f8d7bafda86e83b26276ddb4af6350d62e6b3b9a7e4cfc5e52a242c7b00c4f
+data 1986908160
+file 2002563072
+sha256 53206733e6f6fafe5b16c9198a52356421ceb8ff53a44b5b50314cd51ecabd02
+start f537f2b883bea44e1a1c7cf9010d1c5c09647a2ded1006ded6864a9b1c3af84e
+part 2026.12.27.3.img.0 500000000 b8ee907fc0882991535d59995608ccdf1de993a941ffa9322400ae005a68b59a
+part 2026.12.27.3.img.1 500000000 f6f8be737d65b29a62e5fceaa74c289701177a50169972f989e6f537489703f9
+part 2026.12.27.3.img.2 500000000 00fbd4aa8d69a103defce7f64b508a8d1ede9c7cfa0147114062c3746e657ae6
+part 2026.12.27.3.img.3 500000000 d77927d2f7e3a996e6ca3cd5de4df8410a17ffac6b642cd24a39fdd9eb7186b2
+part 2026.12.27.3.img.4 2563072 dcf379d0116dc2f7dfca0a20ea0b18519cd00c0cdbaa63260689b3ed93f660fd
+news Security fixes from Debian, among them for the parts that older apps draw their windows with
+news A newer engine for the browser
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCazDhYAAKCRCcjS8fqmlO
-2brFAQDy88vLJcvhK5UWDXeLU+sUhqwRFfenmpu0SoJ6AY8y4wEAz1wDJrASLnkZ
-yWVBxMvYktJDuI7qoqF77WZh9dgz/QY=
-=fPrm
+iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCazF9iQAKCRCcjS8fqmlO
+2TZaAQCw2jAbdfgI9g+5q3Z8c5FDup7LijopPSOwlCENDuV+EAEAu4LiirlY7UA3
+LpcuEngtwNrseXTSFU18/AaL4n9ENAk=
+=Xmgo
 -----END PGP SIGNATURE-----
