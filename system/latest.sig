@@ -1,23 +1,24 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-version 2026.12.27.3
-root 79f8d7bafda86e83b26276ddb4af6350d62e6b3b9a7e4cfc5e52a242c7b00c4f
-data 1986908160
-file 2002563072
-sha256 53206733e6f6fafe5b16c9198a52356421ceb8ff53a44b5b50314cd51ecabd02
-start f537f2b883bea44e1a1c7cf9010d1c5c09647a2ded1006ded6864a9b1c3af84e
-part 2026.12.27.3.img.0 500000000 b8ee907fc0882991535d59995608ccdf1de993a941ffa9322400ae005a68b59a
-part 2026.12.27.3.img.1 500000000 f6f8be737d65b29a62e5fceaa74c289701177a50169972f989e6f537489703f9
-part 2026.12.27.3.img.2 500000000 00fbd4aa8d69a103defce7f64b508a8d1ede9c7cfa0147114062c3746e657ae6
-part 2026.12.27.3.img.3 500000000 d77927d2f7e3a996e6ca3cd5de4df8410a17ffac6b642cd24a39fdd9eb7186b2
-part 2026.12.27.3.img.4 2563072 dcf379d0116dc2f7dfca0a20ea0b18519cd00c0cdbaa63260689b3ed93f660fd
-news Security fixes from Debian, among them for the parts that older apps draw their windows with
-news A newer engine for the browser
+version 2026.12.27.4
+root 76bd70039dc7d6a75029ed74ceae8576b2b845872dd2bf3ee75f18661287204b
+data 1987358720
+file 2003017728
+sha256 b4f6fc0c48731561cb23bf598133201d94200b1dedf51610177a58089b6b22c3
+start b07887188fefe5a2591c904a7c5ae5b594ab866dd6d1cc53f5adc9af067a2436
+part 2026.12.27.4.img.0 500000000 ebb3f51d0d09a7aa95d562b39adde6c5b428f66c1eda3438adfd41aafd103053
+part 2026.12.27.4.img.1 500000000 d2d857c833bce2fa2554aca7891640b1d6ae25b6037927df42a0887fe5512807
+part 2026.12.27.4.img.2 500000000 d32ee6d21479c32989c5422b692bb4d38b789e07e444f64bf5c9fdd990824378
+part 2026.12.27.4.img.3 500000000 1178345904221c8339b0d1d8bdf822955abf39e54918522995641d786532b399
+part 2026.12.27.4.img.4 3017728 b31cb42599c5ae6ee41a1cf43a98e3936a642d5c41cdd62ea0ab70e28793a8d8
+news Apps from .deb files: double-click one to install it. Each app has private files of its own, and is updated and removed like any other
+news A terminal inside a container or box says so at the top, so it can not be mistaken for the system's own
+news Big updates say so before they are installed. They put some settings back to factory, once, and keep the old ones in System Settings, Updates. This one is not a big one
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCazF9iQAKCRCcjS8fqmlO
-2TZaAQCw2jAbdfgI9g+5q3Z8c5FDup7LijopPSOwlCENDuV+EAEAu4LiirlY7UA3
-LpcuEngtwNrseXTSFU18/AaL4n9ENAk=
-=Xmgo
+iHUEARYKAB0WIQTyGcvbsFohxcdrhUecjS8fqmlO2QUCazGwdAAKCRCcjS8fqmlO
+2alfAQD8cSrushQG2tlneslxCB4+g6/sRqW8jNnEtfsgSx4NbAD/U2eu8ONXuFeJ
+EhAzy5w4QEHXn6SVjFMqaJf5Pfx10QM=
+=FQCM
 -----END PGP SIGNATURE-----
